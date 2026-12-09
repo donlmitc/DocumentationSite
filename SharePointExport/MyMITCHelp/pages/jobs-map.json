@@ -1,0 +1,83 @@
+{
+ "slug": "jobs-map",
+ "title": "Jobs Map",
+ "source": "jobs-map.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view locations of jobs<ul><li>Must have <a href=\"{{PAGEBASE}}/jobs-map.aspx\">physical locations</a> set up for the jobs</li><li>Must have an <a href=\"{{PAGEBASE}}/application_settings.aspx\">API Key</a> to use the Map</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobsmapexample.jpg",
+   "alt": "jobsmapexample",
+   "width": 646,
+   "height": 566,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Filter by specific jobs:</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobsmapfilter.jpg",
+   "alt": "jobsmapfilter",
+   "width": 359,
+   "height": 236,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 173,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to load the map<br>\n <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "jobmap2.jpg",
+   "alt": "jobmap2",
+   "width": 608,
+   "height": 308,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Navigating the Map</h4><ul><li>Zoom in and out using the mouse scroll or use the Zoom in/out option in the bottom right corner of the map</li><li>Select the toggle full screen in the top right corner of the map to view the map in full screen, then select ESC key to exit full screen view</li><li>Hover your mouse over each job to view the Job Code of that specific location</li></ul>"
+  }
+ ]
+}

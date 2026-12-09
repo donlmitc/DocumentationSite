@@ -1,0 +1,131 @@
+{
+ "slug": "manager_view_of_employee_calen",
+ "title": "Manager View of Employee Calendar",
+ "source": "manager_view_of_employee_calen.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>Access an Employee's Calendar</h2>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_mandash.jpg",
+   "alt": "MyCal_ManDash",
+   "width": 532,
+   "height": 584,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<pre></pre><ul><li>Select Employees\\Employees<ul><li>Select Employee</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_manemp.jpg",
+   "alt": "MyCal_ManEmp",
+   "width": 473,
+   "height": 251,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_mancal.jpg",
+   "alt": "MyCal_ManCal",
+   "width": 574,
+   "height": 562,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Month</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_date.jpg",
+   "alt": "MyCal_Date",
+   "width": 197,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes:<ul><li><strong>[S]</strong>=Schedule information</li><li><strong>[P]</strong>=PTO requests</li><li><strong>[E]</strong>=Expense requests</li><li><strong>[T]</strong>=Training classes</li></ul></li></ul><p>o</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_task.jpg",
+   "alt": "MyCal_Task",
+   "width": 49,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Pending Tasks</p><pre></pre><ul><li>Features same as <a href=\"{{PAGEBASE}}/employee_view_calendar.aspx\">Employee View</a> with exception of Waiting Period restrictions and Blackout Dates<ul><li>If an employee is within the waiting period the pay type selection displays in orange with \"-WP\"  next to the pay type description</li><li>If a Manger creates a request on an Employee's behalf during a Blackout Date, the pay type selection displays in orange with \"-BO\" next to the pay type description</li><li>For additional information on Waiting Period and Blackout Dates see <a href=\"{{PAGEBASE}}/pay_types_companies_admin_setting.aspx\">Pay Types Admin</a><br></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "managerwpex_zoom85.png",
+   "alt": "managerwpex",
+   "width": 260,
+   "height": 332,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If manager submits a request for employee it follows same steps as employee</li><li>PTO request excludes Work Codes marked as Use for EVV in Payroll Preparation &gt; Files &gt; Work Codes &gt; Use for EVV</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workcodesevv.png",
+   "alt": "workcodesevv",
+   "width": 377,
+   "height": 202,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Uses same <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Pay Types Admin settings</a> as employees<ul><li>Example: If \"Verify Hours available\" is checked for selected pay type checks employee's hours available<ul><li>If not enough hours available, displays warning message and manager cannot submit request</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "calendar_nohours.jpg",
+   "alt": "Calendar_NoHours",
+   "width": 242,
+   "height": 101,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>'</p><h2>Accept, Reject or List Employee Requests</h2>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_manreqoptions.jpg",
+   "alt": "MyCal_ManReqOptions",
+   "width": 272,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Accept All:</strong> Accepts all pending requests on calendar</li><li><strong>Reject All: </strong>Rejects all pending requests on calendar</li><li><strong>List All:</strong> Lists all pending PTO requests on calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manmycal_listall.jpg",
+   "alt": "ManMyCal_ListAll",
+   "width": 545,
+   "height": 381,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Manager can approve and/or reject multiple requests at a time if listed</li></ul><p>- See <a href=\"{{PAGEBASE}}/managers.aspx\">PTO Requests</a> for information on approving and/or rejecting requests, including requests pending approval for deletion</p><ul><li>Groups requests with same \"Note type\"  (Drop down vs. text box)</li></ul>"
+  }
+ ]
+}

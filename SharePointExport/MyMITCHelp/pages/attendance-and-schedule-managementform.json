@@ -1,0 +1,567 @@
+{
+ "slug": "attendance-and-schedule-managementform",
+ "title": "Attendance and Schedule Management Form",
+ "source": "attendance-and-schedule-managementform.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to ensure Attendance Records and Requests match Employee Job Activity Pay Rate and corresponding Schedule records by matching Employee, Job, Activity, and Sales Type information to ensure the Sales Type will result in the expected Sales Type for billing purposes<ul><li>Employee Job Activity Pay Rates may also be accessed in MITC RS2 &gt;  Timekeeping &gt;  Advanced Payroll Parameters &gt;  Files</li></ul></li><li>Use to report on Attendance Records and Schedule variances<ul><li>If multiple clock ins \\ outs per schedule use the <a href=\"{{PAGEBASE}}/sched_reports.aspx\">Schedules vs Attendance Report </a></li></ul></li><li>Use to directly add schedules, edit schedules, edit attendance records, add Employee Job Activity Pay Rate records, and edit Employee Job Activity Pay Rate records for applicable employees</li><li>Uses Attendance Records, Attendance Requests, Employee Job Activity Pay Rate, and Schedules:<ul><li>Matches Employee Attendance Records to Employee Schedules based on Employee, Job, Date, and Start and End Times<ul><li>Matches attendance record to schedules that overlaps the most</li></ul></li><li>Matches employee, job and clock-in activity to the fine the corresponding Employee Job Activity Pay Rate's activity record</li><li>Matches Employee Job Activity Pay Rate differential Sales Type to Schedule Sales Type</li></ul></li><li>Shows information where corresponding attendance record or request, Employee Job Activity Pay Rate , and/or schedule does not match and/or a clock-in/out is missing</li></ul><h3>Reports on the following Errors:</h3><table><tbody><tr><td><strong>Error</strong></td><td><strong>Explanation </strong></td></tr><tr><td>Missing In</td><td>Time In (Clock-In) record is missing for Employee</td></tr><tr><td>Missing Out</td><td>Time Out (Clock-Out) record is missing for Employee</td></tr><tr><td>No Activity on Attendance Record</td><td>In Attendance Record \\ Request does not have an Activity Code; Does not correspond to any Employee Job Activity Pay Rate differentials, so cannot be matched to a Sales Type</td></tr><tr><td>No Schedule for Employee</td><td>Cannot be matched to scheduled Sales Type (Must have both Clock-In and Clock-Out record to display)<br>No schedule for employee for the entire reporting date range</td></tr><tr><td>No Schedule for Employee and Job</td><td>Cannot be matched to scheduled Sales Type (Must have both Clock-In and Clock-Out record to display)</td></tr><tr><td>Schedule has no Sales Type assigned</td><td>Cannot be matched to Employee Job Activity Pay Rate differential's Sales Type</td></tr><tr><td>Schedule Sales Type does not match the expected Sales Type from the Pay Rate record</td><td>Schedule's Sales Type does not match the corresponding (Employee and Job match) Employee's Employee Job Activity Pay Rate differential Sales Type</td></tr><tr><td>No Pay Rate records match</td><td>Employee Job Activity Pay Rate differential does not exist for the employee</td></tr><tr><td>No Pay Rate records exist for this Employee and Job combination</td><td>Employee Job Activity Pay Rate differential(s) exist for the employee, but do not correspond to the Attendance Record \\ Requests Employee and Job</td></tr><tr><td>Pay Rate records exist for the Employee and Job, but Activity does not match Activity selected</td><td>Employee Job Activity Pay Rate differential(s) exist for the employee, but Activity does not correspond to the Attendance Record \\ Requests Activity</td></tr><tr><td>Pay Rate records does not have a Sales Type</td><td>Employee Job Activity Pay Rate differential for employee does not have a Sales Type Assigned</td></tr></tbody></table><ul><li>Option to include a records without errors with corresponding <a href=\"{{PAGEBASE}}/attendance-and-schedule-managementform.aspx\">Admin setting</a> enabled</li><li>Uses <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Staff Admin</a> Manager permissions to determine which attendance records and scheduling records can be seen<ul><li>If no Scheduling Manager permissions are set than Manager permissions are used for both viewing, editing, attendance records and schedules</li><li>If Scheduling Manager permissions are set then user may only edit and create schedules for the jobs assigned</li></ul></li><li>Not made for mobile devices</li><li>Includes:<ul><li>Employee Code</li><li>Employee Name</li><li>Job/Client Code</li><li>Job/Client Description</li><li>Job Manager Code</li><li>Job Manager Description</li><li>Date (attendance record and schedule)</li><li>Time In</li><li>In Origin (Source ID)<ul><li>Source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-out</p><ul><li>Time Out<ul><li>Out Origin (Source ID)<ul><li>Source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-out</p><ul><li>Activity (Activity on Time In record)<ul><li>Expected Activity (Activity Code and Description from corresponding Activity Employee Job Pay Rate record)<ul><li>The corresponding attendance record Employee, Job, and clock-in Activity must match the Activity Employee Job Pay Rate record to display</li></ul></li><li>Sch. Start (Schedule start time)</li><li>Sch. Stop (Schedule stop time)</li><li>Scheduled Sales Type (Sales Type Code and Description assigned to the schedule)</li><li>Expected Sales Type (Sales Type Code and Description from corresponding Activity Employee Job Pay Rate record)<ul><li>The corresponding schedule record Employee, Job, Date, and Time (matches to the attendance records with the most overlap) to display</li></ul></li><li>Sch. Sales Type Color (Color Code and Description assigned to the schedule's assigned Sales Type)</li><li><a href=\"{{PAGEBASE}}/attendance-and-schedule-managementform.aspx\">Error(s)</a></li></ul></li></ul><h3>Administrative Settings</h3><h3><strong>[AdministrativeSettingAttendanceAndSchedForm]</strong></h3><ul><li><strong>Allow Admins to Edit Employee Activity Job Pay Rate records:</strong> If checked, myMITC Admins can edit and create Employee Activity Pay Rate records through the form</li><li><strong>Show Records Without Errors: </strong>If checked, form displays attendance records and corresponding schedules without Errors (displays all records)</li><li><strong>Highlight Variances At or Greater then NN Minutes</strong>: Enter between 0 and 99 to report on variances NN minutes above or below comparing scheduled hours to actual hours worked</li></ul><h3> </h3><h3>Companies Admin Settings</h3><h4>Attendance Records</h4>"
+  },
+  {
+   "type": "image",
+   "file": "attschedforattcomp.jpg",
+   "alt": "attschedforattcomp",
+   "width": 480,
+   "height": 490,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employee Edit:</strong> If checked, managers may edit attendance records through the form<ul><li>If unchecked, manager may not edit attendance records through the form</li></ul></li><li><strong>Activity Tracking:</strong> If checked, users may select activity codes when clocking in/out with web clock and submitting attendance requests</li><li><strong>Manager can delete call records:</strong> If checked, managers may delete attendance records through the form<ul><li>If unchecked, manager may not delete attendance records through the form</li></ul></li><li><strong>Max hours between In and Out:</strong> Enter the maximum hours allowed between a clock-in and out<ul><li>Used by form to determine if there are missing in and/or out records</li></ul></li><li><strong>Manager attendance record approval: </strong>If checked, manager can approve their employees attendance records through the form</li><li><strong>Manager must approve all records:</strong> If checked, manager must approve all attendance records for the employee they enter attendance requests for in the form<ul><li>If a manger adds or edits attendance through the form it is not automatically approved, so the manager still has to Approve the records as an attendance requests through<ul><li>Recommended to use if approving attendance records is a centralized responsibility (instead of a responsibility of each manager)</li></ul></li></ul></li></ul><h4>Schedules </h4><h4><strong>[attschedforschedcomp]</strong></h4><ul><li><strong>Show Schedules on the web: </strong>If checked, schedules display on the web</li><li><strong>Allow editing schedules on the web: </strong>If checked, schedules can be edited using MyMITC through the form</li><li><strong>Allow managers to edit schedules on the web: </strong>If checked, managers can edit schedules through the form</li><li><strong>Allow schedules to be added on the web: </strong>If checked, schedules can be added using MyMITC through the form</li><li><strong>Allow manager to add schedules on the web: </strong>If checked, managers can add schedules through the form</li><li><strong>Allow schedules to be deleted on the web: </strong>If checked, schedules can be deleted using MyMITC through the form</li><li><strong>Allow managers to delete schedules on the web: </strong>If checked, managers can delete schedules through the form</li></ul><h3> </h3><h2>Running the Report</h2><ul><li>Enter date range and select filters<ul><li>Use quotations around entered information for exact matches</li><li>Ex: Under the Select Employees, Search \"2004\" would match to an employee with Employee Code 2004</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "aandschedfilters.png",
+   "alt": "Aandschedfilters",
+   "width": 1000,
+   "height": 144,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to advance date range forward and backwards by pay cycle dates</li><li><strong>Show Only GPS Errors:</strong> If selected, displays attendance records with <strong>[globeb]</strong>, <strong>[globeo]</strong>, or <strong>[glober]</strong> for the Time In and/or Time Out record(s)<ul><li>Filter automatically applied when selected - rerunning the report is not needed</li></ul></li><li><strong>Show Only Unapproved:</strong> If selected, displays attendance records with No</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 65,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>, Review</p>"
+  },
+  {
+   "type": "image",
+   "file": "toreviewstatus.jpg",
+   "alt": "toreviewstatus",
+   "width": 65,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>, or Rejected</p>"
+  },
+  {
+   "type": "image",
+   "file": "manrejstatus.jpg",
+   "alt": "manrejstatus",
+   "width": 66,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Manager Attendance Check Status</p><p>oIf selected records with Approved Status</p>"
+  },
+  {
+   "type": "image",
+   "file": "mancheckstatus.jpg",
+   "alt": "mancheckstatus",
+   "width": 70,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>are excluded</p><ul><li><strong>Show Only Missing Records:</strong> If selected, displays records with a Time In or Time Out is missing<ul><li>Filter automatically applied when selected - rerunning the report is not needed</li></ul></li><li><strong>Select Employees (of Attendance Record) </strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs (of Attendance Record) </strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Job Supervisors </strong><ul><li>Include or exclude job supervisors<ul><li>Single click to include job supervisors</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejobsupervisor.png",
+   "alt": "includejobsupervisor",
+   "width": 113,
+   "height": 26,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude job supervisors</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejobsupervisor.png",
+   "alt": "excludejobsupervisor",
+   "width": 111,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Sales Types (of Schedule)</strong><ul><li>Include or exclude sales types<ul><li>Single click to include sales types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includesalestype.jpg",
+   "alt": "Includesalestype",
+   "width": 226,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude sales types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludesalestype.jpg",
+   "alt": "Excludesalestype",
+   "width": 227,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Activities (of Attendance Record)</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 101,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 98,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li><strong>Select Sort </strong>(defaults to Employee)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "aandssort.png",
+   "alt": "aandssort",
+   "width": 207,
+   "height": 150,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 231,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attformpages.jpg",
+   "alt": "attformpages",
+   "width": 133,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to navigate through different pages of the report</p>"
+  },
+  {
+   "type": "image",
+   "file": "attandschedform.jpg",
+   "alt": "attandschedform",
+   "width": 1000,
+   "height": 316,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Viewing Attendance Edit History</h4><p>Users may view attendance edit history similar to myTimesheet and the Daily Report</p><ol><li>Select the <strong>[yellowh]</strong> next to the Time In or Time Out</li></ol><p>2.The edit history displays <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "editattform.jpg",
+   "alt": "editattform",
+   "width": 980,
+   "height": 105,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Editing Attendance Records</h4><p>Users may edit \\ approve attendance records directly from the form if the attendance record \\ requests is within the Pay Cycle Admin editing period</p><p>Examples</p><ul><li>Recommended when Activity is missing from the clock-in attendance record</li></ul><h4><strong>[attformactmissingex]</strong></h4><ul><li>Recommended when the Activity for the clock-in attendance record is incorrect, not corresponding to the Activity Employee Job Pay Rate record</li></ul><h4>oThe the Activity Employee Job Pay Rate may need correction, instead of the attendance record; this will need to be determined on a case-by-case basis</h4><h4><strong>[editattform2]</strong></h4><h4>•Recommended when the start time or end time is incorrect</h4><p>oThe the schedule may need correction, instead of the attendance record; this will need to be determined on a case-by-case basis <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "editattform3.jpg",
+   "alt": "editattform3",
+   "width": 1000,
+   "height": 177,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4><strong>Steps</strong></h4><p>1.Select the Time In or Time Out to submit an attendance requests on behalf of the employee <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "editatt1.png",
+   "alt": "editatt1",
+   "width": 363,
+   "height": 348,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Edit the Time and/or Activity (for clock-in record) if needed and any notes if necessary \\ required<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "ttedit2.png",
+   "alt": "ttedit2",
+   "width": 361,
+   "height": 317,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "ttedit3.jpg",
+   "alt": "ttedit3",
+   "width": 62,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Editing Employee Job Activity Pay Rate Records</h4><h4>Users may edit the differential if the user is a myMITC Admin and the corresponding admin setting is checked </h4><h4>Examples</h4><h4>•Recommended when an Activity Employee Job Pay Rate record exists for the employee and job, but the activity of the attendance record does not match</h4><p>oThe the attendance record may need correction, instead of the Activity Employee Job Pay Rate; this will need to be determined on a case-by-case basis <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "editpp5.jpg",
+   "alt": "editpp5",
+   "width": 1000,
+   "height": 133,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>•Recommended when an Activity Employee Job Pay Rate record exists for the employee and job, but the Sales Type does not match the Scheduled Sales Type</h4><p>oThe Scheduled Sales Type may need correction, instead of the Activity Employee Job Pay Rate; this will need to be determined on a case-by-case basis <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "attformschedsalestype.jpg",
+   "alt": "attformschedsalestype",
+   "width": 1000,
+   "height": 178,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4><strong>Steps:</strong></h4><p>1.Select the <strong>[bluesearch]</strong> next to the record to edit the Activity Employee Job Pay Rate record <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "editpp.jpg",
+   "alt": "editpp",
+   "width": 278,
+   "height": 126,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>2.Select [editpp2] next to the record to edit</h4><p>a.An employee may have multiple Activity Employee Job Pay Rate records for the same job <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "editpp3.jpg",
+   "alt": "editpp3",
+   "width": 280,
+   "height": 267,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>3.Update the Activity and/or Sales Type if needed</h4><h4><strong>[editpp4]</strong></h4><p>4.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "save5.png",
+   "alt": "save5",
+   "width": 63,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>NOTE: </strong>If a record already exists with the same Employee, Job, Activity then a warning displays and a duplicate record may not be saved</p>"
+  },
+  {
+   "type": "image",
+   "file": "ppduplicate.jpg",
+   "alt": "ppduplicate",
+   "width": 278,
+   "height": 270,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Editing Schedules</h4><p>Users may edit schedules directly from the form if companies admin settings allow for the editing of schedules</p><p>Examples</p><ul><li>Recommended when a schedule is missing a Sales Type</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attformschedmissing.jpg",
+   "alt": "attformschedmissing",
+   "width": 1000,
+   "height": 149,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Recommended when the Sales Type assigned to the schedule is incorrect</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attformschedsalestype2.jpg",
+   "alt": "attformschedsalestype2",
+   "width": 1000,
+   "height": 182,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Recommended when the start and end times of the schedule need to be adjusted to match the actual hours worked<ul><li>The attendance record may need correction, instead of the schedule; this will need to be determined on a case-by-case basis</li></ul></li></ul><h4><strong>[editattform3]</strong></h4><p><strong>Steps: </strong></p><ol><li>Select <strong>[ppeditschedule]</strong> next to the record to edit the schedule<ol><li>Edit the Start Time, End Time, and/or Sales Type<ol><li>Copy, Advanced Copy, Advanced Replace, and Advanced Edit are not included and should be competed in Job Schedules</li></ol></li></ol></li></ol><p>b.For more information on editing a schedule see <a href=\"{{PAGEBASE}}/job_schedules.aspx\">Job Schedules</a><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "attformeditschedule.jpg",
+   "alt": "attformeditschedule",
+   "width": 337,
+   "height": 459,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "save5.png",
+   "alt": "save5",
+   "width": 63,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to save the changes made</p><h4> </h4><h4>Adding Schedules</h4><p>Users may add schedules directly from the form if companies admin settings allow for the addition of schedules</p><p>Example</p><ul><li>Recommended when a schedule is missing for the employee and the attendance records are valid <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attformnosched.jpg",
+   "alt": "attformnosched",
+   "width": 1000,
+   "height": 133,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><em>Note: The <strong>[ppeditschedule]</strong> does not display in the Edit column for the record, because there is not a schedule to edit </em></li></ul><p><strong>Steps:</strong></p><ol><li>Select  <strong>[ppaddschedule]</strong> at the top of the report to create a new schedule<ol><li>Select Job, Date, Shift, Start Time, End Time, Employee, and Sales Type (other fields are not required with the form)</li></ol></li></ol><p>a.For more information on creating schedule see <a href=\"{{PAGEBASE}}/job_schedules.aspx\">Job Schedules</a><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "clip0007.jpg",
+   "alt": "clip0007",
+   "width": 337,
+   "height": 464,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "ppaddschedule2.jpg",
+   "alt": "ppaddschedule2",
+   "width": 335,
+   "height": 460,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "save5.png",
+   "alt": "save5",
+   "width": 63,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to save the new schedule record</p><h4> </h4><h4>Adding Employee Job Activity Pay Rate Records</h4><p>Users may add Activity Employee Job Pay Rate records if the user is a myMITC Admin and the corresponding admin setting is checked</p><p>Examples</p><ul><li>Recommended when an Activity Employee Job Pay Rate record does not exist for the employee, job and activity combination, and other records do not need to be edited</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "addppatform.jpg",
+   "alt": "addppatform",
+   "width": 1000,
+   "height": 133,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Recommended when an Activity Employee Job Pay Rate record does not exist for the employee</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ppadd2.jpg",
+   "alt": "ppadd2",
+   "width": 1000,
+   "height": 125,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><em>Note: The </em><strong>[bluesearch]</strong><em> does not display in the Edit column for the record, because there is no Activity Employee Job Pay Rate record to edit </em></li></ul><p><strong>Steps:</strong></p><p>1.Select  <strong>[attformaddpayrate]</strong>  at the top of the report to create a Activity Employee Job Pay Rate record <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "addpprecord.jpg",
+   "alt": "Addpprecord",
+   "width": 277,
+   "height": 265,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Employee, Job, Activity, Sales Type (minimum) Pay Rate, Department, Pay Type may also be assigned but not required<ol><li>Use type to search for each of the fields or</li></ol></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "addpprecord2.jpg",
+   "alt": "addpprecord2",
+   "width": 274,
+   "height": 263,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the <strong>[bluesearch]</strong> to search for the employee, job, activity, or sales, enter search, select <strong>[gosmall2]</strong><ol><li><strong>[bluesearch]</strong>display when over 25 options exist for the field</li></ol></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "addpprecorda.jpg",
+   "alt": "Example of Employee Search",
+   "width": 230,
+   "height": 204,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Example of Employee Search</p>"
+  },
+  {
+   "type": "image",
+   "file": "addpprecord2.jpg",
+   "alt": "addpprecord2",
+   "width": 274,
+   "height": 263,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "save5.png",
+   "alt": "save5",
+   "width": 63,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to save the record</p><p><strong>NOTE: </strong>If a record already exists with the same Employee, Job, Activity then a warning displays and a duplicate record may not be saved</p>"
+  },
+  {
+   "type": "image",
+   "file": "ppduplicate.jpg",
+   "alt": "ppduplicate",
+   "width": 278,
+   "height": 270,
+   "caption": ""
+  }
+ ]
+}

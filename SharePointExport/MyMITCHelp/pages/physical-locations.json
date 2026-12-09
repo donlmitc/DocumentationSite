@@ -1,0 +1,79 @@
+{
+ "slug": "physical-locations",
+ "title": "Physical Locations",
+ "source": "physical-locations.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gpsphysicalloc.jpg",
+   "alt": "GPSPhysicalLoc",
+   "width": 363,
+   "height": 860,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Store addresses and GPS coordinates for Jobs and other locations</li><li>Used for:<ul><li>Clock-in/out GPS coordinate verification</li><li>Geo-fencing</li><li>Mileage verification</li></ul></li><li>Fields<ul><li><strong>Company:</strong> Select companies who will have access to location<ul><li>Select \"All\" for all companies</li></ul></li><li><strong>Location:</strong> Select Location or \"New\"</li><li><strong>Addess Text:</strong> Enter name of location</li><li><strong>Address 1 &amp; 2:</strong> Enter street address</li><li><strong>City:</strong> Enter city</li><li><strong>State:</strong> Enter state</li><li><strong>Zip:</strong> Enter zipcode</li><li><strong>GPS:</strong> Enter GPS coordinates (Optional)<ul><li>Used to calculate estimate of distance</li><li>Format: Latitude -Longitude</li><li>Example: 42.183784 -89.02059</li><li><strong>Note: </strong>GPS coordinates for a stationary computer can vary from actual location<ul><li>If user is clocking in or out from a stationary computer, enter the device's detected GPS coordinates from <a href=\"https://www.google.com/maps/\">Google Maps</a> in addition to actual location</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "googlemapsgps.jpg",
+   "alt": "If geolocation enabled, auto-adds current GPS coordinates to URL",
+   "width": 377,
+   "height": 48,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>If geolocation enabled, auto-adds current GPS coordinates to URL</p><ul><li><strong>Note: </strong>Enter GPS coordinates without the comma<ul><li>Example: 39.3839026 -77.4185472</li><li><strong>Radius:</strong> Use to set allowable radius of employee's physical location when clocking in to a job<ul><li>If not radius is set, the default value is 1000 ft.</li><li>A new default radius can be set in <a href=\"{{PAGEBASE}}/application_settings.aspx\">Application Settings</a></li></ul></li><li><strong>Jobs:</strong> Enter job code(s) to connect the physical location to job(s)<ul><li>If entering multiple job codes separate each code by a comma</li><li>Ex. Client1, Client2, Client3</li></ul></li></ul></li></ul><p><strong>Import\\Update Job Locations</strong></p><ul><li>Use to import job locations from MITC desktop application</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobloc_importloc.jpg",
+   "alt": "JobLoc_importLoc",
+   "width": 228,
+   "height": 86,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select company</li><li>Select \"Go\"</li><li>Imports addresses for each job in company</li></ul><p><strong>Note: </strong>Must have address entered in MITC for procedure to be effective</p>"
+  },
+  {
+   "type": "image",
+   "file": "mitc_jobs.jpg",
+   "alt": "MITC_Jobs",
+   "width": 651,
+   "height": 393,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Exclude Inactive Physical Locations</h2>"
+  },
+  {
+   "type": "image",
+   "file": "inactivelocations.png",
+   "alt": "inactivelocations",
+   "width": 372,
+   "height": 936,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Physical Locations marked as Inactive will be excluded from<ul><li>Web Clock's List of Nearby Jobs</li><li>GPS valid status for attendance records, attendance requests, GSD timecards, and check-ins</li><li>Job Distance for the Availability Criteria in Scheduler</li><li>Available locations when entering an Expense Request</li></ul></li></ul><p><u><strong>Exclude Physical Locations from Web Clock Settings</strong></u></p>"
+  },
+  {
+   "type": "image",
+   "file": "locationsettings.png",
+   "alt": "locationsettings",
+   "width": 698,
+   "height": 628,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Note:</strong> Both settings must be enabled for Inactive Physical Locations to be excluded</p><ul><li>GPS Required to clock in/out<ul><li>Nearby Jobs only</li></ul></li></ul>"
+  }
+ ]
+}

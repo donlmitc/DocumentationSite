@@ -1,0 +1,47 @@
+{
+ "slug": "timecards-by-job",
+ "title": "Timecards by Job",
+ "source": "timecards-by-job.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review and approve timecards for individual jobs</li><li>Includes:<ul><li>Job total hours</li><li>Job budgeted hours</li><li>Variance (Total hours - Budgeted hours)</li><li>Approval check box</li><li>Employee</li><li>Work date</li><li>Start time</li><li>End time</li><li>Hours</li><li>Pay Type</li><li>Work code</li><li>Department</li><li>Comment</li><li>Absent code</li></ul></li></ul><h3>Running the Report</h3><ul><li>Select date range and filters</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcbyjobfiltere.jpg",
+   "alt": "TCbyJobFiltere",
+   "width": 415,
+   "height": 118,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to move date range forward or backwards by pay cycle<ul><li><strong>Job: </strong>Select job</li></ul></li><li>Select \"Go\" to display report</li></ul><p><strong>[GoSmall]</strong></p><ul><li>Displays report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcbyjobreport.jpg",
+   "alt": "TCbyJobReport",
+   "width": 882,
+   "height": 409,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Edit any text box field if within edit time period<ul><li>Work date</li><li>Start time</li><li>End time</li><li>Pay Type</li><li>Work code</li><li>Department</li><li>Comment</li><li>Absent code</li></ul></li><li><strong>Delete:</strong> Delete selected timecard</li><li><strong>AP: </strong>Check box in column to mark timecard approved</li><li><strong>Approve All: </strong>Use to approve all timecards at once</li><li><strong>Append:</strong> Use to add a new timecard</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcbyjobappend.jpg",
+   "alt": "TCbyJobAppend",
+   "width": 312,
+   "height": 312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Save: </strong>Use to save edited records</li></ul>"
+  }
+ ]
+}

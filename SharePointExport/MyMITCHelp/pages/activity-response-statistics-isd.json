@@ -1,0 +1,103 @@
+{
+ "slug": "activity-response-statistics-isd",
+ "title": "Activity Response Statistics Report",
+ "source": "activity-response-statistics-isd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Used to count up the number of times each activity response was selected over a date range and presents the results as a percentage</li><li>Uses  attendance records and the activity documentation responses<ul><li>Used standard permissions (Activity Manager/Admin)</li><li>Report shows each documentation plan/authorization that overlaps with the date range entered</li></ul></li><li>Includes<ul><li>Plan</li><li>Plan start date</li><li>Plan end date</li><li>Activity</li><li>Activity Code</li><li>Activity Start Date</li><li>Activity End Date</li><li>Total Responses</li><li>Note</li><li>Statistics<ul><li>Quantity with no list displays as “Quantity: NN”</li><li>Quantity with list will display the List Admin description</li><li>Hours and Minutes will display “NN Hours”</li><li>Yes and No will display “Yes”, “No”, or “N/A” (if unanswered)</li><li>Monthly Note will just display how many times the record occurred <br></li></ul></li></ul></li></ul><h2>Set Up</h2><ul><li>List Admin Exclude Value setting is used to exclude those responses from totals and statistics percentages</li></ul><p>Located: Manager Dashboard &gt; Admin &gt; List Admin</p>"
+  },
+  {
+   "type": "image",
+   "file": "activityresponsestatisticsreportexclude1.png",
+   "alt": "Activityresponsestatisticsreportexclude1",
+   "width": 756,
+   "height": 204,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Activity “Note” for each activity set up in MITC RS2 &gt; Time and Attendance &gt; Activity Code.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activityrs21_zoom68.png",
+   "alt": "ActivityRS21",
+   "width": 479,
+   "height": 406,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Running the report</h2><p>1. Enter date range and select filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "activityfilter3.png",
+   "alt": "ActivityFilter3",
+   "width": 750,
+   "height": 197,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select A Location: </strong>Check individual Locations &gt; Clients  to view records for select Locations/ Clients only<ul><li>Include Locations/Clients<ul><li>Single click to include Locations/Clients</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activityfilterlocation1_zoom97.png",
+   "alt": "Activityfilterlocation1",
+   "width": 155,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays no reports if none selected</li><li><strong>Select Plan: </strong>Check Individual Staff Plans to view records for select Individual Staff Plans<ul><li>Include or exclude Individual Staff Plans<ul><li>Single click to include Individual Staff Plans</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activityplan1_zoom87.png",
+   "alt": "Activityplan1",
+   "width": 154,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Individual Staff Plans</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activityplan2_zoom88.png",
+   "alt": "Activityplan2",
+   "width": 154,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Individual Staff Plans of selected Location if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays Report</p>"
+  },
+  {
+   "type": "image",
+   "file": "activityresponsereport2.png",
+   "alt": "ActivityResponseReport2",
+   "width": 763,
+   "height": 544,
+   "caption": ""
+  }
+ ]
+}

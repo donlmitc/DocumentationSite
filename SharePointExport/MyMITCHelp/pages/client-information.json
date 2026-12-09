@@ -1,0 +1,19 @@
+{
+ "slug": "client-information",
+ "title": "Client Information",
+ "source": "client-information.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_444c1125.png",
+   "alt": "client info menu",
+   "width": 740,
+   "height": 192,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ClientProfiles/\">Client Profiles </a></li><li><a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/StaffActionPlans/\">Staff Action Plan</a></li><li><a href=\"{{PAGEBASE}}/edit-client-notes.aspx\">Edit Client Notes</a></li><li><a href=\"{{PAGEBASE}}/authorizations-isd.aspx\">Authorizations </a></li><li><a href=\"{{PAGEBASE}}/utilization-report.aspx\">Utilization Report</a></li></ul>"
+  }
+ ]
+}

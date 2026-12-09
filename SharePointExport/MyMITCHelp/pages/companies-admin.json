@@ -1,0 +1,19 @@
+{
+ "slug": "companies-admin",
+ "title": "Companies Admin",
+ "source": "companies-admin.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "compadminmenu.jpg",
+   "alt": "CompAdminMenu",
+   "width": 509,
+   "height": 578,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to enable and disable <a href=\"{{PAGEBASE}}/companies_admin.aspx\">global settings</a> for each company</li><li>Only available to myMITC administrators</li></ul>"
+  }
+ ]
+}

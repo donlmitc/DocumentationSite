@@ -1,0 +1,207 @@
+{
+ "slug": "web_timesheets",
+ "title": "Web Timesheets",
+ "source": "web_timesheets.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to enter attendance or timecard records manually on a timesheet instead of clocking in and out in real time</li><li>Uses <a href=\"{{PAGEBASE}}/employees.aspx\">Employee Job Validations</a></li><li>If Attendance Companies Admin Setting \"<strong>Employee Job Validation Required to Clock in/out\"</strong> is checked, employee must have Employee / Job Validations to enter attendance requests, Enter Time on Timesheet in/out, and Enter Time on Timesheet Hours</li></ul><h2>Staff Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "entertimeontimesheet.jpg",
+   "alt": "entertimeontimesheet",
+   "width": 222,
+   "height": 27,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter time on Time Sheet when checked enables to use either or of the two web timesheets options</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "entertimeontimesheetinout.jpg",
+   "alt": "entertimeontimesheetinout",
+   "width": 232,
+   "height": 50,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If \"in/out\" selected, users enter and edit attendance records manually without submitting attendance requests<ul><li>Must have Enter time on Time Sheet checked</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "entertimeontimesheethours.jpg",
+   "alt": "entertimeontimesheethours",
+   "width": 222,
+   "height": 45,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If \"Hours\" selected, users enter and edit timecard records manually without clocking in and out and submitting attendance requests regularly<ul><li>Must have Enter time on Time Sheet checked</li></ul></li></ul><h2>Using Web Timesheets in/out Option</h2><ul><li>Used by employees to manually create their own attendance records</li><li>Select start date<ul><li>Defaults to current pay cycle</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wts_date.jpg",
+   "alt": "WTS_Date",
+   "width": 676,
+   "height": 198,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter start and end times in spaces<ul><li>Defaults to Job PIN assigned in Employee PINs</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "emppinjobpin_zoom85.png",
+   "alt": "emppinjobpin",
+   "width": 638,
+   "height": 406,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>For more information see documentation on <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/employee_pins.htm\">Employee PINs </a></p>"
+  },
+  {
+   "type": "image",
+   "file": "wts_entertimesclean.jpg",
+   "alt": "WTS_EnterTimesClean",
+   "width": 128,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select NNh to select job and activity</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wts_entertimes.jpg",
+   "alt": "WTS_EnterTimes",
+   "width": 128,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[8]</strong> to add a new attendance record<ul><li>Select Job</li><li>Enter In time</li><li>Enter Activity if required<ul><li>If activity not required, field is grayed out</li><li>Defaults to Activity assigned in Employee PINs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "emppinsact2_zoom85.png",
+   "alt": "emppinsact2",
+   "width": 636,
+   "height": 399,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>For more information see documentation on <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/employee_pins.htm\">Employee PINs</a></p><ul><li>Enter Out time<ul><li>Enter clock-out activity if required<ul><li>If activity not required, field is grayed out</li></ul></li><li>Displays total hours if both in and out filled in</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wts_selectjobact.jpg",
+   "alt": "WTS_SelectJobAct",
+   "width": 382,
+   "height": 161,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[WTS_Forward]</strong>to copy times from the previous day</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wts_copytimes.jpg",
+   "alt": "WTS_CopyTimes",
+   "width": 205,
+   "height": 237,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Using Web Timesheet Hours Option</h2><ul><li>Used by employees to manually create their own timecard records</li><li>Select start date<ul><li>Defaults to current pay cycle</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wts_datehours.jpg",
+   "alt": "WTS_Datehours",
+   "width": 751,
+   "height": 296,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select hours on timesheet</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selecthourshour.jpg",
+   "alt": "selecthourshour",
+   "width": 746,
+   "height": 302,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[timesheethoursplus]</strong> to create new timecard record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "timesheethours.jpg",
+   "alt": "timesheethours",
+   "width": 376,
+   "height": 120,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "afterplushours.jpg",
+   "alt": "afterplushours",
+   "width": 384,
+   "height": 152,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[WTS_mag]</strong> to select Job for timecard</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wts_selectjob.jpg",
+   "alt": "WTS_selectjob",
+   "width": 231,
+   "height": 273,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter total hours for timecard and optionally enter in Comment</li></ul><p>oWhen the new record turns it green it has saved<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "wts_totalhourtiemcard.jpg",
+   "alt": "WTS_totalhourtiemcard",
+   "width": 380,
+   "height": 152,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>After on myTimesheet, total hours will display and tool tip will show 'EE' for employee entered <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wts_hoursfinalts.jpg",
+   "alt": "WTS_hoursfinalTS",
+   "width": 748,
+   "height": 298,
+   "caption": ""
+  }
+ ]
+}

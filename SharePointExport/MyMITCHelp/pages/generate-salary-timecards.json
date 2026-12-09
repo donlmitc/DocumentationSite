@@ -1,0 +1,35 @@
+{
+ "slug": "generate-salary-timecards",
+ "title": "Generate Salary Timecards",
+ "source": "generate-salary-timecards.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to generate timecards for salaried employees</li></ul><h4>Companies Admin Settings</h4>"
+  },
+  {
+   "type": "image",
+   "file": "gensaltc_ca.jpg",
+   "alt": "GenSalTC_CA",
+   "width": 469,
+   "height": 269,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Running the Procedure</h4>"
+  },
+  {
+   "type": "image",
+   "file": "gensalarytc.jpg",
+   "alt": "GenSalaryTC",
+   "width": 592,
+   "height": 230,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select company</li><li>Select Pay Cycle</li><li>Select \"Go\"</li></ul>"
+  }
+ ]
+}

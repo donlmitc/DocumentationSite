@@ -1,0 +1,223 @@
+{
+ "slug": "work_orders",
+ "title": "Work Orders",
+ "source": "work_orders.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "operationsmenu.jpg",
+   "alt": "OperationsMenu",
+   "width": 526,
+   "height": 244,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>RS2 Set Up</h2>"
+  },
+  {
+   "type": "image",
+   "file": "projschedmenu.jpg",
+   "alt": "Located: MITC\\Project Scheduler\\Files",
+   "width": 235,
+   "height": 154,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Located: MITC\\Project Scheduler\\Files</p><h3>Set Up Projects</h3>"
+  },
+  {
+   "type": "image",
+   "file": "projectcode.jpg",
+   "alt": "ProjectCode",
+   "width": 450,
+   "height": 294,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter 5 character code</li><li>Enter description</li><li>Enter notes for<ul><li>Equipment</li><li>Materials</li><li>Personnel</li><li>Work Rules</li></ul></li></ul><h3>Set up Tasks</h3>"
+  },
+  {
+   "type": "image",
+   "file": "pstasks.jpg",
+   "alt": "PSTasks",
+   "width": 496,
+   "height": 369,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter 5 character code</li><li>Enter description</li><li>Use \"Specification\" memo field to enter specific details</li><li>Enter standard billing amount</li><li>Enter standard billing description</li><li>Select sales type</li><li>Select sales tax code</li></ul><h3> </h3><h3>Set Up Work Calendars</h3><h3><strong>[WorkCalendar]</strong></h3><h3> </h3><ul><li>Enter year</li><li>Enter 3 character code</li><li>Enter description</li></ul><h3>Set Up Managers (If Needed)</h3><h3><strong>[PSManagers]</strong></h3><h3> </h3><ul><li>Enter manager code</li><li>Enter name</li><li>Enter alert number</li><li>Enter email address</li></ul><h3>Set Up Priorities</h3><h3><strong>[PSPriorities]</strong></h3><ul><li>Enter 3 character code</li><li>Enter description</li></ul><h2>Permissions</h2><h3>Work Order Admin</h3><ul><li>View and edit today's work orders for all jobs</li><li>View Work Orders by Scheduled Date report for all jobs</li><li>View Work Orders by Date Completed report for all jobs</li><li>Create new work order for all jobs</li><li>View projects for all jobs</li></ul><h3>Manager</h3><ul><li>View and edit today's work orders for assigned jobs</li><li>View Work Orders by Scheduled Date report for assigned jobs</li><li>View Work Orders by Date Completed report for assigned jobs</li><li>Create new work order for assigned jobs</li><li>View projects for assigned jobs</li></ul><h3> </h3><h3>Employee</h3><ul><li>View, edit, and create work orders for their jobs<ul><li>Manager View must be enabled in Companies Admin so Employee View users can create work orders</li></ul></li><li>View Work Orders by Scheduled Date report for their jobs</li><li>View Work Orders by Date Completed report for their jobs</li></ul><h2>Notifications</h2>"
+  },
+  {
+   "type": "image",
+   "file": "workordersdue.jpg",
+   "alt": "WorkOrdersDue",
+   "width": 457,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Red = Overdue</li></ul><p>o</p>"
+  },
+  {
+   "type": "image",
+   "file": "wo_overdue.jpg",
+   "alt": "WO_Overdue",
+   "width": 61,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Number of overdue work orders</p><ul><li>Yellow = Upcoming work orders</li></ul><p>o</p>"
+  },
+  {
+   "type": "image",
+   "file": "pendingworkorders.jpg",
+   "alt": "PendingWorkOrders",
+   "width": 61,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Number of work orders due today</p><ul><li>Select notification to view all incomplete work orders scheduled for current date or before</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todaysworkorders.jpg",
+   "alt": "TodaysWorkOrders",
+   "width": 280,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists incomplete work orders up to current day<ul><li>Yellow = Past due</li><li>Grey = Due today</li></ul></li><li>Filter by project</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "complete.jpg",
+   "alt": "Complete",
+   "width": 91,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to mark complete</p><ul><li>Select <strong>[OpenArrow]</strong> to view work ticket information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todayswo_ticketinfo.jpg",
+   "alt": "TodaysWO_TicketInfo",
+   "width": 273,
+   "height": 93,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[OpenArrow]</strong> to view additional information if included in work order<ul><li>Work Rules<ul><li>Personnel</li><li>Equipment</li><li>Materials</li><li>Tasks</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todayswo_tasks.jpg",
+   "alt": "TodaysWO_Tasks",
+   "width": 273,
+   "height": 114,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Ticket Number to view or edit work ticket</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todayswo_editticket.jpg",
+   "alt": "TodaysWO_EditTicket",
+   "width": 514,
+   "height": 388,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Manager Dashboard</h2><h3>❖ <a href=\"{{PAGEBASE}}/todays-work-orders.aspx\">Todays Work Orders</a></h3><h3>❖ <a href=\"{{PAGEBASE}}/work-orders-by-scheduled-date.aspx\">Work Orders By Scheduled Date</a></h3><h3>❖ <a href=\"{{PAGEBASE}}/work-orders-by-date-completed.aspx\">Work Orders By Date Completed</a></h3><h3>❖ <a href=\"{{PAGEBASE}}/new-work-orders.aspx\">New Work Orders</a></h3><h3>❖ <a href=\"{{PAGEBASE}}/projects.aspx\">Projects</a></h3><h3>❖ <a href=\"{{PAGEBASE}}/work-crews.aspx\">Work Crews</a></h3><h3> </h3><h3>Inspection Report</h3><ul><li>Use to track inspection statistics</li><li>Calculates employee average score</li><li>Counts number of each response type</li><li>Sorts by Employee code</li><li>Includes:<ul><li>Employee</li><li>Average</li><li>Response type count</li><li>Rating by Job graph</li><li>Rating by Activity graph</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "inspectionreport.jpg",
+   "alt": "InspectionReport",
+   "width": 430,
+   "height": 602,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h2>Client View Options</h2><ul><li>See <a href=\"{{PAGEBASE}}/consumerview.aspx\">Consumer View</a> for set up</li></ul><h3>New Request</h3><ul><li>Enable clients to submit Work Orders Requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_clientrequest.jpg",
+   "alt": "WO_ClientRequest",
+   "width": 333,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select project</li><li>Enter request description</li><li>Select save</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_savedclientrequest.jpg",
+   "alt": "WO_SavedClientRequest",
+   "width": 335,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Creates a pending work ticket</li></ul><h3>Pending Requests</h3><ul><li>Enables clients to view pending work orders (work orders that have not been approved)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pendingwo.jpg",
+   "alt": "PendingWO",
+   "width": 442,
+   "height": 226,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select work order number to view and/or edit request</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_request.jpg",
+   "alt": "WO_Request",
+   "width": 331,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Work Orders</h3><ul><li>Enables clients to view status of current work orders and track work order history</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_clientwo.jpg",
+   "alt": "WO_ClientWO",
+   "width": 534,
+   "height": 297,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select work order number to view detailed information and status</li></ul><h3> </h3>"
+  }
+ ]
+}

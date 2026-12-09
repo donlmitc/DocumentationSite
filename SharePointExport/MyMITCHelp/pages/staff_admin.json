@@ -1,0 +1,275 @@
+{
+ "slug": "staff_admin",
+ "title": "Staff Admin",
+ "source": "staff_admin.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "sa_adminmenu.jpg",
+   "alt": "SA_AdminMenu",
+   "width": 490,
+   "height": 188,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>User Access Levels</h2><ul><li>Administrator<ul><li>Assigns rights to MyMITC, employees &amp; jobs</li><li>Access to all <a href=\"{{PAGEBASE}}/administrative_settings.aspx\">Control Panel</a> settings</li></ul></li><li>Manager<ul><li>Access to employee information based on Staff Admin settings</li><li>Access to <a href=\"{{PAGEBASE}}/managers.aspx\">Manager Dashboard</a></li><li>Approve PTO requests</li><li>Approve timecards</li></ul></li><li>Employee<ul><li>Clock-in/out</li><li>View Timesheets<ul><li>Submit change requests (If allowed)</li></ul></li><li>View Phone List</li><li>View Benefits</li><li>View Schedules on My Calendar<ul><li>Submit PTO requests</li><li>Submit Expense Reimbursement requests</li></ul></li><li>Register for training classes</li></ul></li></ul><h2>Administrative Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_settingsmenu.jpg",
+   "alt": "SA_SettingsMenu",
+   "width": 225,
+   "height": 48,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "sa_settings.jpg",
+   "alt": "SA_Settings",
+   "width": 440,
+   "height": 317,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use subsequent options to refine employee list manager can access</li><li><strong>Option 1: </strong>Manager views employees who clock in to and/or have an attendance request for a Job PIN(s) in manager's access list<ul><li>Example:<ul><li>Manager's Job PIN list: 100,101</li><li>Manager can view all employees who clock in and/or have an attendance request(s) to Jobs 100 or 101</li></ul></li><li>By default this last 24 days, but can be customized if necessary; contact MITC for details<ul><li>Default may be overridden with <a href=\"{{PAGEBASE}}/application_settings.aspx\">callDays</a> Application setting</li></ul></li></ul></li><li><strong>Option 2:</strong> Manager views employees who are assigned a Job PIN in manager's access list as their home job<ul><li>Assign home job in MITC desktop application in Employees</li><li>Example:<ul><li>Manager's Job PIN list: 100,101</li><li>Manager can view all employees who have jobs 100 or 101 assigned as their home job</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "homejob.jpg",
+   "alt": "HomeJob",
+   "width": 484,
+   "height": 312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Option 3:</strong> Manager views employees who clock in to jobs assigned a manager code listed in manager's manager ID box<ul><li>Example:<ul><li>Manager ID in My MITC: 200</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sa_managerex.jpg",
+   "alt": "SA_ManagerEx",
+   "width": 570,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Jobs assigned manager code 200 in MITC desktop application: 100, 101, 102</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_managerid.jpg",
+   "alt": "Jobs_ManagerID",
+   "width": 484,
+   "height": 312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Manager views all employees who clock in to jobs 100, 101 or 102</li><li><strong>Option 4:</strong> Manager views employees who are assigned a home job that is assigned the manager code listed in manager's manager ID box<ul><li>Example:<ul><li>Manager ID in My MITC: 300</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "staffadminmanager.png",
+   "alt": "staffadminmanager",
+   "width": 560,
+   "height": 225,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Jobs assigned manager code 201 in MITC desktop application: 100,101,102</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_managerid.jpg",
+   "alt": "Jobs_ManagerID",
+   "width": 484,
+   "height": 312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Manager views all employees whose home job is job 100, 101 or 102</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "homejob.jpg",
+   "alt": "HomeJob",
+   "width": 484,
+   "height": 312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Select Employee</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_emp1.jpg",
+   "alt": "SA_Emp1",
+   "width": 624,
+   "height": 234,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employee Filter: </strong>Sets filter for Employee drop down list</li><li><strong>Employee Sort:</strong> Select sort order for Employee drop down list<ul><li>Example: If \"ID\" selected, sorts by Employee ID (code)</li></ul></li><li><strong>List Employees With:</strong><ul><li><strong>Access:</strong> Lists all users with MyMITC Access</li><li><strong>Managers Access:</strong> Lists all users with manager access</li><li><strong>Admin Access:</strong> Lists all users with admin access</li><li><strong>Inactive Access:</strong> Lists all users who are inactive or terminated in MITC desktop application</li><li><strong>Locked Out:</strong> Lists all users who are locked out because of too many failed login attempts</li></ul></li><li>Use letters to list employees whose last name begins with selected letter</li></ul><h2>User Information</h2><h2>• Select to view a history of users change of permissions o Includes: ▪ Date change was made ▪ Field that was change ▪ Old Value ▪ New Value ▪ Employee Code (who made the change) ▪ Last Name (who made the change) ▪ First Name (who made the change) Example: • Name: Employee name (From MITC desktop application) • Company: Company name (From MITC desktop application) • User Name: Employee's user name o Default user name is Employee ID o Field will be blank until user name changed • Password: User's password o Default password is Employee PIN ▪ Password Rules set up in MITC RS2 &gt;  Utilities &gt;  Password Rules must be followed when updating \\ changing passwords - When Password Rules are changed in MITC RS2 myMITC must be restarted for the rules to take effect • Confirm Password: Reenter password to verify accuracy o Password Rules set up in MITC RS2 &gt;  Utilities &gt;  Password Rules must be followed when updating \\ changing passwords ▪ When Password Rules are changed in MITC RS2 myMITC must be restarted for the rules to take effect • MyMITC Admin: If checked, user has full admin access to MyMITC on the web o Assigns rights to MyMITC, employees &amp; jobs • Employee ID: Employee code (From MITC desktop application) • Employee PIN: Employee PIN (From MITC desktop application) • Manager: Manager code o Lists all managers who can view employee • Last logon: Displays last date employee logged on up to 90 days o Also displays a link to unlock users after too many log on attempts • History: Use to view user's myMITC usage history Employee History Report o Includes: ▪ IP Address ▪ Date and time ▪ Page Count (Number of pages accessed) o Use to view more details o Note: Records remain for 30 days o Learn more about myMITC Security • See What They See: Use to verify permissions o Displays My MITC logged in as selected user MyMITC Access • Location: User defined field • Room: User defined field • Phone: Enter phone number o Used to populate phone list (If not pulled from MITC) • MyMITC Access: If checked, user can access myMITC • Disable Edit: Disables ability to edit anything on the web o Use to give managers and/or employees ability to view, but not edit employee information • Disable Time Sheet: If checked, disables timesheet • Disable Pay History: If checked, disables access to Pay History • Disable My Benefits: If checked, disables access to myBenefits • Disable PTO Requests: If checked, disables access to submit PTO requests on myCalendar • Disable My Training: If checked, disables access to My Training • Disable Home Address: If checked, disables ability to view home addresses on myMITC • Disable My Calendar: If checked, disables access to My Calendar • Disable Clock in/out: If checked, disables ability to clock-in/out on the web • Disable Phone List: If checked, disables access to phone list • Enter Time on Time Sheet: If checked, enables employee to manually enter time on time sheet o in/out: If selected, enables employees to manually enter attendance records on myTimesheet o Hours: If selected, enables employees to manually enter timecard records on myTimesheet • No Approval for attendance requests: If checked, selected employee's attendance requests are automatically approved</h2><h2>Manager Access</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_manager.jpg",
+   "alt": "SA_Manager",
+   "width": 566,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Note: </strong>Must run Employee Updater for all changes to take effect</li><li><strong>Manager: </strong>Check for staff manager access<ul><li>Permissions give manager access to time and attendance and schedules, unless the scheduling manager check box is checked<ul><li>If the <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/StaffandClientSchedules/\">scheduling manager</a> check box is checked manager will only see schedules for jobs assigned</li></ul></li></ul></li><li><strong>Client Timesheet Manager:</strong> If checked, gives manager access to only <a href=\"http://mitcsolutions.com/documentation/MyMITCfortheWeb/ClientTimesheetsReportApproval/index.html\">client timesheets</a></li><li><strong>Manager ID: </strong>Enter manager ID<ul><li>May also be used to assign Primary Manager permissions to GSD Activity Documentation Managers (without staff manager) access; see <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service Documentation (ISD)</a> for additional details</li><li>First manager ID is primary manager ID<ul><li>Example:<ul><li>If Manager ID displays 300,100</li><li>Employees assigned to Manager 300 in MITC RS2 application will be manager's main employee group<ul><li>Green \"P\" designates employee's primary manager</li></ul></li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "staffadmin_employeeinfoman.jpg",
+   "alt": "StaffAdmin_EmployeeInfoMan",
+   "width": 549,
+   "height": 98,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Manager will be able to view employees assigned to Manager 100, but won't be listed as their primary manager<ul><li>Note: Crosses companies<ul><li>Use different manager IDs in each company</li></ul></li></ul></li><li><strong>Job PINs: </strong>List job PINs for jobs Manager can view<ul><li>List individual jobs: 100,101,102</li><li>View a range of jobs: between '100' and '300'<ul><li>Manager can view all jobs with a job PIN between 100 and 300</li><li><strong>Note: </strong>Use only if all Job PINs are the same length</li></ul></li><li>Specify company: Company|100,101,102<ul><li>Multiple companies:   Company1|100,101,102|Company2|100,101,102</li></ul></li><li>View all employees in all companies: *</li><li>View all employees in one specific company: Company|*</li></ul></li><li><strong>Show Employees: </strong>Lists employees Manager can view using Employee Codes<ul><li>Crosses companies</li><li>List individual employees: 1000,1001,1002</li><li>Specify company: Company|1000,1001,1002<ul><li>Multiple companies:   Company1|1000,1001,1002|Company2|1000,1001,1002</li><li><strong>Note:</strong> Use if the same employee codes are used in multiple companies</li></ul></li><li>View all employees in all companies: *</li><li>View all employees in one specific company: Company|*</li></ul></li><li><strong>Block Employees: </strong>Lists employees manager <strong>can't </strong>see<ul><li>Crosses companies</li><li>List individual employees: 1000,1001,1002</li><li>Specify company: Company|1000,1001,1002<ul><li>Multiple companies:   Company1|1000,1001,1002|Company2|1000,1001,1002</li><li><strong>Note:</strong> Use if the same employee codes are used in multiple companies</li></ul></li></ul></li><li><strong>Disable Time Card Edits:</strong> If checked, disables ability to edit timecards by individual user when companies admin setting for \"Edit Timecards\" is set to \"Yes\"</li><li><strong>Edit Time Cards: </strong>If checked, enables ability to edit timcards by individual user when companies admin setting for \"Edit Timecards\" is set to \"No\"</li><li><strong>Approve Time Card Only:</strong> If checked, manager can only approve time cards</li><li><strong>Allow Editing of Job Block Out Dates:</strong> If checked, manager or admin can create, edit, and delete Attendance Block Out dates in myMITC</li><li><strong>Client Profile Admin:</strong> If checked, user is assigned Client Profile Admin permissions to be used with <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ClientProfiles/staff-admin.html\">Client Profiles</a><ul><li>Setting displays in manager section if <a href=\"{{PAGEBASE}}/individual_service.aspx\">Individual</a> or <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group</a> Service Documentation is not available</li></ul></li></ul><h3> </h3><h3>See Staff and Client Schedules Documentation for Related Staff Admin Set Up</h3><h3> </h3><h2>Activity Documentation/myEVV Menu Access</h2><h2>[ActivityDoc]</h2><p><strong>Note:</strong> Must have <a href=\"{{PAGEBASE}}/individual_service.aspx\">Individual</a> Service or <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group</a> Service Documentation installed</p><ul><li>Activity Documentation Managers may also use Primary Manager ID permissions in the <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Manager Access</a> section (for additional details see  <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service Documentation (ISD))</a></li><li><strong>Activity Documentation Admin:</strong> If checked, has full access to <a href=\"{{PAGEBASE}}/individual_service.aspx\">Individual Service</a> and <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service</a> Documentation settings</li><li><strong>Activity Documentation Manager:</strong> If checked, has manager level access to  <a href=\"{{PAGEBASE}}/individual_service.aspx\">Individual Service</a> and <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service</a> Documentation settings</li><li><strong>Manager ID: </strong>Varies between<a href=\"{{PAGEBASE}}/individual_service.aspx\"> Individual</a> and <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service</a> Documentation</li><li><strong>Jobs: </strong>Lists jobs Activity Documentation Manager can view<ul><li><strong>Note: </strong>Job codes are case sensitive</li><li>List individual job codes: Client1, Client2<ul><li>For Individual Service Documentation (ISD) list the Jobs as clients the user may view</li><li>For Group Service Documentation (ISD) list the Home Jobs of the clients (employees) to assign access (for additional details see  <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service Documentation (ISD))</a><ul><li>If the Activity Documentation user is also a Manager clients (employees) are also assigned through the Primary Manager ID</li></ul></li></ul></li><li>Specify company: Company|Client1<ul><li>Multiple companies:   Company1|Client1|Company2|Client2</li></ul></li><li>View all jobs in the users company: *</li><li>View all jobs in one specific company: Company|*</li></ul></li><li><strong>Edit Documentation Plan:</strong> If checked, has access to Edit Documentation Plan in <a href=\"{{PAGEBASE}}/individual_service.aspx\">Individual Service Documentation (ISD)</a> for the jobs they are assigned, even if the user is not an Activity Documentation Admin and/or has access to Edit Authorized Services in <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service Documentation (ISD) </a></li><li><strong>Client Profile Admin:</strong> If checked, user is assigned Client Profile Admin permissions to be used with <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ClientProfiles/staff-admin.html\">Client Profiles</a></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sa_documentation.jpg",
+   "alt": "SA_Documentation",
+   "width": 564,
+   "height": 211,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Note:</strong> Use to view EVV and Dashboard reports without full documentation access installed for <a href=\"{{PAGEBASE}}/client-billing--billing-prepar.aspx\">ISD</a> and <a href=\"{{PAGEBASE}}/client-billing--group-billing.aspx\">GSD</a></p><ul><li><strong>Client Billing Admin: </strong>If checked, user has access to view and edit activity documentation for all jobs</li><li><strong>Client Billing Manager: </strong>If checked, user has access to view and edit activity documentation for assigned jobs</li><li><strong>Client Profile Admin:</strong> If checked, user has Client Profile Admin permissions for Client Profiles</li><li><strong>Manager ID: </strong>Varies between<a href=\"{{PAGEBASE}}/individual_service.aspx\"> Individual</a> and <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service</a> Documentation</li><li><strong>Jobs: </strong>Lists jobs Activity Documentation Manager can view</li></ul><h2>MyTraining Permissions</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_training.jpg",
+   "alt": "SA_Training",
+   "width": 565,
+   "height": 112,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to assign <a href=\"{{PAGEBASE}}/my_training.aspx\">My Training Access Level</a></li><li><strong>Training Admin:</strong><ul><li>User can:<ul><li>See create new classes, add, edit, and copy classes for all trainings</li><li>Approve registration requests for all employees</li><li>Register employees manually</li></ul></li></ul></li><li><strong>Instructor:</strong> If checked, user has instructor level access to MyTraining<ul><li>User can:<ul><li>Create new classes, add, edit and copy classes for trainings assigned to user</li><li>Approve registration requests related to trainings assigned to user</li></ul></li><li>If checked, user displays in \"Instructor\" drop down menu</li></ul></li></ul><h2>Operations</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_operations.jpg",
+   "alt": "SA_Operations",
+   "width": 568,
+   "height": 257,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Work Orders</h3><ul><li><strong>Work Order Admin: </strong>If checked, has full access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a></li><li><strong>Manager View Option 1: </strong>If checked, all managers have manager level access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a> seeing and editing information corresponding for the jobs they are assigned<ul><li>If \"Work Orders Managers View\" is enabled, in Companies Admin, Staff Admin option to disable manager view per user</li><li>Employees only have view only capabilities for the jobs they are assigned</li></ul></li><li><strong>Manager View Option 2 (recommended):</strong> If not checked, overall no users have access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a><ul><li>If \"Work Orders Manager View\" is disabled, in Companies Admin, Staff Admin option to enable manager view per user</li><li>Employee only have view only capabilities<ul><li>The Job Codes would need to be entered for the jobs the user should be allowed to see</li></ul></li></ul></li><li><strong>Employee View Option 1:</strong> If checked, all users including employees and managers would be in view only mode for <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a><ul><li>If \"Work Orders Employee View\" is enabled, in Companies Admin, Staff Admin option to disable employee view per user</li></ul></li><li><strong>Employee View Option 2 (recommended):</strong> If not checked, overall no users have access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a><ul><li>If \"Work Orders Employee View\" is disabled, in Companies Admin, Staff Admin option to enable employee (read only) view per user<ul><li>The Job Codes would need to be entered for the jobs the user should be allowed to see</li></ul></li></ul></li><li>When setting up access only Manager View or Employee View would be turned on, not both at the same time.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workorders_ca.jpg",
+   "alt": "Companies Admin",
+   "width": 433,
+   "height": 139,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Companies Admin</p>"
+  },
+  {
+   "type": "image",
+   "file": "sa_wo.jpg",
+   "alt": "Staff Admin",
+   "width": 511,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Staff Admin</p><ul><li><strong>Jobs: </strong>Lists jobs Work Order Manager can view<ul><li><strong>Note: </strong>Job codes are case sensitive</li><li>List individual job codes: Client1, Client2</li><li>To view across companies user must be a Work Order Admin</li></ul></li><li><strong>Employee View:</strong> If checked, has employee level access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a></li></ul><h3>Equipment Tracking</h3><ul><li><strong>Equipment Admin: </strong>If checked, has full access to <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a></li><li><strong>Manager View Option 1: </strong>If checked, all managers have manager level access to <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a> seeing and editing information corresponding for the jobs they are assigned<ul><li>If \"Equipment Managers View\" is enabled, in Companies Admin, Staff Admin option to disable manager view per user</li><li>Employees only have view only capabilities for the jobs they are assigned</li></ul></li><li><strong>Manager View Option 2 (recommended):</strong> If not checked, overall no users have access to <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a><ul><li>If \" Equipment Manager View\" is disabled, in Companies Admin, Staff Admin option to enable manager view per user</li><li>Employee only have view only capabilities<ul><li>The Job Codes would need to be entered for the jobs the user should be allowed to see</li></ul></li></ul></li><li><strong>Employee View Option 1:</strong> If checked, all users including employees and managers would be in view only mode for <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a><ul><li>If \"Equipment View\" is enabled, in Companies Admin, Staff Admin option to disable employee view per user</li></ul></li><li><strong>Employee View Option 2 (recommended):</strong> If not checked, overall no users have access to <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a><ul><li>If \"Equipment Employee View\" is disabled, in Companies Admin, Staff Admin option to enable employee (read only) view per user<ul><li>The Job Codes would need to be entered for the jobs the user should be allowed to see</li></ul></li></ul></li><li>When setting up access only Manager View or Employee View would be turned on, not both at the same time.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workorders_ca.jpg",
+   "alt": "Companies Admin",
+   "width": 433,
+   "height": 139,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Companies Admin</p>"
+  },
+  {
+   "type": "image",
+   "file": "sa_et.jpg",
+   "alt": "Staff Admin",
+   "width": 495,
+   "height": 79,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Staff Admin</p><ul><li><strong>Jobs: </strong>Lists jobs Equipment Tracking Manager can view<ul><li><strong>Note: </strong>Job codes are case sensitive</li><li>List individual job codes: Client1, Client2</li><li>To view across companies user must be an Equipment Admin</li></ul></li></ul><h2>Consumer View &amp; Consumer Manager View Access</h2><ul><li>Consumer view must be turned in Companies Admin for the user's company for Staff Admin settings to display</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "consumerviewstaffadmin.png",
+   "alt": "consumerviewstaffadmin",
+   "width": 560,
+   "height": 347,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Consumer View: </strong>Use to give consumers access to relevant information on My MITC</li><li>Consumer View user must exist as an employee in the company for Consumer View access<ul><li>If Consumer View user must access Consumer View for different companies the Consumer must exist as an employee in each company (with different log ins for each company)</li></ul></li><li>When given access, a Client Reports tab is used to access the reports that hold the relevant information</li><li>Requires separate license</li><li><strong>Attendance Record Report: </strong>If checked, consumer can view Attendance Record Report</li><li><strong>Schedule Report: </strong>If checked, consumer can view Schedule Report</li><li><strong>Time Card Report: </strong>If checked, consumer can view Timecard Report</li><li><strong>Billing Reports:</strong> If checked, enables consumer view Utilization Report</li><li><strong>Check In Report:</strong> If checked, consumer can view Check In Report</li><li><strong>Schedule Calendar:</strong> If checked, consumer can view Schedule Calendar</li><li><strong>Work Orders:</strong> If checked, allows user to create work orders in consumer view and view work orders created in consumer view until it is completed</li><li><strong>Service Documentation Reports:</strong> If checked, Service Report (Individual Service Documentation (ISD) Detail Report) displays in Advanced Consumer View<ul><li>Must be used with Advanced Consumer permissions</li></ul></li><li><strong>Advanced Consumer:</strong> If checked, user has access to PTO Requests and Expenses Request Client Dashboard notifications, and Daily Report in Consumer view<ul><li>User will only be able to view\\ approve records through Consumer View for the Jobs assigned</li><li>Consumer Manager also needs Consumer View checked</li><li>Requires separate license</li></ul></li><li><strong>Manager ID: </strong>Lists Manager IDs for user to view Jobs with corresponding Manager IDs in MITC RS2</li><li><strong>Jobs: </strong>Lists jobs Consumer can view<ul><li><strong>Note: </strong>Job codes are case sensitive</li><li><strong>Note: </strong>Supports cross company  permissions</li></ul></li><li>Enables Consumer View User to view jobs from another company</li><li>Enter: Company|Job<ul><li>For multiple jobs, separate each job with \",\"</li><li>For multiple companies, separate each company with \"|\"</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_crosscompperm1.jpg",
+   "alt": "CV_CrossCompPerm1",
+   "width": 392,
+   "height": 99,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "cv_crosscompperm2.jpg",
+   "alt": "CV_CrossCompPerm2",
+   "width": 422,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Jobs permissions with one job                                                                                                                                                                        Jobs permissions with two  jobs</p><h2>Memo</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_memo.jpg",
+   "alt": "SA_Memo",
+   "width": 552,
+   "height": 133,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to store notes about employee</li></ul>"
+  }
+ ]
+}

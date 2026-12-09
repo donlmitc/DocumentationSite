@@ -1,0 +1,19 @@
+{
+ "slug": "access-levels",
+ "title": "Access Levels",
+ "source": "access-levels.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "accesslevels.jpg",
+   "alt": "accesslevels",
+   "width": 570,
+   "height": 719,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Only accessible by myMITC Admins</li><li>Use to set up Session Timeout, Activity Timeout, <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/TwoFactorAuthentication/\">2FA</a> per Access Groups and Access Levels</li><li>Contact MITC for additional information</li></ul>"
+  }
+ ]
+}

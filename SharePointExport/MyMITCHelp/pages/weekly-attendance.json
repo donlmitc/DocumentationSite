@@ -1,0 +1,151 @@
+{
+ "slug": "weekly-attendance",
+ "title": "Weekly Attendance",
+ "source": "weekly-attendance.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review Weekly Attendance Records</li><li>Use to calculate variance between Budgeted Hours and  Actual Hours worked</li><li>Sorts by: Employee and Job</li><li>Includes:<ul><li>Employee Code</li><li>Employee Name</li><li>Employee Title</li><li>Employee Department</li><li>Job</li><li>Activity Code</li><li>Work Date</li><li>Time in</li><li>Time out</li><li>Total Hours per Day</li><li>Total Hours per Week</li></ul></li><li>Displays missing punches using asterisks in date and time</li></ul><h2>Set Up</h2>"
+  },
+  {
+   "type": "image",
+   "file": "weeklybudgetsetup.png",
+   "alt": "weeklybudgetsetup",
+   "width": 926,
+   "height": 600,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Budget is calculated from Budget Hours field in RS2 Locations \\ Job</li><li><strong>Note: </strong>Must have both a Clock In and Clock Out record to be included in Total reported hours</li></ul><h2>Administrative Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyadminsettings.png",
+   "alt": "weeklyadminsettings",
+   "width": 209,
+   "height": 226,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>•Hide Employee ID: displays Employee name only</h2><h2>•Show Department instead of Title: removes Title and displays Employee's department instead</h2><h2>•Round Time: rounds reported clock-in and out time to the nearest minute</h2><h2>•Show hours minutes: shows total times in hours and minutes instead of decimal format</h2><h2>•Show Budgets: displays job's budgeted hours and variance on report by calculating the difference between hours worked</h2><h2>Running the Procedure</h2><ul><li>Enter date range and select filters</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attendanceemp.jpg",
+   "alt": "attendanceemp",
+   "width": 810,
+   "height": 231,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to advance date range forward and backwards by pay cycle dates</li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 101,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 98,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 219,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display report</p><ul><li><strong>Note: </strong>1 Job displayed per page</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyreport.png",
+   "alt": "weeklyreport",
+   "width": 1000,
+   "height": 353,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Final page of report gives weekly total of all jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "weeklytotals.png",
+   "alt": "weeklytotals",
+   "width": 1000,
+   "height": 210,
+   "caption": ""
+  }
+ ]
+}

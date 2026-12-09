@@ -1,0 +1,71 @@
+{
+ "slug": "budget-summary-report-by-day",
+ "title": "Budget Summary Report by Day",
+ "source": "budget-summary-report-by-day.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Compares schedule to budgets (from Jobs in MITC RS2) and actual hours worked</li><li>Data from attendance records and archived attendance records databases</li><li>Sort by:<ul><li>Date</li><li>Job</li><li>Actual Time (least to greatest)</li></ul></li><li>Includes the following information per day:<ul><li>Job code</li><li>Job location</li><li>Budget (Budgeted hours)</li><li>Schedule (Scheduled hours)</li><li>Variance (Budgeted hours - Scheduled hours)</li><li>% (Percent of budgeted hours scheduled)</li><li>Actual (Hours worked)</li><li>Variance (Budgeted hours - Actual hours)</li><li>% (Percent of budgeted hours actually worked)</li><li>Missing Punches</li><li>Total time per activity</li></ul></li><li>Includes totals summary for date range:<ul><li>Job code</li><li>Job location</li><li>Budget (Budgeted hours)</li><li>Schedule (Scheduled hours)</li><li>Variance (Budgeted hours - Scheduled hours)</li><li>% (Percent of budgeted hours scheduled)</li><li>Actual (Hours worked)</li><li>Variance (Budgeted hours - Actual hours)</li><li>% (Percent of budgeted hours actually worked)</li><li>Missing Punches</li></ul></li></ul><h3>Administrative Settings</h3><h3><strong>[budget report admin setting]</strong></h3><ul><li>Round Time: Use to enable 7 \\ 8 rounding</li><li>Split Records at midnight: Use to split all overnight shifts and report the hours worked for each day separately<ul><li><strong>Note: </strong>Any overnight shift that is started with a clock-in date before the start of the reporting date range, will be split at midnight to only include the hours worked if the shift carries over into a specified date range</li></ul></li></ul><h4>Running the Report</h4>"
+  },
+  {
+   "type": "image",
+   "file": "brs2_filter.png",
+   "alt": "brs2_filter",
+   "width": 430,
+   "height": 242,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select date range</li><li><strong>Job: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select sort order</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 231,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display report</p>"
+  },
+  {
+   "type": "image",
+   "file": "bsr2_report.png",
+   "alt": "BSR2_report",
+   "width": 556,
+   "height": 439,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Export to Excel\" to export report to Excel</li></ul>"
+  }
+ ]
+}

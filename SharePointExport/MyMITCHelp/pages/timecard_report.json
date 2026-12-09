@@ -1,0 +1,31 @@
+{
+ "slug": "timecard_report",
+ "title": "Timecard Report",
+ "source": "timecard_report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view timecards for jobs user has permission to view</li><li>Includes:<ul><li>Approval</li><li>Employee code</li><li>Work Date</li><li>Start</li><li>End</li><li>Hours worked</li><li>Pay Type</li><li>Work Code (WC)</li><li>Comment</li><li>ABS (Absent Code)</li></ul></li></ul><h3>Running the Report</h3><ol><li>Select date range and Job</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "cv_tcdate.png",
+   "alt": "CV_TCDate",
+   "width": 381,
+   "height": 104,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select \"Go\"</li></ol><p><strong>[GoSmall]</strong></p><ol><li>Report displays</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "cv_tcr.jpg",
+   "alt": "CV_TCR",
+   "width": 676,
+   "height": 357,
+   "caption": ""
+  }
+ ]
+}

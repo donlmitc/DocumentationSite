@@ -1,0 +1,19 @@
+pages: 229 (222 in TOC, 7 linked but not in TOC)
+image blocks: 2455
+files copied to images/: 1926
+empty pages: 0 []
+warnings: 24
+
+broken external link dropped: http: > > www.mymitc.com
+image inside table cell shown as text: appsettings1.png
+link to missing file: Client Profiles
+link to missing file: myMITCEmployeeSelfSchedulingGuide.pdf
+link to missing file: myMITCISDEditClientNotes.pdf
+missing image: activitydoc.jpg
+missing image: dashdebug.jpg
+missing image: err.png
+missing image: evs.png
+missing image: listview.jpg
+missing image: mycalendarsettings.jpg
+missing image: schedulingstaffadmin.jpg
+missing image: uniform_blue_blocks.png

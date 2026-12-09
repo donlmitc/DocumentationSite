@@ -1,0 +1,23 @@
+{
+ "slug": "utilization-report2",
+ "title": "Utilization Report",
+ "source": "utilization-report2.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view utilization of Billing Preparation authorizations (Individual Service)</li><li>Only may be able to view client authorizations for clients that have been assigned in Staff Admin &gt;  Activity Documentation</li><li>May use attendance records, timecards, and archived timecards to determine the utilization of hours:<ul><li>Uses attendance records with activities assigned sales types (that match the Authorization) and, if no activity is assigned to the attendance records, uses the sales type assigned to the Job/Client in MITC RS2</li><li>Uses timecards and archived timecards with sales types (that match the Authorization) and, if no sales type is assigned to the timecards, uses the sales type assigned to the Job/Client in MITC RS2<ul><li>Option to only use timecard records in utilization calculation with admin setting (see the three different options for details)</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "utildaily.jpg",
+   "alt": "utildaily",
+   "width": 496,
+   "height": 676,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><em>Note: </em>Uses bill units directly from timecards if timecards only is on and Use XXXX for Consumer View Utilization Report Authorization setting is <em>unassigned</em></li><li>Table:<ul><li>Range = Total</li><li>Start Date = Start Date #1</li><li>End Date = End Date #1</li><li>Units Type = Days</li><li>Authorized Units = Authorized Units of Start-End #1</li><li>Units Provided = Sum of timecards</li><li>Units Left = Authorized Units - Units Provided</li></ul></li><li>Summary of Units (Bar Graph):<ul><li>Authorized (Total Authorized Units)</li><li>Used (Sum of timecards from timecards)</li><li>Remaining (Authorized - Used)</li></ul></li><li>Average Hours Per Week (Line Graph):<ul><li>x-axis = Dates service provided throughout authorization</li><li>y-axis = Hours provided throughout authorization</li></ul></li></ul>"
+  }
+ ]
+}

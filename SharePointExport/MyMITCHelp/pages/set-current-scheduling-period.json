@@ -1,0 +1,31 @@
+{
+ "slug": "set-current-scheduling-period",
+ "title": "Set Current Scheduling Period",
+ "source": "set-current-scheduling-period.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "setcurrentsched.jpg",
+   "alt": "setcurrentsched",
+   "width": 280,
+   "height": 195,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to move scheduling period dates forward and backward</li><li>Updates Scheduling Period in MITC RS2 &gt;Staff and Client Scheduler\\Files\\Control File\\Adv Emp Scheduler</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "setcurrentrs2.jpg",
+   "alt": "setcurrentrs2",
+   "width": 388,
+   "height": 103,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Scheduling Period dates become default starting date range for reports and procedures</li><li>Schedules cannot be rolled forward before the set current scheduling period</li></ul>"
+  }
+ ]
+}

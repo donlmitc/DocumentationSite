@@ -1,0 +1,51 @@
+{
+ "slug": "pay_cycles_companies_admin_setting",
+ "title": "Pay Cycles Admin",
+ "source": "pay_cycles_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "paycycleadmin.jpg",
+   "alt": "PayCycleAdmin",
+   "width": 381,
+   "height": 501,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Pay cycle</li><li><strong>Cycle Type: </strong>Select pay cycle type (Weekly, Bi-weekly, Semi-monthly, Monthly)</li><li><strong>Hours after Cycle Ends time can be edited:</strong><ul><li>Managers: Enter number of hours after the pay cycle ends that managers have to edit timecards<ul><li>Also works with Manger Dashboard &gt;  <a href=\"{{PAGEBASE}}/managers.aspx\">Unapproved Attendance</a> notification</li></ul></li><li>Staff: Enter number of hours after the pay cycle ends that employees can make attendance requests (typically through myTimesheet)</li></ul></li><li><strong>Start of Cycle Reference Date:</strong> Date used to determine start of future pay cycles</li><li>Pay Cycle end dates highlighted in purple</li><li>Pay Cycle Start date calculation<ul><li><strong>Weekly:</strong> Uses reference date to calculate start dates for 7 day pay cycles</li><li><strong>Bi-weekly:</strong> Uses reference date to calculate start dates for 14 day pay cycles</li><li><strong>Semi-monthly:</strong> Reference date is mid-month date</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pca_semimonthly.jpg",
+   "alt": "PCA_SemiMonthly",
+   "width": 316,
+   "height": 416,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>1st pay cycle of the month start date = 1st of the month<ul><li>End date =  day before reference date<ul><li>2nd pay cycle of the month start date = Reference date<ul><li>End date = last date of month</li></ul></li></ul></li><li><strong>Monthly:</strong> Uses reference date to calculate start dates for 30 or 31 day pay cycles</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pca_monthly.jpg",
+   "alt": "PCA_Monthly",
+   "width": 317,
+   "height": 416,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Start date = Reference date<ul><li>End date = Day before reference date</li><li><strong>Manual:</strong> Use with semi-monthly pay cycles when mid month reference dates change each month<ul><li>Manual option selects pay cycle end date directly on calendar</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pca_manual.jpg",
+   "alt": "PCA_Manual",
+   "width": 316,
+   "height": 392,
+   "caption": ""
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "view-requests",
+ "title": "View Requests",
+ "source": "view-requests.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to approve or reject address or other contact information changes employees request through myProfile &gt;  Address &gt;  <a href=\"{{PAGEBASE}}/user_information.aspx\">Edit Address</a></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "addresschangerequest.jpg",
+   "alt": "addresschangerequest",
+   "width": 511,
+   "height": 152,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select request</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editaddress_approve.jpg",
+   "alt": "EditAddress_Approve",
+   "width": 338,
+   "height": 301,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Approve\" or \"Reject\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editaddress_reqapproved.jpg",
+   "alt": "EditAddress_ReqApproved",
+   "width": 148,
+   "height": 92,
+   "caption": ""
+  }
+ ]
+}

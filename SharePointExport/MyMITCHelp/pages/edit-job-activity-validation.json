@@ -1,0 +1,163 @@
+{
+ "slug": "edit-job-activity-validation",
+ "title": "Edit Job Activity Validation",
+ "source": "edit-job-activity-validation.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to create, edit, and delete Job Activity Validations through myMITC<ul><li>Same as <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/files.htm\">\"Jobs \\ Activities Validation\"</a> in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files<ul><li>Restricts employees' activity selection based on their job selection when clocking in/out with web clock</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editjobactval.jpg",
+   "alt": "editjobactval",
+   "width": 595,
+   "height": 225,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Sort by:<ul><li>Job</li><li>Activity</li></ul></li><li>Includes the following information for each Job Activity Validation:<ul><li>Job Code</li><li>Job Location</li><li>Activity Code</li><li>Activity description</li></ul></li></ul><h3>Companies Admin Setting</h3><h3><strong>[compadminjobactval]</strong></h3><ul><li><strong>Allow admin and managers to edit Job Activity Validations:</strong> If checked, admins and managers can create, delete, and edit Job Activity Validations (for jobs assigned through Staff Admin) through Manager Dashboard &gt;  Admin<ul><li>Same as Jobs \\ Activities Validations in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/files.htm\">\"Jobs \\ Activities Validation\"</a></li></ul></li></ul><h3> </h3><h3>Viewing Job Activity Validations</h3><ul><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 76,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 74,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "biggo_zoom75.png",
+   "alt": "biggo",
+   "width": 241,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display existing Employee Job Validations</p><h3>Creating new Job Activity Validations </h3><ul><li>Select <strong>[plusbutton]</strong> to create new Job Activity Validation(s) <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "newempjobvalrec.jpg",
+   "alt": "newempjobvalrec",
+   "width": 442,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records \\ lines will be created at the bottom of the list <br><ul><li><strong>[plusbutton]</strong> may be selected multiple times to create multiple validations</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "multipleempjobval.jpg",
+   "alt": "multipleempjobval",
+   "width": 438,
+   "height": 105,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[mag2]</strong> to open search menu to select either the Job or Activity</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectjob2.jpg",
+   "alt": "Select Job",
+   "width": 194,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Job</p>"
+  },
+  {
+   "type": "image",
+   "file": "actsearch.jpg",
+   "alt": "Select Activity",
+   "width": 189,
+   "height": 215,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Activity<br></p><p>or</p><ul><li>Use incremental search (type to search) to select either Job or Activity <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "typetosearchempjobval.jpg",
+   "alt": "typetosearchempjobval",
+   "width": 444,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Save1]</strong>to save records<ul><li>New unsaved records will be red</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobactvalnotsaved.jpg",
+   "alt": "jobactvalnotsaved",
+   "width": 439,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records will turn green once they are saved</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobactvalsaved.jpg",
+   "alt": "jobactvalsaved",
+   "width": 434,
+   "height": 37,
+   "caption": ""
+  }
+ ]
+}

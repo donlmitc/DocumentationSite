@@ -1,0 +1,83 @@
+{
+ "slug": "phone_list",
+ "title": "Phone List",
+ "source": "phone_list.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Option to sort employees by last name or first name</li><li>Displays employee name and phone number</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "phonelist.jpg",
+   "alt": "PhoneList",
+   "width": 413,
+   "height": 276,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Employee to view full profile</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "phonelist_emp.jpg",
+   "alt": "PhoneList_Emp",
+   "width": 550,
+   "height": 439,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Administrative Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "phonelistadset1_zoom55.png",
+   "alt": "Phonelistadset1",
+   "width": 340,
+   "height": 338,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Field text: enter description as it will display on the Employee Directory</li></ul><h2>oFull Name: If checked, Full Name field will appear on Employee Directory</h2><h2>oTitle: If checked, Title field will appear on Employee Directory</h2><h2>oHomeJob: If checked, Home Job field will appear on Employee Directory</h2><h2>oSupervisor: If checked, employees supervisor field will appear on Employee Directory</h2><h2>oS Full Name: If checked, supervisors full name will appear on Employee Directory</h2><h2>oS Full Title: If checked, supervisors Title will appear on Employee Directory</h2><h2>oS Phone: If checked, supervisors Phone Number will appear on Employee Directory</h2><h2>Companies Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ca_app_phone.jpg",
+   "alt": "CA_App_Phone",
+   "width": 470,
+   "height": 343,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Disable Phone List</strong>: If checked, Phone List disabled for all myMITC users<ul><li>If unchecked, Phone List enabled for all myMITC users that <u>do not</u> have \"Disable Phone List\" checked in Staff Admin</li></ul></li><li><strong>\"Phone\" Source Field:</strong> Use pull phone numbers from MITC Employee files<ul><li>Enter \"Phone_no\" in \"Phone\" Source Field</li><li>If \"Phone\" Source field blank, phone numbers pulled from Staff Admin</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "phonelist_staffadmin.jpg",
+   "alt": "PhoneList_StaffAdmin",
+   "width": 557,
+   "height": 261,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Staff Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "phoneliststaffadminsetting.png",
+   "alt": "phoneliststaffadminsetting",
+   "width": 554,
+   "height": 470,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Phone:</strong> Phone List uses from Phone, if \"Phone\" Source field blank in Companies Admin settings</li><li><strong>Disable Phone List:</strong> If checked, even phone list is disabled for individual user<ul><li>If unchecked, Phone List enabled for user if Companies Admin setting \"Disable Phone List\" is <u>not</u> checked in Companies Admin</li></ul></li></ul>"
+  }
+ ]
+}

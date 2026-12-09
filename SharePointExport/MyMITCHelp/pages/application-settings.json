@@ -1,0 +1,19 @@
+{
+ "slug": "application-settings",
+ "title": "Application Settings",
+ "source": "application-settings.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "appsettings.jpg",
+   "alt": "AppSettings",
+   "width": 624,
+   "height": 226,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to add, enable and disable <a href=\"{{PAGEBASE}}/application_settings.aspx\">settings</a> for myMITC</li><li>Contact MITC for additional information</li></ul>"
+  }
+ ]
+}

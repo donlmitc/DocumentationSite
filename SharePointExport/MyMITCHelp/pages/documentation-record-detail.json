@@ -1,0 +1,203 @@
+{
+ "slug": "documentation-record-detail",
+ "title": "Documentation Record - Individual Detail",
+ "source": "documentation-record-detail.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p>Reports hours worked with a client and documentation responses (including individual and summary notes)</p><ul><li>Uses attendance records, activities, archived attendance records,  archived activites, timecards (for the Sales Type), and archived timecards (for the Sales Type)<ul><li>Displays overnight shifts with a look back period of 24 hours similar to Attendance Log by Job and Attendance Log by Employee Reports</li></ul></li><li>Sorts by: Job/Client, Employee, Date, Time</li><li>Includes:<ul><li>Agency Name (Company description from MITC RS2 &gt; Company &gt; Companies Maintenance)</li><li>Job/Client description</li><li>Medicaid #</li><li>Tabs ID</li><li>Caller-IDs (From Job PINs)</li><li>Tabs Program Code</li><li>HCBS Waiver Enrolled</li><li>Date</li><li>Start Time</li><li>End Time</li><li>Source</li><li>Employee PIN</li><li>Employee Name</li><li>Employee Title</li><li>Credentials (Skill 5)</li><li>Primary Activity (from corresponding Documentation Plan)</li><li>Sales Type (from corresponding timecard)</li><li>Service Delivery Time (Hours)</li><li>Billing Units</li><li>Documentation activities</li><li>Goal Text (from corresponding Documentation Plan activity \\ goal)<ul><li>Must have \"Display Documentation Goals\" set to \"Yes\" in Companies Admin &gt; Service Documentation settings</li></ul></li><li>Goal Note (from corresponding Documentation Plan activity \\ goal)<ul><li>Must have \"Display Documentation Goals\" set to \"Yes\" in Companies Admin &gt; Service Documentation settings</li></ul></li><li>Documentation responses</li><li>Notes for each activity response</li><li>Documentation responses create date and time</li><li>Documentation responses edit date and time</li><li>Edited By (User who edited the documentation response if not the original creator of the record)</li><li>Summary note</li><li>Total Service Delivery Time (Hours) per Job/Client</li></ul></li></ul><h3>Administrative Settings</h3><h3><strong>[inddetailisadmin]</strong></h3><ul><li>Select the Show box to display the field on the report or un-click the show box to hide the field from display<ul><li>Sales Type must be enabled to enable Skill 5</li></ul></li><li><strong>Report Link: </strong>Optional method to rename the link of the report on the Service Documentation Menu</li><li>The <strong>[save]</strong> must be clicked to save the Report Link</li><li><strong>RT: </strong>Optional method to rename the title of the report</li><li><strong>LBLAGNA - LBLWAEN:</strong> Option to change the labels on the reports</li><li><strong>CAPP:</strong> Consumer Approval, if enabled in Companies Admin &gt;  Consumer View and report's Admin Settings:<ul><li>Displays Consumer Approval status of each attendance record pair for Activity Documentation Managers and Admins</li><li>Allows Advanced Consumers to Consumer Approve attendance records in Advanced Consumer View\\  Service Report<ul><li>For additional information see <a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/\">Attendance Approval &gt; Check</a></li></ul></li></ul></li><li><strong>MAPP: </strong>Manager Approval, if enabled in Companies Admin &gt;  Attendance Records and report's Admin Settings:<ul><li>Displays Manager Approval status of each attendance record pair for Activity Documentation Managers and Admins<ul><li>For additional information see <a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/\">Attendance Approval &gt; Check</a></li></ul></li></ul></li><li><strong>DATE: </strong>Work date, option to change the label</li><li><strong>IN:</strong> Start time, option to change the label</li><li><strong>IN CID:</strong> Start time source, option to change the label</li><li><strong>OUT: </strong>Out time, option the change the label</li><li><strong>OUT CID:</strong> Out time source, option to change the label</li><li><strong>EMPID:</strong> Employee's PIN, option to change the label</li><li><strong>EMPLOYEE:</strong> Employee's last name, first name, option to change the label<ul><li>If enabled, Employee filter displays</li></ul></li><li><strong>TITLE: </strong>Employee's title, option to change the label</li><li><strong>PRMACT:</strong> Corresponding documentation plan's primary activity, option to change the label<ul><li>Use with <a href=\"{{PAGEBASE}}/documentation-record-detail.aspx\">Edit Documentation Plan</a> and Enable Activity Selection turned on</li></ul></li><li><strong>BILLHOURS:</strong> Billing hours, option to change the label</li><li><strong>BILLUNITS:</strong> Bill units, option to change the label</li><li><strong>SAVE</strong>: Click button to save any changes to admin settings</li><li><strong>RESET: </strong>Click to restore to default settings</li><li><strong>CANCEL:</strong> Click to close settings menu without saving changes</li></ul><h3>Employee Field Additional Info</h3>"
+  },
+  {
+   "type": "image",
+   "file": "empfieldsettingsdetailreport.png",
+   "alt": "empfieldsettingsdetailreport",
+   "width": 413,
+   "height": 464,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Text 1:</strong> Name of Employee that created the record, option to change the label</li><li><strong>Text 2:</strong> Title of Employee that created the record, option to change the label</li><li><strong>Employee:</strong> Option to show or hide Employee Name and Title</li><li><strong>Text3:</strong> Name of Employee that approved the record, option to change the label</li><li><strong>Empapprov:</strong> Option to show or hide the Name, Date, and Title of Employee that approved the record</li><li><strong>Text4:</strong> Name of the Manager that approved the record, option to change the label</li><li><strong>Manapprov:</strong> Option to show or hide the Name, Date, and Title of Manager that approved the record</li><li><strong>Text5:</strong> Name of Consumer View user that approved the record, option to change the label</li><li><strong>Consapprov:</strong>  Option to show or hide the Name, Date, and Title of Consumer View user that approved the record</li><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "save2.png",
+   "alt": "save2",
+   "width": 63,
+   "height": 26,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>: Click button to save any changes to admin settings</p><h3>Running the Report</h3><p>1. Select date range and filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "isddetail2.png",
+   "alt": "isddetail2",
+   "width": 1000,
+   "height": 181,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Divisions</strong><ul><li>Include or exclude divisions<ul><li>Single click to include divisions</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedivision.jpg",
+   "alt": "includedivision",
+   "width": 122,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude divisions</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedivision.jpg",
+   "alt": "excludedivision",
+   "width": 117,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all divisions if none selected</li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li></ul><p><em>Note: Only displays if Employee enabled in Admin Settings </em></p><ul><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 101,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 98,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li><strong>Select Primary Activities</strong><ul><li><strong>Note: </strong>Option only available if using <a href=\"{{PAGEBASE}}/documentation-record-detail.aspx\">Edit Documentation Plans</a> for ISD</li><li>Include or exclude primary activities<ul><li>Single click to include primary activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeprimaryact.jpg",
+   "alt": "includeprimaryact",
+   "width": 88,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude primary activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeprimaryactivity.jpg",
+   "alt": "excludeprimaryactivity",
+   "width": 85,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all primary activities if none selected</li><li><strong>Select</strong> <strong>Sort Options</strong><ul><li>All Responses: all documentation responses display</li><li>Yes &gt; Positive: Yes and Numeric responses greater than 0 display</li><li>No &gt; Zero: No and Numeric responses of 0 display</li></ul></li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "isdindividualdetail.jpg",
+   "alt": "Manager and Consumer Approval Disabled",
+   "width": 1000,
+   "height": 349,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Manager and Consumer Approval Disabled</p>"
+  },
+  {
+   "type": "image",
+   "file": "docrecorddetail2.png",
+   "alt": "Manager and Consumer Approval Enabled",
+   "width": 1000,
+   "height": 383,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Manager and Consumer Approval Enabled</p>"
+  }
+ ]
+}

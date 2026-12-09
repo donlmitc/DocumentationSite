@@ -1,0 +1,55 @@
+{
+ "slug": "sched_employee_view",
+ "title": "Employee View",
+ "source": "sched_employee_view.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "sched_empviewuser.jpg",
+   "alt": "Sched_EmpViewUser",
+   "width": 173,
+   "height": 163,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Home Job Calendar</h2>"
+  },
+  {
+   "type": "image",
+   "file": "jobcalendar_employee.jpg",
+   "alt": "JobCalendar_Employee",
+   "width": 925,
+   "height": 419,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all shifts for employee's home job</li></ul><h2>Open Schedules</h2><ul><li>Employees can search for Open Shifts</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "openshifts_date.jpg",
+   "alt": "OpenShifts_Date",
+   "width": 429,
+   "height": 196,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter Start and End dates</li><li>Select an individual Job or \"All\" to view open schedules</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "openshifts.jpg",
+   "alt": "OpenShifts",
+   "width": 719,
+   "height": 255,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[EmpJobCal]</strong>to request shift</li><li><strong>Note: </strong>Employees cannot request open shifts in the past</li></ul><h2>MyCalendar</h2><h4>• Use to view current &amp; past schedules • Main Calendar shows PTO, Mileage &gt; Expense and training requests • Select Month o Date drop down includes one year behind and one year ahead • Includes: o =Schedule information o =PTO requests o =Expense requests o =Training classes o = Pending Tasks o = Pending requests • Open Shifts: Select to view and request open shifts • Confirm Checked Schedules: Select to confirm checked schedules • Colors: Schedule colors display on the start and end times o If a sales type with an assigned color is added  to a schedule that also has an assigned color it displays like the date of the 15th with the sales type color represented as a solid circle Viewing More Detailed Schedule Information • Hover over the schedule's start and end times to display additional information including: o The sales type of the schedule o The job's address o Phone 1 of the job o Phone 2 of the job • Click on the Job of the schedule to display additional information including: o The direct manager of the job o The job's address o The sales type of the schedule o Phone 1 of the job o Phone 2 of the job • Option to view specialized calendars • Use \"I Calendar Link\" to add main calendar (all schedules and requests) to email calendar o Copy and paste link into email client settings • Read more about MyCalendar</h4>"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "slug": "service-documentation-timecards",
+ "title": "Service Documentation Timecards",
+ "source": "service-documentation-timecards.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to approve timecards, mark timecards Ready to Bill, and ensure all timecards have an active authorization for billing<ul><li>Located in GSD menu</li></ul></li><li>Users that are only an Activity Documentation Manager or Admin still only be able to view and edit records</li><li><strong>Filter Options:</strong><br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocreportfilter_zoom80.png",
+   "alt": "servicedocreportfilter",
+   "width": 891,
+   "height": 243,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Clients</strong><ul><li>Include or exclude clients<ul><li>Single click to include clients</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sdtcincludejob.jpg",
+   "alt": "sdtcincludejob",
+   "width": 174,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sdtcexcludejob.jpg",
+   "alt": "sdtcexcludejob",
+   "width": 174,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Sales Types</strong><ul><li>Include or exclude sales types<ul><li>Single click to include sales types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includesalestypes.jpg",
+   "alt": "includesalestypes",
+   "width": 147,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude sales types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludessalestypes.jpg",
+   "alt": "excludessalestypes",
+   "width": 149,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>View Timecards with Missing a Job or Time: </strong>If checked, displays timecards without a Sales Type, Job, In, and/or Out Time</li><li><strong>Sort Options:</strong><br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sdtcsort.jpg",
+   "alt": "sdtcsort",
+   "width": 267,
+   "height": 176,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee<ul><li>Job</li><li>Date</li><li>Date Descending</li><li>Unapproved</li><li>Sales Type</li></ul></li><li><strong>Includes</strong> (based on settings):<ul><li>Approval (payroll)</li><li>Ready to Bill (billing approval)</li><li>Rebill</li><li>Employee</li><li>Hire date</li><li>Job</li><li>Activity</li><li>Sales Type</li><li>Program Code</li><li>Word date</li><li>Actual time</li><li>Scheduled time</li><li>Time In</li><li>Time out</li><li>Created by</li><li>Hours</li><li>Billing hours</li><li>Actual hours</li><li>Scheduled hours</li><li>Schedule variance</li><li>Schedule activity variance</li><li>Units</li><li>Billing units</li><li>Pay type</li><li>Pay rate</li><li>Sales type</li><li>Flat amount</li><li>Expenses</li><li>Work code</li><li>Department</li><li>Pay cycle</li><li>Comment</li><li>Absent code</li><li>Totals (All timecards)</li><li>GSD Comment: Comment entered when completing Group Service Documentation (ISD) responses</li><li>Authorization Warning: Displays when the timecard has a client and sales type combination that does not have an active authorization</li></ul></li></ul><h3>Administrator Settings</h3><h3><strong>[sdtcsadmin1]</strong></h3><h3><strong>[sdtcsadmin2]</strong></h3><ul><li><strong>Field Text: </strong>Enter field name as it will be displayed on report<ul><li><strong>Alert on Timecards with Hours Greater Than: </strong>Enter in the amount of hours, so any timecards greater than the threshold will have warning display</li></ul></li></ul><p>- Works with WRN HOURS setting</p><p>- Must be saved separately with it's own <strong>[save2]</strong> button</p><p>- Can enter in decimal format to the nearest hundredths place</p><p>- Will not allow user to save if anything other than numbers is entered</p><p>- Example warning on timecard report</p>"
+  },
+  {
+   "type": "image",
+   "file": "exampleoftcwarn.jpg",
+   "alt": "exampleoftcwarn",
+   "width": 1000,
+   "height": 36,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "tcreportfields.jpg",
+   "alt": "TCReportFields",
+   "width": 624,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show: </strong>If checked, field included on report<ul><li>If unchecked, field excluded from report</li><li><strong>Edit: </strong>If checked, field can be edited on report<ul><li>If unchecked, editing not allowed</li></ul></li></ul></li></ul><h3>Running the Report</h3><p>1.Enter date range and select filters <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "sdtcsstep1.jpg",
+   "alt": "sdtcsstep1",
+   "width": 905,
+   "height": 258,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Select sort order<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "sdtcsort.jpg",
+   "alt": "sdtcsort",
+   "width": 267,
+   "height": 176,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 231,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4.Report displays <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "sdtcreport.jpg",
+   "alt": "sdtcreport",
+   "width": 1000,
+   "height": 193,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Additional fields can be displayed if turned on in Admin settings</li><li>Follows the same rules for editing and approving as the <a href=\"{{PAGEBASE}}/timecards.aspx\">Timecard Report</a>, unless the user is only an Activity Documentation Manager or Admin<ul><li>If the user is only an Activity Documentation Manager or Admin he\\she will only be able to view timecards created through Group Service Documentation (ISD) on myMITC or Group Billing in MITC RS2</li></ul></li><li>Select each check box under Ready to Bill to mark the timecards Ready to Bill for billing</li></ul>"
+  }
+ ]
+}

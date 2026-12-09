@@ -1,0 +1,99 @@
+{
+ "slug": "roll-schedules-forward",
+ "title": "Roll Schedules Forward",
+ "source": "roll-schedules-forward.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "rollschedforward2.jpg",
+   "alt": "RollSchedforward2",
+   "width": 1000,
+   "height": 130,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to roll schedules forward to future weeks using previously saved schedule<ul><li>User cannot roll schedules before the set current scheduling period</li><li>Option to have employees with pending and approved PTO or future Timecards automatically removed from Schedule, created open schedules &gt; positions</li><li>User automatically removed from schedule when employee has an <a href=\"{{PAGEBASE}}/employees.aspx\">Employee Restriction</a> for Start and Times and/or Date Range</li><li>Shifts marked as Info Only will not be overwritten when rolling schedules forward</li></ul></li></ul><p><strong>NOTE: </strong>Roll schedules forward using MyMITC  or MITC (Not both)</p><h2>Administrative Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "rsf_settings2.jpg",
+   "alt": "RSF_Settings2",
+   "width": 164,
+   "height": 219,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Remove Employee from shift if they have PTO:</strong> If checked, procedure removes employee from schedule if they have a conflicting pending and/or approved PTO request<ul><li>If PTO requests has specified times the employee will only be removed from the schedules if PTO requests and schedule start and end times overlap</li><li>Adds comment to schedule of employee's initials that was removed</li><li>If unchecked, adds a note to shift comment field</li></ul></li><li><strong>Check for existing Time Cards when checking for PTO: </strong>If checked, procedure removes employee from schedule if they have a conflicting preexisting timecard</li><li><strong>Remove Employee from shift if they have a Training: </strong>If procedure removes employee from schedule if enrolled in a training at a conflicting time<ul><li>If unchecked, adds a note to shift comment field</li><li>Works with <a href=\"{{PAGEBASE}}/my_training.aspx\">myTraining</a></li></ul></li></ul><h2>Run the Procedure</h2><p>1. Select scheduling group</p>"
+  },
+  {
+   "type": "image",
+   "file": "rfs_group.jpg",
+   "alt": "RFS_Group",
+   "width": 194,
+   "height": 117,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select Job</p>"
+  },
+  {
+   "type": "image",
+   "file": "rsf_job.jpg",
+   "alt": "RSF_Job",
+   "width": 278,
+   "height": 316,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Jobs with a dot and highlighted in orange already have schedules for the selected date range</li></ul><p>3. Use &lt; &gt; to select date range (1 week)</p>"
+  },
+  {
+   "type": "image",
+   "file": "rsf_date.jpg",
+   "alt": "RSF_Date",
+   "width": 181,
+   "height": 80,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4. Select <strong>[smallgo3]</strong></p><p>5. If schedules already exists for a job selected or all jobs for the selected date range confirmation prompt displays</p><ul><li>Select OK to continue rolling schedules forward (this will override any existing schedules, with the exception of existing shifts marked Info Only)<ul><li>Select Cancel to stop rolling schedules forward</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schedulesexist.png",
+   "alt": "schedulesexist",
+   "width": 456,
+   "height": 157,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6.  \"Finished\" message displays</p>"
+  },
+  {
+   "type": "image",
+   "file": "rsf_finished.jpg",
+   "alt": "RSF_Finished",
+   "width": 145,
+   "height": 54,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists number of schedules and tasks created</li><li>If applicable lists:<ul><li>Employees with pending and/or approved PTO requests</li><li>Employees enrolled in conflicting training</li><li>Employees removed because of duplicate shifts</li><li>Employees removed because of employee restrictions<ul><li>Duplicate shift = Shifts with the same day, times and employee assigned</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "rollschedulesforwardfinished.jpg",
+   "alt": "RollSchedulesForwardFinished",
+   "width": 782,
+   "height": 372,
+   "caption": ""
+  }
+ ]
+}

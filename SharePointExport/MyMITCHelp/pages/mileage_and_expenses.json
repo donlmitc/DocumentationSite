@@ -1,0 +1,19 @@
+{
+ "slug": "mileage_and_expenses",
+ "title": "Mileage and Expenses",
+ "source": "mileage_and_expenses.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "carmileage.jpg",
+   "alt": "CarMileage",
+   "width": 281,
+   "height": 178,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/employee_reimbursement_request.aspx\">Employees</a> submit claims from a web enabled device using an easy to use web form<ul><li>Option to capture receipts electronically</li></ul></li><li>Claims automatically go to the employee's <a href=\"{{PAGEBASE}}/manager_reimbursement_approval.aspx\">manager</a> for approval<ul><li><a href=\"{{PAGEBASE}}/manager_reimbursement_approval.aspx\">Managers</a> can use GPS or past history to quick check claims</li></ul></li><li>Approved records can be reimbursed through Payroll or Accounts Payable or mix of both<ul><li><a href=\"{{PAGEBASE}}/upload_expense_timecards.aspx\">Process mileage claims</a> with attendance &amp; PTO</li></ul></li><li>Unlimited history retained<ul><li>Track mileage costs to Job/Clients</li></ul></li><li>Must have peexpense.app installed in payroll folder</li></ul>"
+  }
+ ]
+}

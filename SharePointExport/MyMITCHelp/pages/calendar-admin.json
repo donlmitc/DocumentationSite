@@ -1,0 +1,23 @@
+{
+ "slug": "calendar-admin",
+ "title": "Calendar Admin",
+ "source": "calendar-admin.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to set up holidays to display on MyCalendar</li></ul><h3><strong>[CalendarAdmin1]</strong></h3><ul><li>Set-up in Control Panel\\Calendar Admin</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_calendaradmin.jpg",
+   "alt": "MyCal_CalendarAdmin",
+   "width": 251,
+   "height": 322,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Name: </strong>Enter the name of the holiday \\ event as it will display on the calendar<ul><li><strong>Date: </strong>Enter date of holiday \\ event</li><li><strong>Type:</strong> Enter Type for informational purposes</li><li><strong>Description: </strong>Enter a description (optional)</li><li>Select a holiday \\ event from the drop down to edit or delete a record</li></ul></li><li>Displays name of event or holiday and type on calendar</li></ul><h3><strong>[MyCal_Holiday]</strong></h3>"
+  }
+ ]
+}

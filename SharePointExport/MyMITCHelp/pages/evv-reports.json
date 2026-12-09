@@ -1,0 +1,19 @@
+{
+ "slug": "evv-reports",
+ "title": "EVV Reports",
+ "source": "evv-reports.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "evvrejmenu.png",
+   "alt": "evvrejmenu",
+   "width": 733,
+   "height": 71,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/evv-rejection-report-isd.aspx\">EVV Rejection Report</a></li></ul>"
+  }
+ ]
+}

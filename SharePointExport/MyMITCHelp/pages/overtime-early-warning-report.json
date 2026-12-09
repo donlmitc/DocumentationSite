@@ -1,0 +1,131 @@
+{
+ "slug": "overtime-early-warning-report",
+ "title": "Overtime Early Warning Report",
+ "source": "overtime-early-warning-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Combines Time and Attendance records and schedules</li><li>Reports:<ul><li>Employees already in overtime using Time and Attendance to calculate hours worked</li><li>Employees who will go into overtime based on hours worked and remaining schedules</li></ul></li><li>Sort by:<ul><li>Estimated hours</li><li>Scheduled hours</li><li>Employee</li></ul></li><li>Includes:<ul><li>Employee name</li><li>Weekly Std. Hours</li><li>Scheduled Hours</li><li>Actual Hours</li><li>Estimated Hours</li><li>Warning<ul><li>Warning hierarchy<ol><li>Estimated hours &gt; 40<ol><li>Scheduled hours &gt; 40</li><li>Scheduled hours &gt; 40</li></ol></li></ol></li><li>Displays highest applicable warning in hierarchy</li></ul></li></ul></li><li>Remaining schedules determined by hours remaining on the Employee schedules after the last clock-out until the end of the week<ul><li><strong>Note: </strong>If last clock-out occurs during a schedule, that schedule will not be included (Early clock-out assumed)</li></ul></li></ul><h3>Running the Report</h3><ul><li>Select filters and sort order</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "overtimeearlywarning_filter.jpg",
+   "alt": "OvertimeEarlyWarning_Filter",
+   "width": 796,
+   "height": 250,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Report displays for current pay cycle only<ul><li>Warnings</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "otew_warnings.jpg",
+   "alt": "OTEW_Warnings",
+   "width": 203,
+   "height": 109,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees with selected warning<ul><li>Leave blank or use \"No Warnings\" to view all records</li><li>Select Sort order</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "otew_sort.jpg",
+   "alt": "OTEW_Sort",
+   "width": 160,
+   "height": 76,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Divisions</strong><ul><li>Include or exclude division</li></ul></li><li>Single click to include division</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includediv.jpg",
+   "alt": "IncludeDiv",
+   "width": 133,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude division</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludediv.jpg",
+   "alt": "ExcludeDiv",
+   "width": 133,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected<ul><li><strong>Select Departments</strong><ul><li>Include or exclude departments<ul><li>Single click to include departments</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected<ul><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "overtimeearlywarning_report.jpg",
+   "alt": "OvertimeEarlyWarning_Report",
+   "width": 722,
+   "height": 133,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"Export to Excel\" to export report to Excel file</li></ul><h4> </h4>"
+  }
+ ]
+}

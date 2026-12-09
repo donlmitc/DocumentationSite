@@ -1,0 +1,11 @@
+{
+ "slug": "inventory",
+ "title": "Inventory",
+ "source": "inventory.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Inventory</h3><h4>•Use to track inventory</h4><h4><strong>[Inventory]</strong></h4><h4>•Enter Inventory Manually</h4><ul><li>Use to take inventory using a mobile device</li><li><strong>Location: </strong>Enter location using the same spelling as in previous records</li><li><strong>ID or Serial Number: </strong>Enter ID for piece of equipment</li></ul><h4>Import Inventory from Scanner File</h4><ul><li>Use with bar code scanners</li><li>Select \"Browse\"</li><li>Select import file</li><li>Select \"Upload\"</li></ul><h4>Set Equipment Status to Pending Inventory if not inventoried since:</h4><ul><li>Updates equipment status to \"Pending Inventory\" if last inventory prior to entered date</li></ul>"
+  }
+ ]
+}

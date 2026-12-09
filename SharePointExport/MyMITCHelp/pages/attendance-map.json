@@ -1,0 +1,131 @@
+{
+ "slug": "attendance-map",
+ "title": "Attendance Map",
+ "source": "attendance-map.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to count the number of clock ins at a location<ul><li>Must have <a href=\"{{PAGEBASE}}/physical-locations.aspx\">physical locations</a> set up for the jobs</li><li>Must have an <a href=\"{{PAGEBASE}}/application_settings.aspx\">API Key</a> to use the Map</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_d88693c3.png",
+   "alt": "Attendance Map 2",
+   "width": 647,
+   "height": 329,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Filter by specific Employees, Jobs, and Activities:</li><li>Select Dates</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_e4f15b2e.png",
+   "alt": "Attendance map 1",
+   "width": 759,
+   "height": 217,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_9b87e440.png",
+   "alt": "Attedance Map filter 4",
+   "width": 146,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_6b680d0b.png",
+   "alt": "Attendance Map filter 5",
+   "width": 101,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_82a0d69d.png",
+   "alt": "Attendance Filter 6",
+   "width": 102,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_a840a8c1.png",
+   "alt": "Attendance Map Filter 7",
+   "width": 129,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_8cf68d5d.png",
+   "alt": "Attendance Map filter 8",
+   "width": 130,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 173,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to load the map</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_5d5da373.png",
+   "alt": "Attendance Map 3",
+   "width": 583,
+   "height": 297,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Navigating the Map</h4><ul><li>Zoom in and out using the mouse scroll or use the Zoom in/out option in the bottom right corner of the map</li><li>Select the toggle full screen in the top right corner of the map to view the map in full screen, then select ESC key to exit full screen view</li><li>Drag orange \"Pegman\" on map to a specific location to View map in street view</li><li>Select <strong>Map </strong>in top left corner to view in Map View</li><li>Select <strong>Satellite</strong>  in top left corner to view in Satellite View</li><li>The count of the grey Employee icons is equal to the number of clock ins at that location<ul><li>Will not differentiate if it is the same person or not. (If the same person clocks in ten times in the same spot, it still displays as 10 on the map)</li></ul></li></ul>"
+  }
+ ]
+}

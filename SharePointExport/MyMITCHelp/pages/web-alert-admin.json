@@ -1,0 +1,179 @@
+{
+ "slug": "web-alert-admin",
+ "title": "Web Alert Admin",
+ "source": "web-alert-admin.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to display alerts to employees when they <strong>clock in and/or out</strong> with Web Clock and/or when employees <strong>log on</strong> to myMITC<ul><li>Optionally require user to confirm they have received specific messages by entering their employee PIN before they can clock-in/out</li><li>Clock in/out alerts do not display with \"Remember Me\" web clock feature</li></ul></li><li>Multiple alerts may be created for the same job and/or job and activity combination<ul><li>Alerts will prompt in Start Date, create date and time order</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webalertadmin.png",
+   "alt": "webalertadmin",
+   "width": 858,
+   "height": 502,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Creating a New Alert</h4><ol><li>Select <strong>[plus4]</strong>  to create a new alert<ol><li>By default:<ol><li><strong>Type</strong> is set to Clock In</li><li><strong>Start Date</strong> is the current date</li><li><strong>End Date</strong> is one month from the current date<ol><li>The End Date is the Date the alert stops displaying (Can't be the same as the Start Date)</li></ol></li><li><strong>Job</strong> is set to blank (for all jobs)</li><li><strong>Activity</strong> is set to blank (for all activities)</li><li><strong>Count</strong> is to 0</li><li><strong>Confirm</strong> is to No</li><li><strong>Alert text</strong> is blank</li></ol></li></ol></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "defaultwebalert.jpg",
+   "alt": "defaultwebalert",
+   "width": 257,
+   "height": 160,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Update the alert criteria<ol><li><strong>Type:</strong> Select from Clock In, Clock Out, or Log On<ol><li><strong>Start Date:</strong> Enter new alert Start Date if necessary<ol><li>Start Date must be between current date and End Date</li></ol></li><li><strong>End Date:</strong> Enter new End Date if necessary<ol><li>Must be greater than the Start Date<ol><li>Date the alert stops displaying</li><li>Cannot be the same date as the Start Date</li></ol></li></ol></li><li><strong>Job:</strong> Select Job or leave blank for the alert to prompt for all jobs<ol><li>If Job assigned for Log On type, the alert prompts upon Log On if the user is currently clocked into the assigned Job</li></ol></li><li><strong>Activity:</strong> Select activity or leave blank for alert to prompt for all activities (or no activity)<ol><li>If Activity assigned for Log On type, the alert prompts upon Log On if the user is currently clocked into the assigned Activity</li></ol></li><li><strong>Count:</strong> Enter total amount of times for the alert to be prompted per employee (on the clock in or clock out) or leave 0 for unlimited amount of prompts</li><li><strong>Confirm:</strong> Select \"Yes\" to Employee PIN entry requirement before clocking in/out or \"No\" for no Employee PIN entry requirement before clocking in/out</li></ol></li><li>Enter <strong>Alert text:</strong> Enter the alert to display on clock in or clock out</li></ol></li></ol><h4>a.<u>Adding Pictures</u></h4><ul><li>Not Cloud Hosted: save the image file as a jpeg  C:\\inetpub\\wwwroot\\MyMITC RS2 &gt;2\\images</li><li>Cloud Hosted: save the image files as a jpeg in C:\\inetpub\\Company Name\\MyMITC RS2 &gt;2\\images</li></ul><p>o Name of image file cannot have commas, ampersands, apostrophes, or quotation marks</p><ul><li>In the Alert text field of Web Alert Admin enter in \"&lt;br&gt;&lt;br&gt;&lt;img src=\"images/Image File Name.jpg\" width=\"300\" height=\"200\"&gt;\"<ul><li>The width and height values control the size of the image and should be entered considering size of the image, image quality, the use of mobile view<ul><li>Image sizes about 300 x 300 (or smaller) recommended with the use of Web Alerts on mobile devices</li></ul><ol><li><u>Adding a Hyperlink</u><ul><li>In the text field of Web News Admin enter \"Click &lt;a href=\"The Internet Link\"&gt; The hyperlink &lt;/a&gt; to go to Name of the Website\"</li></ul></li></ol></li></ul></li></ul><p>o Example \"Please select &lt;a href=\"mitcsoftware.com/vaccinations\"&gt; here &lt;/a&gt;to schedule your vaccination at your earliest convenience.\"</p><h4>a.<u>Additional Formatting Options with <a href=\"https://www.w3schools.com/html/html_formatting.asp\">HTML</a>:</u></h4><h4>•centering text and images</h4><h4>•bolding text</h4><h4>•italic text</h4><h4>•Font size</h4><h4>•line breaks</h4><h4>•etc</h4><p><strong>Example</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "webalertexalrttext.jpg",
+   "alt": "Web Alert Set Up",
+   "width": 526,
+   "height": 460,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Web Alert Set Up</p>"
+  },
+  {
+   "type": "image",
+   "file": "webalertadminlistviewex.jpg",
+   "alt": "Web Alert List View",
+   "width": 727,
+   "height": 396,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Web Alert List View</p>"
+  },
+  {
+   "type": "image",
+   "file": "webalertonwebclock.jpg",
+   "alt": "Web Alert on Web Clock",
+   "width": 450,
+   "height": 443,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Web Alert on Web Clock</p><h4> </h4><h4>Viewing Alert Information List View</h4><h3>1. Enter \\ Select from the search options to determine which alerts to view a. Date: Enter Date to view alerts that include the entered date within their Start and Stop Date i. If no Date is entered, alerts across all date ranges display corresponding to other search parameters entered b. Job: Select Job to view alerts for that specific Job by using type to search or select the i. If no Job is selected, alerts for all Jobs display corresponding to other search parameters entered c. Type: Select Clock In, Clock Out, Log On from the drop down to view alerts that either display on Web Clock when users Clock-In or Clock-Out i. User cannot view both Clock In, Clock Out, Log On alerts at the same time d. Activity: Select Activity to view alerts for that specific Activity using type to search or select the i. If no Activity is selected, alerts for all activities (assigned and not assigned activities) display corresponding to other search parameters entered 2. Select to generate a list of alerts that correspond to the search results entered in Step 1 Examples 1. All Clock In Alerts 2. All Clock In Alerts for a specific Activity 3. All Clock Out Alerts 4. All Clock In Alerts for a specific Job 5. All Log On Alerts 6. Log On Alert when employee is currently clocked-in to a specific Job</h3><h4>Editing an Existing Alert</h4><p>1.Search for alerts in list view <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "listview1.jpg",
+   "alt": "listview1",
+   "width": 742,
+   "height": 516,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[Edit_White]</strong> to edit a particular alert</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "editingalert.jpg",
+   "alt": "editingalert",
+   "width": 738,
+   "height": 377,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Edit alert fields<ol><li>Start Date cannot be earlier than original Start Date when alert was initially created</li></ol></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "editingalert2.jpg",
+   "alt": "editingalert2",
+   "width": 738,
+   "height": 377,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[save4]</strong>  to save alert changes</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "alertsave.jpg",
+   "alt": "alertsave",
+   "width": 741,
+   "height": 514,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Repeat steps 1-4 to repeat the steps for a different alert</li></ol><h4>Deleting an Alert</h4><p>1.Search for alerts in list view <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "listview1.jpg",
+   "alt": "listview1",
+   "width": 742,
+   "height": 516,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[Edit_White]</strong> to edit a particular alert</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "editingalert.jpg",
+   "alt": "editingalert",
+   "width": 738,
+   "height": 377,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[delete3]</strong>  to delete the alert</li></ol><p>4.Select OK to continue deleting the alert or Cancel <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "confirmalertdelete.jpg",
+   "alt": "confirmalertdelete",
+   "width": 430,
+   "height": 125,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5.Select OK to continue deleting the alert (second confirmation) or Cancel <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "confirmalertdelete2.jpg",
+   "alt": "confirmalertdelete2",
+   "width": 428,
+   "height": 123,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6.Alert has been deleted <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "webalertdeleted.jpg",
+   "alt": "webalertdeleted",
+   "width": 744,
+   "height": 230,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Repeat steps 1-6 to delete additional alerts</li></ol>"
+  }
+ ]
+}

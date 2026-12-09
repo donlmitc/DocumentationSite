@@ -1,0 +1,259 @@
+{
+ "slug": "service-documentation",
+ "title": "Service Documentation",
+ "source": "service-documentation.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>Viewing Service Documentation</h2><p>Service Documentation records may be reviewed before timecards are created</p><ol><li>Navigate to myTimesheet</li></ol><ul><li>Records with a yellow S indicate there are service documentation prompts attached to the attendance records</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_timesheet_zoom69.png",
+   "alt": "ServiceDocumentation_Timesheet",
+   "width": 685,
+   "height": 468,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the day hours with the yellow S</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_selecthours_zoom90.png",
+   "alt": "ServiceDocumentation_SelectHours",
+   "width": 867,
+   "height": 118,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the yellow S</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_selects2_zoom78.png",
+   "alt": "ServiceDocumentation_SelectS2",
+   "width": 414,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select or type responses and enter documentation note(s)</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_editresponses_zoom79.png",
+   "alt": "ServiceDocumentation_EditResponses",
+   "width": 825,
+   "height": 619,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Save</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_save.png",
+   "alt": "ServiceDocumentation_Save",
+   "width": 62,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Editing Service Documentation</h2><p>Service Documentation records may be edited within the designated edit days after timecards are created</p><ul><li>Administrators can set the edit days in myMITC Companies Admin/Service Documentation</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_editdays_zoom82.png",
+   "alt": "ServiceDocumentation_EditDays",
+   "width": 528,
+   "height": 627,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter number of days Service Documentation records can be edited after the end of the pay cycle<ol><li>Navigate to myTimesheet</li></ol></li><li>Records with a yellow S indicate there are service documentation prompts attached to the attendance records</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_timesheet_zoom69.png",
+   "alt": "ServiceDocumentation_Timesheet",
+   "width": 685,
+   "height": 468,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the day hours with the yellow S</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_selecthours_zoom84.png",
+   "alt": "ServiceDocumentation_SelectHours",
+   "width": 817,
+   "height": 111,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the yellow S</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_attendancelog1_zoom67.png",
+   "alt": "ServiceDocumentation_AttendanceLog1",
+   "width": 425,
+   "height": 214,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select or type responses and enter documentation note(s) as needed</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_editresponses_zoom79.png",
+   "alt": "ServiceDocumentation_EditResponses",
+   "width": 825,
+   "height": 619,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Save</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_save.png",
+   "alt": "ServiceDocumentation_Save",
+   "width": 62,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>A yellow H appears after the field(s) that were edited</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_yellowh_zoom69.png",
+   "alt": "ServiceDocumentation_YellowH",
+   "width": 721,
+   "height": 539,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select yellow H to view change history</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_changehistory.png",
+   "alt": "ServiceDocumentation_ChangeHistory",
+   "width": 574,
+   "height": 96,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Adding Attendance Records with Documentation Attached</h2><p>Attached Service Documentation may be entered after submitting an attendance request for a missed clock-out</p><ol><li>Navigate to myTimesheet</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_timesheet2_zoom74.png",
+   "alt": "ServiceDocumentation_Timesheet2",
+   "width": 736,
+   "height": 502,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Hours</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_selecthours2_zoom86.png",
+   "alt": "ServiceDocumentation_SelectHours2",
+   "width": 828,
+   "height": 94,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Add Attendance Record</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_addattendancerecord_zoom86.png",
+   "alt": "ServiceDocumentation_AddAttendanceRecord",
+   "width": 403,
+   "height": 234,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Enter clock-out information and select Submit</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_attendancerecord_zoom88.png",
+   "alt": "ServiceDocumentation_AttendanceRecord",
+   "width": 398,
+   "height": 363,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Verify clock-out information and select OK</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_verifyrequest_zoom88.png",
+   "alt": "ServiceDocumentation_VerifyRequest",
+   "width": 393,
+   "height": 156,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the yellow S to enter service documentation</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_attendancelog2_zoom62.png",
+   "alt": "ServiceDocumentation_AttendanceLog2",
+   "width": 409,
+   "height": 208,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select or type responses and enter documentation note(s)</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_enterresponses_zoom51.png",
+   "alt": "ServiceDocumentation_EnterResponses",
+   "width": 667,
+   "height": 523,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Save</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentation_save.png",
+   "alt": "ServiceDocumentation_Save",
+   "width": 62,
+   "height": 38,
+   "caption": ""
+  }
+ ]
+}

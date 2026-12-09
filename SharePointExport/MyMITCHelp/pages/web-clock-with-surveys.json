@@ -1,0 +1,107 @@
+{
+ "slug": "web-clock-with-surveys",
+ "title": "Web Clock with Surveys",
+ "source": "web-clock-with-surveys.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to capture employee satisfaction surveys through web clock</li><li>HR Manager must be installed</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webclocksurvey.png",
+   "alt": "webclocksurvey",
+   "width": 383,
+   "height": 276,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Web Clock Admin Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "empsurveyadmin.png",
+   "alt": "empsurveyadmin",
+   "width": 520,
+   "height": 196,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Enable Employee Satisfaction Survey: </strong>If checked, enabled survey; the faces on clock in/out on web clock<ul><li><strong>Start Date:</strong> Enter start date to limit survey date range if applicable; if date range not required leave blank<ul><li><strong>End Date: </strong>Enter end date to limit survey date range if applicable; if date range not required leave blank</li></ul></li><li><em>Both Start Date and End Date must be used together - Use to run survey for any dates or a defined period (for example: one pay period)</em><ul><li><strong>On Clock In:</strong> If selected, survey enabled only on clock-in<ul><li><strong>On Clock Out:</strong> If selected, survey enabled only on clock-out</li><li><strong>On Clock In and Clock Out:</strong> If selected, survey enabled on clock-in and clock-out</li><li><strong>Allow Notes:</strong> If checked, employee may write additional notes \\ comments (memo field) on clock-in/out depending on radio clock in/out selections</li></ul></li></ul></li></ul></li></ul><h3>Clock In/Out with Surveys</h3><ul><li>All web clock features and functionality including enabled Web Clock Admin settings,  validations, and restrictions options work together with survey options enabled</li></ul><h3>Clock In</h3><ul><li>Enable Satisfaction Survey and On Clock In or On Clock In and Out must be enabled in Admin Settings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webclocksurvey.png",
+   "alt": "webclocksurvey",
+   "width": 383,
+   "height": 276,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Job, Activity, and review progress indicators</li><li>Optionally select <strong>[suveycomment]</strong> to enter comment \\ notes (Allow Notes must be enabled in Admin Settings)</li></ul><p>oEnter comment<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "surveycomment_zoom92.png",
+   "alt": "surveycomment",
+   "width": 215,
+   "height": 339,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "oksurvey.png",
+   "alt": "OKsurvey",
+   "width": 70,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select the smiley to Clock In with the corresponding survey score<ul><li><strong>[greensmiley1]</strong> = Score 1</li><li><strong>[greensmiley2]</strong> = Score 4</li><li><strong>[greensmiley3]</strong> = Score 7</li><li><strong>[greensmiley4]</strong> = Score 10</li></ul></li></ul><h3>Clock Out</h3><ul><li>Enable Satisfaction Survey and On Clock Out or On Clock In and Out must be enabled in Admin Settings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webclocksurvey2.png",
+   "alt": "webclocksurvey2",
+   "width": 380,
+   "height": 177,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Job, Activity, and review progress indicators</li><li>Optionally select <strong>[suveycomment]</strong> to enter comment \\ notes (Allow Notes must be enabled in Admin Settings)</li></ul><p>oEnter comment<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "surveycomment2.png",
+   "alt": "surveycomment2",
+   "width": 234,
+   "height": 368,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "oksurvey.png",
+   "alt": "OKsurvey",
+   "width": 70,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select the smiley to Clock In with the corresponding survey score<ul><li><strong>[redsmiley1]</strong> = Score 1</li><li><strong>[redsmiley2]</strong> = Score 4</li><li><strong>[redsmiley3]</strong> = Score 7</li><li><strong>[redsmiley4]</strong> = Score 10</li></ul></li></ul><h3>Change Job PIN \\ Activity </h3><h3><strong>[surveychange]</strong></h3><ul><li>Uses the same score values as Clock In and Clock Out</li><li>If survey is enabled for Clock In only in Admin settings then the Change survey score applies to the new clock-in only</li><li>If On Clock In and Out is be enabled in Admin Settings then the Change survey score applies to both the clock-out and new clock-in record</li></ul><h3> </h3><h3>Employee Satisfaction Survey Reporting Options</h3><ul><li>MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt;  Reports &gt;  <a href=\"https://mitcsoftware.com/documentation/HRManager/employee_reports.htm\">Employee Reports</a> may be used to review and audit employee satisfaction survey scores, notes \\ comments, and trends<ul><li><em>Employee Detail Job Satisfaction Survey</em> displays employee job satisfaction results</li><li><em>Employee Summary Monthly Trend Satisfaction</em> Survey displays average survey trends per employee</li><li><em>Company Employee Monthly Satisfaction Survey</em> displays average employee scores with different employee and/or job selection options, and graph options</li><li><em>Job Satisfaction Survey</em> displays survey scores per job to determine where employee employee dissatisfaction is higher</li><li><em>Employee Detail Job Satisfaction Survey Variance</em> compares the clock-in and clock-out scores to determine variance between clock-ins and clock-outs</li></ul></li><li>MITC RS2 &gt;  Report EZ &gt;  <a href=\"https://mitcsoftware.com/documentation/ReportEZTechnical/joined_attendance.htm\">Joined Attendance</a> create custom reports with survey scores and notes &gt; comments captured through web clock</li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "slug": "service-report-by-location-isd",
+ "title": "Service Report by Location",
+ "source": "service-report-by-location-isd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to track service hours by job (client) for Individual Service Documentation (ISD)</li><li>Sorted by staff</li><li>Includes:<ul><li>Location</li><li>Date</li><li>Employee (Staff)</li><li>Start \\ Stop</li><li>Duration</li><li>Total hours</li></ul></li><li>Select <strong>[SDIcon]</strong>  to view and edit Service Documentation responses</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sdresponse.jpg",
+   "alt": "SDResponse",
+   "width": 303,
+   "height": 713,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Running the Report</h3><p>1. Enter date range and select filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "servicereportlocationfilter.jpg",
+   "alt": "ServiceReportLocationFilter",
+   "width": 635,
+   "height": 247,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select Locations: </strong>Check individual jobs to view records for select jobs only<ul><li>Include or exclude locations<ul><li>Single click to include locations</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 73,
+   "height": 12,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude locations</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 69,
+   "height": 11,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected</li><li><strong>Select Staff: </strong>Check individual staff members to view records for select staff only<ul><li>Include or exclude staff<ul><li>Single click to include staff</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 86,
+   "height": 13,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude staff</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 94,
+   "height": 10,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "servicereportlocationreport.jpg",
+   "alt": "ServiceReportLocationReport",
+   "width": 442,
+   "height": 577,
+   "caption": ""
+  }
+ ]
+}

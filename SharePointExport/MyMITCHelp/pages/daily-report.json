@@ -1,0 +1,131 @@
+{
+ "slug": "daily-report",
+ "title": "Daily Dashboard",
+ "source": "daily-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Displays attendance &amp; timecard records for pay periods open for editing<ul><li>Shows 40 days of past data</li></ul></li><li>Only shows information for Jobs assigned to user in Staff Admin &gt;  Consumer View<ul><li>Employees that can be seen have an attendance record, attendance request, timecard, and/or PTO request for an assigned job</li></ul></li><li>View summary or details</li><li>Sorts by: Employee, Job, date</li></ul><h4>Administrative Settings</h4>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_settings.jpg",
+   "alt": "NDR_Settings",
+   "width": 183,
+   "height": 228,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show CID Exceptions:</strong> If checked, highlights caller ID fields with invalid caller ID</li><li><strong>Show OT Early Warning: </strong>If checked flags employees who are 'at risk' for overtime</li><li><strong>Show Late Arrival Warning: </strong>If checked flags employees who have late arrivals</li><li><strong>Regular Pay Types: </strong>Enter pay type code for pay types to be included in \"Regular\" total</li><li><strong>Other Pay Types: </strong>Enter pay type code for pay types to be included in \"Other\" total<ul><li>Defaults to S,V,H,P pay types<ul><li>Includes approved PTO requests</li></ul></li></ul></li><li><strong>Summary Days: </strong>If number entered, displays the last NN days each employee worked in summary view</li></ul><h3> </h3><h3>Report Filters</h3>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_filters.jpg",
+   "alt": "NDR_Filters",
+   "width": 603,
+   "height": 201,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Pay Cycle to view only employees in selected pay cycle</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_paycycle.jpg",
+   "alt": "NDR_PayCycle",
+   "width": 146,
+   "height": 130,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employees to include or exclude</li><li>Select jobs to include or exclude<ul><li>Jobs have been labeled as Clients in example above</li></ul></li><li>Select departments to include or exclude<ul><li>Department references the employee's department</li></ul></li></ul><h2>Icons</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_glblicons.jpg",
+   "alt": "NDR_GlblIcons",
+   "width": 892,
+   "height": 57,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>[numofmissingrecords]</strong> = Number of records with a missing clock-in or out</p><p><strong>[numofpendingpto]</strong> = Number of pending PTO Requests</p><p><strong>[numoflatearrival]</strong> = Number of records with a late arrival</p><p><strong>[numofinvalidcid]</strong> = Number of records with invalid CID</p><p><strong>[globeb]</strong> = View only employees with records where location services are disabled or declined</p><p><strong>[glober]</strong>= View only employees with records where the GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= View only employees with records where GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= Percentage of records with valid GPS coordinates</p><p>For more information on globe icons see the <a href=\"{{PAGEBASE}}/new_daily_report.aspx\">Daily Report</a></p><p><strong>[otearl]</strong> = Number of employees \"at-risk\" for overtime</p><h3>Use Icons as Employee Filter</h3><ul><li>When icon selected filters employees and automatically displays all records for those employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_missingatten.jpg",
+   "alt": "Filtered to view only employees with missing attendance records",
+   "width": 700,
+   "height": 342,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Filtered to view only employees with missing attendance records</p><ul><li>Icon used to filter highlighted for easy reminder</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_highlightedicon.jpg",
+   "alt": "NDR_HighlightedIcon",
+   "width": 524,
+   "height": 61,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select highlighted icon to remove filter</li></ul><h4>Icon Filters</h4><p><strong>[numofmissingrecords]</strong> = View only employees with a missing clock-in or out</p><p><strong>[numofpendingpto]</strong> = View only employees with PTO Requests</p><p><strong>[numoflatearrival]</strong> = View only employees with a late arrival</p><p><strong>[numofinvalidcid]</strong> = View only employees with invalid CID</p><p><strong>[globeb]</strong> = View only employees with records where location services are disabled or declined</p><p><strong>[glober]</strong>= View only employees with records where the GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= View only employees with records where GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= Percentage of records with valid GPS coordinates</p><p><strong>[otearl]</strong>= View only employees with records who are \"at-risk\" for overtime</p><h3>Employee Icons</h3><ul><li>Select icons next to individual employees perform a task</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_sumempicons.jpg",
+   "alt": "NDR_SumEmpIcons",
+   "width": 710,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Icon Functionality</h4><p><strong>[gotoptorequest]</strong> = Go to employee's PTO request (user will be redirected to Consumer View PTO requests approval &gt; reject screen)</p><p><strong>[numoflatearrival]</strong> = No Action</p><p><strong>[noaction1]</strong> = No Action</p><p><strong>[globeb]</strong> = No Action</p><p><strong>[glober]</strong> = View a map with locations marked for all recent clock ins \\ outs with invalid GPS for the job</p><p><strong>[globeo]</strong> = View a map with locations marked for all recent clock ins \\ outs where GPS coordinates are assigned to a job other than the job the employee selected</p><p><strong>[globe]</strong> = View a map with locations marked for all recent clock ins \\ outs with valid GPS coordinates</p><p><strong>[otearl]</strong> = View employee's OT Early Warning Report record</p><h2>Summary View</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_sumempicons.jpg",
+   "alt": "NDR_SumEmpIcons",
+   "width": 710,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays summary information for each employee assigned to manager</li><li>Employee highlighted in green indicates employee is currently clocked in</li><li>Icons indicate number of records that may need attention</li><li>If \"Summary Days\" enabled, displays details for last NN days worked<ul><li>Includes:  Date, Job Code, Location, Time in, Time out</li><li>Sorts newest record to oldest</li><li>2 days recommended</li></ul></li></ul><h3>Details View</h3><ul><li>Use to view individual records for an employee</li><li>Displays records one week at a time</li><li>Sorts records by Job, Date (oldest to newest)</li><li>Includes:<ul><li>Job PIN</li><li>Activity</li><li>Clock-in date</li><li>Time in</li><li>Clock-In CID</li><li>Clock-out date</li><li>Time out</li><li>Clock-out CID</li><li>Total hours &amp; minutes from</li><li>Captured location for each call record</li><li>Camera icon indicating which call records have a photo attached</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_detailedview.jpg",
+   "alt": "NDR_DetailedView",
+   "width": 698,
+   "height": 343,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Filter by icon or select <strong>[OpenArrow]</strong> to view details</li><li>Click <strong>[cameraicon]</strong>   to view photo(s) attached to call record</li><li>Green record indicates attendance record has been turned into a timecard and cannot be edited</li><li>White record indicates attendance record that can be edited</li><li>Blue record indicates record is part of current pay cycle</li><li>Edit records directly from the screen<ul><li>Edit time in and/or time out</li><li>Displays attendance request screen</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_edit.jpg",
+   "alt": "NDR_Edit",
+   "width": 351,
+   "height": 277,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Automatically approves request when submitted<ul><li><strong>Note: </strong>Managers can submit attendance requests for themselves from the Daily Report, but they still need to be approved by another party</li></ul></li><li>View attendance request history<ul><li>\"H\" indicates clock-in or out has a request history</li><li>Select \"H\" to view the request history for that record</li></ul></li></ul><p><strong>Totals</strong></p><ul><li>Regular = Attendance Records + Regular Timecard hours by default<ul><li>Includes any other pay types entered in \"Regular\" in administrative settings</li><li><strong>Note: </strong>\"Regular\" total may be slightly different than individual record totals when combined due to rounding<ul><li>Only occurs if attendance records turned into timecards in the middle of the pay period</li></ul></li></ul></li></ul>"
+  }
+ ]
+}

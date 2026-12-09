@@ -1,0 +1,215 @@
+{
+ "slug": "evv-rejection-report-gsd",
+ "title": "EVV Rejection Report",
+ "source": "evv-rejection-report-gsd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Used to provide a report to review Timecard data sent to and returned by the EVV Data Aggregator(s).</li><li>Uses Timecards</li><li>Uses EVV Reconciliation database</li><li>Facilitates highlighting possible errors with exported EVV Timecards</li><li>The report only shows Timecards that have already been exported to the Data Aggregator at least once<ul><li>Shows normal timecard history but includes EVV relevant information</li><li>Information will appear in the order by dates</li></ul></li><li>To view Timecards that have not been exported, use the <a href=\"https://mitcsoftware.com//documentation/MyMITCMobile/timecards.htm\">myMITC Timecard Report</a></li><li>EVV Export Batch: all timecards that share the same Export Date are part of the same EVV Batch<ul><li>Date Range – date range pulls from Timecards EVV Exported date<ul><li>This means if a Timecard with a work date of June 1st was exported November 12th, pulling in the date range of 11 &gt; 1 to 11 &gt; 15 would show the Timecard</li></ul></li></ul></li><li>Report EVV Status<ul><li>Calculates the Timecards into several categories to highlight possible Timecard errors</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "evvrejectreason1_zoom70.png",
+   "alt": "EVVRejectreason1",
+   "width": 661,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Batch Statistics tiles offer quick overviews of all batches within the date range selected</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "evvbatchstats1_zoom62.png",
+   "alt": "EVVBatchstats1",
+   "width": 445,
+   "height": 102,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes:<ul><li>EVV Status: Status should always be assigned to every record</li><li>Exported On: a Timecards Export Date &gt;  EVV Export Batch</li><li>Timecard Status: displays a Timecard’s current approval statuses</li><li>Group: displays employee<ul><li>Uses custom labels</li></ul></li><li>Medicaid #: displays Medicaid number</li><li>Group<ul><li>GSD (Group Service): employee</li><li>Uses custom label for GSD (Group Service)</li></ul></li><li>Work Date – Timecard work date</li><li>In</li><li>Out</li><li>Bill Hours</li><li>Sales Types</li><li>Reason Code: reason code assigned to Timecard</li><li>Rejected On:  a Timecard’s most recent Error Date</li><li>Rejected Reason: a Timecard’s most recent Error reason<ul><li>Will show a max of 250 characters of an error code</li><li>Commas will not appear</li></ul></li><li>EVV Timecard History: only displays if change date or error date is present.</li><li>Last Changed:  a Timecard’s Changed Date</li><li>Changed By:  a Timecard’s Changed By<ul><li>“H” icon will display if timecard has a change date or an error date <strong>[EVVRejectionH3]</strong></li></ul></li></ul></li></ul><p>Staff Admin Settings</p>"
+  },
+  {
+   "type": "image",
+   "file": "evvstaffad1_zoom51.png",
+   "alt": "EVVStaffad1",
+   "width": 286,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>The EVV Rejection Report is only available to Documentation Admins</li></ul><p>Exclude EVV Errors Applications Settings</p><ul><li>Can be entered to exclude specific errors from the report and filters<ul><li>Admin &gt; Application Settings &gt; Add setting if desired</li><li>Name setting COMPANY_ignoreEVVErr<ul><li>Copy name found in MITC RS2 &gt; Companies &gt; Companies Maintenance &gt; Company Directory</li></ul></li><li></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "evvrejectapp2_zoom67.png",
+   "alt": "EVVRejectapp2",
+   "width": 593,
+   "height": 156,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "evvrejectionapp1_zoom70.png",
+   "alt": "EVVRejectionapp1",
+   "width": 324,
+   "height": 310,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Value should be the error text up to 100 characters with any commas removed<ul><li>Multiple errors can be excluded by separating the text by commas</li></ul></li></ul><p>Include Sales Types Applications Settings</p><ul><li>Can be used to only include selected Sales Types<ul><li>Admin &gt; Application Settings &gt; Add setting if desired</li><li>Name setting [COMPANY]_evvSalesTypes<ul><li>Copy name found in MITC RS2 &gt; Companies &gt; Companies Maintenance &gt; Company Directory</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_c0e02772.png",
+   "alt": "EVV Reject Report GSD Company1",
+   "width": 703,
+   "height": 187,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b5a183e6.png",
+   "alt": "EVV Sales type app setting 1",
+   "width": 346,
+   "height": 331,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Running the Report</p><ul><li>Select Date Range: Date Range pulls from Timecard’s EVV Exported date<ul><li>This means if a Timecard with a work date of June 1st was exported October 1st, pulling in the date range of 09 &gt; 18 &gt; 2024 - 10 &gt; 02 &gt; 2024 would show the Timecard</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_d684a583.png",
+   "alt": "EVV Rejection Report Group Billing Filter",
+   "width": 1000,
+   "height": 182,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select a Client  </strong><ul><li>Include or exclude Clients<ul><li>Single click to include Clients</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "evvfilter5_zoom100.png",
+   "alt": "EVVfilter5",
+   "width": 150,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "evvfilter6_zoom101.png",
+   "alt": "EVVFilter6",
+   "width": 157,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Clients if none selected</li><li><strong>Select Rejection Reason</strong><ul><li>Include or exclude Rejection Reasons<ul><li>Single click to include Rejection Reasons</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_03002b82.png",
+   "alt": "EVV Rejection Reason",
+   "width": 148,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Rejection Reason</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_f78090ea.png",
+   "alt": "EVV Rejection Reason 2",
+   "width": 140,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Rejection Reasons if none selected</li><li><strong>Select Service</strong><ul><li>Include or exclude Services<ul><li>Single click to include Services</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "evvfilter3_zoom105.png",
+   "alt": "EVVFilter3",
+   "width": 161,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Services</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "evvfilter4_zoom105.png",
+   "alt": "EVVFilter4",
+   "width": 159,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Services if none selected</li><li>Additional Filters:</li></ul><p>oShow only Rejected Records – only shows Timecard's with a calculated status of “Rejected”</p>"
+  },
+  {
+   "type": "image",
+   "file": "evvrecjtionrecord1_zoom125.png",
+   "alt": "EVVRecjtionrecord1",
+   "width": 321,
+   "height": 27,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oHide Batch Statistics – hides Batch Stats tiles</p>"
+  },
+  {
+   "type": "image",
+   "file": "evvrejectionhidebatch1_zoom125.png",
+   "alt": "EVVRejectionhidebatch1",
+   "width": 244,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "evvrejectiongo1_zoom74.png",
+   "alt": "EVVRejectiongo1",
+   "width": 178,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_76029899.png",
+   "alt": "EVV Group Billing report",
+   "width": 1000,
+   "height": 579,
+   "caption": ""
+  }
+ ]
+}

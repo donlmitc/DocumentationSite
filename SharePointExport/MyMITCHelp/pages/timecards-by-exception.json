@@ -1,0 +1,159 @@
+{
+ "slug": "timecards-by-exception",
+ "title": "Timecards By Exception",
+ "source": "timecards-by-exception.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_ade0611c.png",
+   "alt": "Timecard by exception 1",
+   "width": 379,
+   "height": 204,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review and approve timecards with exceptions for Arizona EVV<ul><li>Applicable to Arizona EVV customers only</li><li>Requires the EVV State app to display the report</li></ul></li></ul><p>Sort By:</p><ul><li>Date, Employee (default)</li><li>Employee, Date</li><li>Job</li></ul><p>Includes:</p><ul><li>Rebill</li><li>Job</li><li>Service</li><li>Work Date</li><li>Start Time</li><li>End Time</li><li>SC Start Time</li><li>SC End Time</li><li>Reason Code</li><li>Resolution Code</li><li>Exception</li></ul><h4> </h4><h4>Optional Application Setting</h4><p><strong>[COMPANY]_evvSalesTypes</strong>: Use to include specific sales types on the report</p><ul><li>Applicable to Arizona EVV customers only<ul><li>Requires the EVV State app to display the report</li><li>If Setting not used all sales types are included on the report</li><li>Format: sales types separated by commas</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_9e8ecfe1.png",
+   "alt": "EVV Sales Type",
+   "width": 447,
+   "height": 181,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select <a href=\"{{PAGEBASE}}/application_settings.aspx\">Application Settings</a> for additional information</p><h2>Running the Report</h2><ul><li>Select date range and filters<ul><li>Use &lt; &gt; to move date range forward and backwards a week</li><li>Use quotations around entered information for exact matches<ul><li>Ex: Under the Select Employees, Search \"1000\" would match to an employee with Employee Code 1000</li></ul></li><li><strong>Records without Reason Codes: </strong>If checked, will show records without Reason Codes</li><li><strong>Records without Resolution Codes:</strong> If checked, will show records without Resolution Codes</li><li><strong>Records with Late Schedules: </strong>If checked, will show records with Late Schedules</li><li><strong>Records with Missing Schedules:</strong> If checked, will show records with Missing Schedules</li><li><strong>Records with EVV Sales Types:</strong> If checked, will show records with EVV Sales Types</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b51ed0ea.png",
+   "alt": "Timecard by exceptions filter",
+   "width": 749,
+   "height": 349,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_4cdb8664.png",
+   "alt": "Timecard by exception emp 1",
+   "width": 168,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b52e9580.png",
+   "alt": "Timecard by exceptions emp 2",
+   "width": 170,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_c77937ee.png",
+   "alt": "Timecard by exceptioons job 1",
+   "width": 151,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_7c59e6dc.png",
+   "alt": "Timecard by exceptions job 2",
+   "width": 148,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select sort order</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_4f432a4e.png",
+   "alt": "Timecard by exceptions order select",
+   "width": 296,
+   "height": 162,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display report</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_e6130a33.png",
+   "alt": "Timecards by exceptions report",
+   "width": 1000,
+   "height": 509,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "asdf.png",
+   "alt": "asdf",
+   "width": 98,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to navigate report pages</p><ul><li>Use <strong>[Save1]</strong> to save changes to timecards</li><li>Select field to edit<ul><li>Reason Code, Resolution Code</li></ul></li><li>Edited Timecards turn red until saved</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_8f46115d.png",
+   "alt": "timecard by exceptions red",
+   "width": 1000,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Newly saved records turn green until page is refreshed</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b065e996.png",
+   "alt": "Timecard by exceptions green",
+   "width": 1000,
+   "height": 18,
+   "caption": ""
+  }
+ ]
+}

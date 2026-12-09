@@ -1,0 +1,35 @@
+{
+ "slug": "work-crews",
+ "title": "Work Crews",
+ "source": "work-crews.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Work Crews</h3><h3><strong>[WorkCrew_Main]</strong></h3><h4>Work Crew</h4><ul><li>Select work crew from drop down</li><li>Use <strong>[8]</strong> to create a new work crew</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workcrew_new.jpg",
+   "alt": "WorkCrew_New",
+   "width": 260,
+   "height": 207,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter work crew name<ul><li>Select <strong>[7]</strong> to save</li><li>Select<strong>[Reset]</strong>to reset field</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workcrew_selected.jpg",
+   "alt": "WorkCrew_Selected",
+   "width": 355,
+   "height": 123,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Edit_White]</strong>to edit work crew name</li><li>Use <strong>[Delete]</strong>to delete work crew</li></ul><h4>Employee</h4><h4><strong>[WorkCrew_EmployeeList]</strong></h4><ul><li>Use <strong>[8]</strong> to add a new employee</li><li>Use <strong>[Delete]</strong>to delete employee</li></ul>"
+  }
+ ]
+}

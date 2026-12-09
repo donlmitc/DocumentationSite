@@ -1,0 +1,299 @@
+{
+ "slug": "attendance-log-by-job",
+ "title": "Attendance Log By Job",
+ "source": "attendance-log-by-job.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review and <a href=\"{{PAGEBASE}}/attendance-log-by-job.aspx\">complete Manager Attendance Check</a> (approval) of attendance records sorted by Job</li><li>Sort by:<ul><li>Job, Date (default)</li><li>Job, Employee, Date</li></ul></li><li>Includes:<ul><li>Total hours: Calculates by rounding each attendance record in decimal format, then summarizing the total hours and minutes  (in decimal format)</li><li>Job code</li><li>Job location</li><li>Budget (optional)</li><li>Variance (Total Hours - Budgeted Hours)</li><li>Date</li><li>Employee</li><li>Activity (optional)</li><li>Time in</li><li>Source on clock-in (optional)<ul><li>Source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-in</p><ul><li>Time Out<ul><li>Source on clock-out (optional)<ul><li>Source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-out</p><ul><li>Elapsed time<ul><li>Note: If shift crosses midnight, shows elapsed time within selected date range</li><li>Total by Job/Client</li><li>Employee check (approval) status <strong>[echeckheader]</strong> (If turned on in Companies Admin &gt;  Attendance)<ul><li>Checked (Approved) = <strong>[echeck]</strong></li><li>Not Checked (Unapproved) = blank</li></ul></li><li>Consumer check (approval) status <strong>[consumercheckheader]</strong> (If turned on in Companies Admin &gt;  Consumer View)<ul><li>Checked (Approved) = <strong>[echeck]</strong></li><li>Not Checked (Unapproved) = blank</li><li>Review = <strong>[reviewcheck]</strong></li><li>Rejected = <strong>[rejectedcheck]</strong></li></ul></li><li><a href=\"{{PAGEBASE}}/attendance-log-by-job.aspx\">Manager Attendance Check selection options</a> (<a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/manager-attendance-check.html\">Manager Attendance Check</a> documentation)</li><li>Manager check (approval) status <strong>[managercheckheader]</strong> (If turned on in Companies Admin &gt;  Attendance)</li><li>Checked (Approved) =</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mancheckstatus.jpg",
+   "alt": "mancheckstatus",
+   "width": 94,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Not Checked (Unapproved) =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 87,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Review =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "toreviewstatus.jpg",
+   "alt": "toreviewstatus",
+   "width": 87,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Rejected =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manrejstatus.jpg",
+   "alt": "manrejstatus",
+   "width": 88,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Checked (Approved) and locked =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkedlocked.jpg",
+   "alt": "checkedlocked",
+   "width": 90,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Checked (approved) records become locked when timecards are created<ul><li>Locked checked records status cannot be changed</li></ul></li></ul><h3>Administrative Settings</h3><h3><strong>[ALJ_Settings]</strong></h3><h3> </h3><ul><li>Report Title: Optionally use to rename the report title when opening to a new tab</li><li>Show Activity: If checked, activity code included on report</li><li>Show Caller ID: If checked, caller-ID included on report</li><li>Show Budgets: If checked, budgets included on report</li><li>Page break after Job: If checked, report includes page break after each job</li><li>Sort by Job \\ Employee: If checked, reports sorts by Job, Employee, Date and subtotals of employee hours display</li><li>Select <strong>[new1]</strong> to optionally create a separate report link at the bottom of the Time and Attendance options on Manager Dashboard<ul><li>Used to save different Admin options</li><li>Example</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "new3.png",
+   "alt": "new3",
+   "width": 171,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select <strong>[adminsave1]</strong><br>\n <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "newlinkex.png",
+   "alt": "newlinkex",
+   "width": 589,
+   "height": 416,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h3>Running the Report</h3><ul><li>Enter date range and select filters<ul><li>Only Direct Reporter Employees Filter<ul><li>If checked, only includes attendance records where the user is the primary manager of the employee (See <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Staff Admin</a> for additional information about Primary Managers)</li></ul></li><li>Use quotations around entered information for exact matches<ul><li>Ex: Under the Select Employees, Search \"2000\" would match to an employee with Employee Code 2000</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "alj_filters2.jpg",
+   "alt": "ALJ_Filters2",
+   "width": 1000,
+   "height": 230,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to advance date range forward and backwards by pay cycle dates</li><li><strong>Unchecked Only: </strong>If selected, will only display attendance records without a status for all attendance check methods turned on<ul><li>If Manager Attendance Check is completed, but Consumer Approval \\ Attendance Check is enabled and incomplete the attendance records are included with Unchecked Only selected</li><li>If Manager Attendance Check is completed, but Employee Approval \\ Attendance Check is enabled and incomplete the attendance records are included with Unchecked Only selected</li></ul></li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 101,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 98,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li><strong>Select Job Department</strong><ul><li>Include or exclude Job Departments<ul><li>Single click to include Job Departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "clip0009.png",
+   "alt": "clip0009",
+   "width": 110,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Job Departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "albj1.png",
+   "alt": "Albj1",
+   "width": 107,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Job Departments if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 219,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display report</p>"
+  },
+  {
+   "type": "image",
+   "file": "attendancelogbyjobexample.png",
+   "alt": "attendancelogbyjobexample",
+   "width": 965,
+   "height": 303,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employee to view employee's timesheet</li><li>Select <strong>[globe]</strong> , <strong>[globeo]</strong>, or <strong>[glober]</strong> to view additional map information on GPS captured for the attendance record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gpsmapex.png",
+   "alt": "gpsmapex",
+   "width": 251,
+   "height": 245,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Radius from corresponding Physical Location<ul><li>Address from corresponding Physical Location<ul><li>Radius and Address will not display for <strong>[glober]</strong> records, because the GPS captured is invalid (does not match any Physical Locations)</li></ul></li></ul></li></ul><h3>Completing Manager Attendance Check (<a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/manager-attendance-check.html\">Manager Attendance Check</a> documentation)</h3><ul><li>Manager check (approval) status selections <strong>[managercheckheader]</strong><ul><li>Must be turned on in <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Companies Admin &gt; Attendance</a></li><li>Only attendance record pairs can be checked<ul><li>Select <strong>[mancheckto]</strong>to Checked (approved) attendance record pair</li><li>Do not select a status to leave record unchecked (unapproved)</li><li>Select <strong>[manreviewto]</strong> to apply Review status to attendance record pair</li><li>Select <strong>[manrejto]</strong> to apply Rejected status to attendance record pair</li><li>Reselect current status to clear status</li></ul></li><li>Select</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkall.jpg",
+   "alt": "checkall",
+   "width": 87,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to check (approve) all attendance record pairs of the subgroup of records</p><ul><li>Records with missing clock ins \\ outs are highlighted yellow and do not have</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 65,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>because only attendance record pairs can be checked</p><ul><li>If an attendance request is made for an existing attendance record pair, once the attendance request is approved the attendance check statuses (employee, manager, consumer) is removed<ul><li>Exception: If the user (manager) who entered the attendance request if the user who originally checked the original attendance records the records do not need to be rechecked</li></ul></li></ul><p><strong>Completing Manager Attendance Check After Timecards Are Created</strong></p><ul><li>Attendance record pairs that do not have an assigned status may only be changed to</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 87,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(not checked \\ blank) or</p>"
+  },
+  {
+   "type": "image",
+   "file": "mancheckstatus.jpg",
+   "alt": "mancheckstatus",
+   "width": 94,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(Checked (approved)) statuses</p><ul><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkedlocked.jpg",
+   "alt": "checkedlocked",
+   "width": 90,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(Locked Checked) records status cannot be changed</p><ul><li>Checked (approved) records become locked when timecards are created</li></ul>"
+  }
+ ]
+}

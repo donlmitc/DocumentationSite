@@ -1,0 +1,95 @@
+{
+ "slug": "operations",
+ "title": "Operations",
+ "source": "operations.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view, edit and create <a href=\"{{PAGEBASE}}/work_orders.aspx\">work orders</a> and projects<ul><li>Must have Project Scheduler installed</li></ul></li><li>Use for <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">equipment tracking</a><ul><li>Must have Equipment Tracker installed</li></ul></li></ul><h2>Companies Admin Settings (Use to set-up global permissions)</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ca_operations.jpg",
+   "alt": "CA_Operations",
+   "width": 466,
+   "height": 143,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show Work Orders on the web:</strong> If checked, work orders display on myMITC for Work Order Admins</li><li><strong>Work Orders Managers View: </strong>If  checked, Managers can view Work Orders menu</li><li><strong>Work Orders Employee View: </strong>If checked, Employees can view Work Orders menu</li><li><strong>Show Equipment Tracking on the web:</strong> If checked, Equipment Tracking displays on myMITC</li><li><strong>Equipment Tracking Managers View:</strong> If checked, Managers can view Work Orders menu</li><li><strong>Equipment Tracking Employee View:</strong> If checked, Employees can view Work Orders menu</li></ul><h2>Related Staff Admin Settings (Use to set-up individual user's permissions)</h2><h3>Work Order Access</h3>"
+  },
+  {
+   "type": "image",
+   "file": "workorderadmin.jpg",
+   "alt": "WorkOrderAdmin",
+   "width": 504,
+   "height": 85,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Work Order Admin: </strong>If checked, has full access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a></li><li><strong>Manager View: </strong>If checked, has manager level access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a></li><li>If \"Work Orders Managers View\" enabled in Company Admin, Staff Admin option to disable manager view</li><li>If \"Work Orders Employee View\" enabled in Company Admin, Staff Admin option to disable employee view</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ca_operations.jpg",
+   "alt": "Companies Admin",
+   "width": 466,
+   "height": 143,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Companies Admin</p>"
+  },
+  {
+   "type": "image",
+   "file": "sa_workorder.jpg",
+   "alt": "Staff Admin",
+   "width": 504,
+   "height": 85,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Staff Admin</p><ul><li><strong>Jobs: </strong>Lists jobs Work Order Manager can view<ul><li><strong>Note: </strong>Job codes are case sensitive</li><li>List individual job codes: Client1, Client2</li><li>To view across companies user must be a Work Order Admin</li></ul></li><li><strong>Employee View:</strong> If checked, has employee level access to <a href=\"{{PAGEBASE}}/work_orders.aspx\">Work Orders</a></li></ul><h3>Equipment Access</h3>"
+  },
+  {
+   "type": "image",
+   "file": "equipadmin.jpg",
+   "alt": "EquipAdmin",
+   "width": 471,
+   "height": 97,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Equipment Admin: </strong>If checked, has full access to <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a></li><li><strong>Manager View: </strong>If checked, has manager access to <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a></li><li><strong>Employee View: </strong>If checked, has employee access to <a href=\"{{PAGEBASE}}/equipment_tracking.aspx\">Equipment Tracking</a></li><li>If \"Equipment Tracking Managers View\" enabled in Company Admin, Staff Admin option to disable manager view</li><li>If \"Equipment Tracking Employee View\" enabled in Company Admin, Staff Admin option to disable employee view</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ca_operations.jpg",
+   "alt": "Companies Admin",
+   "width": 466,
+   "height": 143,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Companies Admin</p>"
+  },
+  {
+   "type": "image",
+   "file": "sa_equip.jpg",
+   "alt": "Staff Admin",
+   "width": 492,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Staff Admin</p><ul><li><strong>Jobs: </strong>List jobs Equipment Tracking Manager can view<ul><li><strong>Note: </strong>Job codes are case sensitive</li><li>List individual job codes: Client1, Client2</li><li>To view across companies user must be a Equipment Admin</li></ul></li></ul><h3> </h3>"
+  }
+ ]
+}

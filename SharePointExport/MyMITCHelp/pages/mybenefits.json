@@ -1,0 +1,159 @@
+{
+ "slug": "mybenefits",
+ "title": "myBenefits",
+ "source": "mybenefits.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "mybenefitsoption1_zoom90.png",
+   "alt": "mybenefitsoption1",
+   "width": 484,
+   "height": 237,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Multiple display options available:<ul><li>Option 1: Available, Requested Hours, Total Available Hours (Available - Requested Hours), and/or Max Accrual Amount</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mybenefitsoption1.png",
+   "alt": "mybenefitsoption1",
+   "width": 538,
+   "height": 263,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Max Accrual Amount must be enabled in <a href=\"{{PAGEBASE}}/mybenefits.aspx\">Administrative Settings</a><ul><li>Option 2: Hours Allowed, Hours Taken, Available, Requested Hours, Total Available, and/or Max Accrual Amount</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mybenefitsoption2.png",
+   "alt": "mybenefitsoption2",
+   "width": 589,
+   "height": 284,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use if PTO balances reset at the end of year or employee's hire / anniversary date<ul><li>Hours Allowed and Hours Taken enabled with <a href=\"{{PAGEBASE}}/application_settings.aspx\">showallowedtakenpto</a> Application setting<ul><li>Max Accrual Amount must be enabled in <a href=\"{{PAGEBASE}}/mybenefits.aspx\">Administrative Settings</a></li></ul></li></ul></li><li><strong>PTO labels</strong> from MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt;  Files &gt;  Control File &gt;  Benefits</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "benefitscflabels2_zoom85.png",
+   "alt": "benefitscflabels2",
+   "width": 761,
+   "height": 530,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Hours Allowed hours </strong>from MITC RS2 &gt;  Employees &gt;  Benefits</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeshoursallowed_zoom85.png",
+   "alt": "employeeshoursallowed",
+   "width": 784,
+   "height": 506,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Hours Taken hours</strong> from MITC RS2 &gt;  Employees &gt;  Benefits</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeshourstaken_zoom85.png",
+   "alt": "employeeshourstaken",
+   "width": 791,
+   "height": 496,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Available hours</strong> from MITC RS2 &gt;  Employees &gt;  Benefits</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeasvailablehours_zoom85.png",
+   "alt": "employeeasvailablehours",
+   "width": 788,
+   "height": 508,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>.</p><ul><li><strong>Requested Hours:</strong> PTO hours requested on myCalendar that have not yet processed through payroll</li><li><strong>Total Available:</strong> Available Hours - Requested Hours</li><li><strong>Max Accrual</strong> from corresponding Benefits Accrual (Fringe Benefit Accrual) table assigned to the employee</li></ul><p>Fringe Benefit Accrual tables are created in MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt;  Files &gt;  Fringe Benefit Accrual Table</p>"
+  },
+  {
+   "type": "image",
+   "file": "employeesbenaccrual_zoom85.png",
+   "alt": "employeesbenaccrual",
+   "width": 783,
+   "height": 502,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>When \"Use Max Accrual Limits for Vacation based on Years of Service\" <em>checked</em> in MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt;  Files &gt;  Control File &gt;  Benefits</p>"
+  },
+  {
+   "type": "image",
+   "file": "accrual1_zoom85.png",
+   "alt": "Fringe Benefit Accrual Table",
+   "width": 768,
+   "height": 402,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Fringe Benefit Accrual Table</p><p>When \"Use Max Accrual Limits for Vacation based on Years of Service\" is <em>not checked</em> in MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt;  Files &gt;  Control File &gt;  Benefits</p>"
+  },
+  {
+   "type": "image",
+   "file": "accrual2_zoom85.png",
+   "alt": "Fringe Benefit Accrual Table",
+   "width": 760,
+   "height": 404,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Fringe Benefit Accrual Table</p><p><em>Note: For additional information on Benefits and Fringe Accrual Tables see <a href=\"https://mitcsoftware.com/documentation/HRManager/\">HR Manager</a> documentation </em></p><h3>Administrative Settings</h3><h3><strong>[myBenefitsAdminsettings]</strong></h3><ul><li><strong>Show Accrual Max:</strong> If checked, employee's corresponding Benefits Accrual Max Accrual hours displays<ul><li>If employee is not assigned a Benefits Accrual table the Max Accrual column does not display</li></ul></li><li><strong>Anniversary Date for Accrual Max:</strong> If checked, employee's anniversary date, instead of employee's hire date, is used to determine Max Accrual amount<ul><li>For optional to display, must have \"Use Max Accrual Limits for Vacation based on Years of Service\" checked in MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt;  Files &gt;  Control File &gt;  Benefits</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "yearsofservcf.jpg",
+   "alt": "yearsofservcf",
+   "width": 772,
+   "height": 536,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Related Companies Admin Settings</h2><ul><li>Use Companies Admin &gt; PTO &gt; Show Accruals to enable employees to view MyBenefits</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ca_pto1.jpg",
+   "alt": "CA_PTO1",
+   "width": 525,
+   "height": 220,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enabled if Show Accruals is checked<ul><li>If Show Accruals is unchecked, Employees cannot view MyBenefits screen</li></ul></li><li>Use Companies Admin &gt;  PTO &gt;  Requested Hours Hold Days to show PTO Requests as requested after the pay period ends.</li><li>The amount of days entered in this setting should equal the amount of days between the end of the pay period and the day employees' benefits updated.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "requestedhold.jpg",
+   "alt": "requestedhold",
+   "width": 559,
+   "height": 226,
+   "caption": ""
+  }
+ ]
+}

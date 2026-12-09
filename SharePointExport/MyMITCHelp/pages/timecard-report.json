@@ -1,0 +1,339 @@
+{
+ "slug": "timecard-report",
+ "title": "Timecard Report",
+ "source": "timecard-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to:<ul><li>View and edit timecards</li><li>Approve timecards for payroll</li><li>Approve timecards for billing and re-billing</li></ul></li><li>Sort by:<ul><li>Employee</li><li>Job</li><li>Date</li><li>Date Descending</li><li>Unapproved</li></ul></li><li>Includes (based on settings):<ul><li>Audit</li><li>Approval (payroll)</li><li>Ready to Bill (billing approval)</li><li>Rebill</li><li>Void</li><li>Rebill2</li><li>Employee</li><li>Hire date</li><li>Job</li><li>Activity code and description</li><li>Word date</li><li>Actual time</li><li>Scheduled time</li><li>Time In</li><li>Time out</li><li>Warn Hours</li><li>Hours</li><li>Billing hours</li><li>Actual hours</li><li>Scheduled hours</li><li>Schedule variance</li><li>Schedule activity variance</li><li>Units</li><li>Billing units</li><li>Pay type</li><li>Pay rate</li><li>Sales type</li><li>Flat amount</li><li>Expenses</li><li>Reason (comes from corresponding attendance record’s attendance request and is applied during the Time and Attendance Import)<ul><li>If Reason setting is checked, the \"Has Reason Code\" filter appears in the report</li></ul></li><li>Work code</li><li>Department</li><li>Pay cycle</li><li>Comment</li><li>Absent code</li><li>Total Hours per employee (only available if sorted by Employee)</li><li>Employee Weekly Standard Hours (only available if sorted by Employee and report run in multiples of 7 days)</li><li>Totals (All timecards)</li></ul></li></ul><h3>Administrative Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "timecardreportsetting4.png",
+   "alt": "Timecardreportsetting4",
+   "width": 332,
+   "height": 1312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Field Text: </strong>Enter field name as it will be displayed on report<ul><li><strong>Show: </strong>If checked, field included on report<ul><li>If unchecked, field excluded from report</li><li>Sales Type if checked also enables Sales Type report filter</li></ul></li><li><strong>Edit: </strong>If checked, field can be edited on report<ul><li>If unchecked, editing not allowed</li></ul></li><li><strong>Alert on Timecards with Hours Greater Than: </strong>Enter in the amount of hours, so any timecards greater than the threshold will have warning display</li></ul></li></ul><p>- Works with WRN HOURS setting</p><p>- Must be saved separately with it's own <strong>[save2]</strong> button</p><p>- Can enter in decimal format to the nearest hundredths place</p><p>- Will not allow user to save if anything other than numbers is entered</p><p>- Example warning on timecard report</p>"
+  },
+  {
+   "type": "image",
+   "file": "exampleoftcwarn2.png",
+   "alt": "exampleoftcwarn2",
+   "width": 1000,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "tcreportfields.jpg",
+   "alt": "TCReportFields",
+   "width": 624,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Audit: </strong>when show is checked, when a timecard is edited a <strong>[timecardh]</strong> for audit history will display under the Audit column<ul><li>Select <strong>[timecardh]</strong> to view the timecard's edit history</li></ul></li></ul><p>- Date and timestamp of the change</p><p>- The old value of the field</p><p>- The new value of the field</p><p>- Employee number of the user who made the change</p><p>- Last name (name) of the user who made the change</p><p>- First name of the user who made the change<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "timecardreportaudit.jpg",
+   "alt": "timecardreportaudit",
+   "width": 495,
+   "height": 274,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>[Aforarchived]</strong>displays if the timecard has been archived<ul><li>If a timecard has edit history and has been archived displays as <strong>[archivedandhist]</strong></li></ul></li></ul><h3>Running the Report</h3><ul><li>Select date range and filters<ul><li>Use quotations around entered information for exact matches</li><li>Ex: Under the Select Employees, Search \"2004\" would match to an employee with Employee Code 2004</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "timecardreport_zoom90.png",
+   "alt": "Sales Type Disabled in Admin Settings",
+   "width": 1000,
+   "height": 435,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Sales Type Disabled in Admin Settings</p>"
+  },
+  {
+   "type": "image",
+   "file": "timecardrepot2_zoom76.png",
+   "alt": "Sales Type Enabled in Admin Settings",
+   "width": 1000,
+   "height": 367,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Sales Type Enabled in Admin Settings</p><ul><li><strong>Not Ready to Bill:</strong> If checked, only displays timecards that Ready to Bill = False<ul><li>Works with other filters</li></ul></li><li><strong>Has Reason Code:</strong> If checked, only displays timecards that has Reason Codes<ul><li>Works with other filters</li></ul></li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 91,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 99,
+   "height": 11,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 81,
+   "height": 13,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 76,
+   "height": 12,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Pay Type</strong><ul><li>Include or exclude pay types<ul><li>Single click to include pay types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includept.jpg",
+   "alt": "IncludePT",
+   "width": 90,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude pay types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludept.jpg",
+   "alt": "ExcludePT",
+   "width": 90,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all pay types if none selected</li><li><strong>Select Department </strong><ul><li>Include or exclude departments<ul><li>Single click to include departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all departments if none selected</li><li><strong>Select Sales Type</strong></li></ul><p><em>Note: must be enabled to display in Admin Settings</em></p><ul><li>Include or exclude Sales Type<ul><li>Single click to include sales types</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "salestypefilterchecked.png",
+   "alt": "salestypefilterchecked",
+   "width": 156,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude sales types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "salestypefilterexclu.png",
+   "alt": "salestypefilterexclu",
+   "width": 154,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all sales types if none selected</li><li>Select sort order</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcr_sort.jpg",
+   "alt": "TCR_Sort",
+   "width": 240,
+   "height": 126,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display report</p>"
+  },
+  {
+   "type": "image",
+   "file": "timecardreport3.png",
+   "alt": "timecardreport3",
+   "width": 1000,
+   "height": 281,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Delete]</strong> to delete timecard</li><li>Use <strong>[8]</strong>  to add a timecard</li><li>Use <strong>[Save1]</strong> to save changes to timecards</li><li>Select field to edit<ul><li>Hours, Bill Hours, and Bill Units fields recalculate if they are blank when the In and Out times of the timecard are changed</li></ul></li><li>Edited Timecards turn red until saved</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "timecardedit2.png",
+   "alt": "timecardedit2",
+   "width": 1000,
+   "height": 218,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Newly saved records turn green until page is refreshed</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "timecardsaved2.png",
+   "alt": "timecardsaved2",
+   "width": 1000,
+   "height": 178,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If Job left blank when creating a new record, defaults to Employee's home job</li><li>Displays message when record cannot be saved if:<ul><li>Work date out of range</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcr_dateerror.jpg",
+   "alt": "TCR_DateError",
+   "width": 288,
+   "height": 132,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee is blank</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcr_blankemp.jpg",
+   "alt": "TCR_BlankEmp",
+   "width": 200,
+   "height": 91,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Invalid Employee is selected (Indicates date is out of range of employee's pay cycle, but not all pay cycles)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcr_invalidemp.jpg",
+   "alt": "TCR_InvalidEmp",
+   "width": 193,
+   "height": 91,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Approve Timecards for Payroll and Billing</h3><ul><li>Select individual records to approve timecard (\"Approval\"), mark \"Ready to Bill\" or \"Rebill\"<ul><li>If checked, timecard is approved, ready to bill, or rebill</li></ul></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "approve.jpg",
+   "alt": "Approve",
+   "width": 89,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to approve all timecards displayed on screen for Payroll</p>"
+  },
+  {
+   "type": "image",
+   "file": "approvedtc_byjob.jpg",
+   "alt": "ApprovedTC_ByJob",
+   "width": 1000,
+   "height": 345,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If report sorted by Employee:<ul><li>Select \"Approve Timecards\" to approve all timecards for employee for Payroll (Approval)</li><li>Select \"Approve Billing\" to approve all timecards for billing for employee for Billing (Ready to Bill)</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcreport_unsaved.jpg",
+   "alt": "TCReport_UnSaved",
+   "width": 1000,
+   "height": 203,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect \"Approve billing for all\" on the last page to approve all timecards (all pages) for Billing (Ready to Bill) <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "approveallforbill.png",
+   "alt": "approveallforbill",
+   "width": 920,
+   "height": 298,
+   "caption": ""
+  }
+ ]
+}

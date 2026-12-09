@@ -1,0 +1,67 @@
+{
+ "slug": "expense-admin",
+ "title": "Expense Admin",
+ "source": "expense-admin.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "expenseadminmenu.jpg",
+   "alt": "ExpenseAdminMenu",
+   "width": 376,
+   "height": 174,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Only available to myMITC Administrators</li></ul><h4>Mileage Rates</h4>"
+  },
+  {
+   "type": "image",
+   "file": "mileagerates.jpg",
+   "alt": "MileageRates",
+   "width": 351,
+   "height": 156,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Effective Date:</strong> Date new rate takes affect<ul><li>Expenses entered for previous date will use previous rate</li><li>Example: (Using above screenshot)<ul><li>Expense entered 9\\24\\15 will use old rate</li><li>Expense entered 10\\02\\15 will use 0.577</li></ul></li><li><strong>Rate:</strong> Enter mileage reimbursement rate (per mile)</li><li><strong>Old Rates:</strong> Previous Dates and Mileage Rates</li></ul></li></ul><h4>Locations</h4><ul><li>Use to set available locations for employees to select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "locationssettings.jpg",
+   "alt": "LocationsSettings",
+   "width": 434,
+   "height": 479,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Company:</strong> Select companies who will have access to location<ul><li>Select \"All\" for all companies</li></ul></li><li><strong>Location:</strong> Select Location or \"New\"</li><li><strong>Address Text:</strong> Enter name of location</li><li><strong>Address 1 &amp; 2:</strong> Enter street address</li><li><strong>City:</strong> Enter city</li><li><strong>State:</strong> Enter state</li><li><strong>Zip:</strong> Enter zipcode</li><li><strong>GPS:</strong> Enter GPS coordinates (Optional)<ul><li>Used to calculate estimate of distance</li><li>Format: Latitude -Longitude</li><li>Example: 42.183784 -89.02059</li></ul></li><li>Use <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a> to restrict jobs to specific locations</li><li><strong>Import\\Update Job Locations:</strong><ul><li>Use to import job locations from MITC desktop application</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "importjoblocations.jpg",
+   "alt": "ImportJobLocations",
+   "width": 205,
+   "height": 83,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select company<ul><li>Select \"Go\"</li><li>Imports addresses for each job in company</li></ul></li></ul><p><strong>Note: </strong>Must have address entered in MITC for procedure to be effective</p>"
+  },
+  {
+   "type": "image",
+   "file": "mitc_jobs.jpg",
+   "alt": "MITC_Jobs",
+   "width": 751,
+   "height": 453,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Expenses</h4><h3><strong>[ExpenseadminExpenses]</strong></h3><ul><li><strong>Company:</strong> Select company<ul><li>Select \"All\" to make expense available to all companies</li></ul></li><li><strong>Expense Type:</strong> Select Expense Type</li><li><strong>Expense Text:</strong> Enter name of expense</li><li><strong>Expense Category:</strong> Select Expense Category</li><li><strong>Mileage Type: </strong>Select Yes or No<ul><li>Yes: Employee can enter information to request mileage reimbursement for the expense request on their calendar</li><li>No: Employee cannot enter information to request mileage reimbursement for the expense request on their calendar</li></ul></li><li><strong>Warning Amount:</strong> Enter warning amount<ul><li>Warns manager if requested reimbursement amount is greater than value</li></ul></li><li><strong>Pay Type:</strong> Enter pay type code to be used on timecard<ul><li>Default = Regular</li><li>Pay Type Examples:<ul><li>R = Regular</li><li>E = Special</li><li>N = Travel Time</li><li>W = Misc 1</li><li>X = Misc 2</li></ul></li></ul></li><li><strong>Department:</strong> Enter department that will appear on timecard<ul><li>Default: Employee's department</li></ul></li><li><strong>Job:</strong> Job used for timecard<ul><li>Default = Employee's home job</li></ul></li><li><strong>Other code 1: </strong>Used with timecard export (Optional)<ul><li>Example: General Ledger Account</li></ul></li><li><strong>Other code 2:</strong> Used with timecard export (Optional)<ul><li>Example: General Ledger Account</li></ul></li><li><strong>Create Timecard:</strong> If checked, will be included in Upload Calendar Timecards</li><li><strong>Inactive:</strong> Use to make expense inactive<ul><li>If checked, selected expense will not display as an option for employees</li></ul></li></ul>"
+  }
+ ]
+}

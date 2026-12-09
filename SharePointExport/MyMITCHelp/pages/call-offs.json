@@ -1,0 +1,355 @@
+{
+ "slug": "call-offs",
+ "title": "Call Offs",
+ "source": "call-offs.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_836266a9.png",
+   "alt": "Call Off Menu",
+   "width": 324,
+   "height": 270,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Introduction and Set Up</h2><ul><li>Use to simplify the steps on managing employee call offs<ul><li>Mark a shift &gt; schedule as called off</li><li>Create a new schedule</li><li>Mark the original shift with a user-defined comment</li><li>Set the original shift to 0 for attendance variances</li><li>Auto create a timecard</li><li>Auto create a PTO requests</li><li>Create points for Employee Awards</li></ul></li></ul><h2>Administrative Settings</h2><h3>• Only available to myMITC Administrators • Use to turn on different options with the Call Offs procedure • Click to save any setting changes Schedule • Create new schedule: When checked, a new schedule (copy of the old schedule) will be created • Display schedule Sales Type: When Checked, Sales Type and Sales Type Code displays on Schedule o If no sales type is present on schedule, nothing displays. • Old Schedule: o Comment: Optionally enter comment to be attached to the old schedule o Set hours to 0: W hen checked, the old schedules will be set to 0 ▪ Works with Create new schedule o Info only: When checked, the old schedules will be marked info only display on job calendars with a (info only icon) next to the employee's name o Color: Option to select a color to always apply to the old schedules ▪ Colors must be created in MITC RS2  &gt;  Timekeeping  &gt;  Staff and Client Scheduler  &gt;  Files  &gt;  Colors ▪ Works with Create new schedule Timecard • Create timecard: When checked, turns on the option to create timecard for the employee who called off o Option to select Absentee Code o One timecard per schedule o Timecard hours will always be 0 o Pay Rate will always be equal to 0 • Pay Type: Select a pay type to be used for the timecard(s) created • Comment: Option to enter comment to be attached to the timecard(s) created PTO • Create PTO Record: When checked, turns on the option to create a approved PTO request for the employee who called off o Must select an Absentee Code to use this option ▪ See Absentee Code section below for more information o One PTO request per schedule ▪ PTO request hours match schedule hours ▪ PTO request is tracked on the PTO Request Report • Accrual Sequence: Choose the order 1-4 the pay type benefits to be used when \"use Accrual sequence\" is assigned under Absentee Code o In the example below, Sick benefit hours would be used first, then Personal (if there are not enough Sick hours), then Vacation hours (if there are not enough Sick and Personal hours), then Holiday Benefit hours (if there are not enough Personal, Sick, and Vacation hours) Employee Awards • Generate employee award points: When checked, turns on the option to create employee awards based on Absentee Code selected (with corresponding Point Type) in Absentee Code set up o Must have Employee Awards installed o Can be used separately o Will be used with PTO request option if turned on o Will be used with Timecard option if turned on and Absentee Code is selected Absentee Code • Code (Absentee Code): Displays the Absentee Codes created in Staff and Client Scheduler • Accrual (Pay type or Accrual Sequence): Select pay type, accrual sequence (for PTO request), or No PTO record  to  correspond with Absentee Code when selected • Employee Award (Point Type): Select Point Type to be used with the Absentee Code • Used to assign absentee codes to a timecard • Used to link to a PTO pay type • Used to link to a Employee Award Point Type</h3><h2>Scheduling</h2><h3>• Can be used with PTO, Timecard and/or Absentee Code Option Replace Call Off Employee (Old Schedule) with an Open Shift Administrative Settings • Create new schedule: unchecked • Display schedule Sales Type: Optional • Old Schedule o Comment: Not assigned o Set hours to 0: checked o Info only: checked o Color: Not assigned Example: Schedule Before Procedure Running Procedure 1. Select call off employee by typing in their employee name or code, or using the Find Employee icon and click “Next” 2. Select dates by entering the date range the employee is calling off for and select “Next” • Date range defaults from the current day to the end of the week 3. Select Absentee Code under Select Type (if using employee awards) or leave blank and select “Next” 4. Select the shift(s) check the box for the shift(s) that need to be set to open and select “Save” • Multiple shifts can be selected at a time if necessary • Colors assigned to the schedule(s) will also display Example with Sales Type enabled to display 003 - Comhab 1:1 assigned Sales Type 5. After the shift has been set to open it will no longer display under Select Shifts Schedule After Procedure Natalie has been removed from the shift and has been set to open Replace Call Off Employee (Old Schedule) with Replacement Employee Administrative Settings • Create new schedule: unchecked • Display schedule Sales Type: Optional • Old Schedule o Comment: Nothing assigned o Set hours to 0: unchecked o Info only: unchecked o Color: Not assigned Schedule Before Procedure Running Procedure 1. Select call off employee by typing in their employee name or code, or using the Find Employee icon and click “Next” 2. Select dates by entering the date range the employee is calling off for and select “Next” • Date range defaults from the current day to the end of the week 3. Select Absentee Code under Select Type (if using employee awards) or leave blank and select “Next” 4. Select the replacement employee per shift by typing in the employee's name or code or using the Find Employe Icon • Availability Employees can be used to access availability criteria to select the most qualified employee • Multiple shifts can be assigned different employees at once • Will display Schedule Sales Types if checked in Settings • If the replacement employee is already scheduled, an overlap warning will display preventing the employee to be double scheduled • Colors assigned to the schedule(s) will also display 5. After the shift has been assigned a replacement employee  it will no longer display under Select Shifts Schedule After Procedure Natalie has been replaced with Tracy for the shift myCalendar Natalie's myCalendar with info only shift Create New Open Schedule and Set Old Schedule (with Call Off Employee) to 0 hours and  Info Only Administrative Settings • Create new schedule: checked • Display schedule Sales Type: Optional • Old Schedule o Comment: Optionally enter a comment to always be attached to the old schedule o Set hours to 0: checked o Info only: checked o Color: Optionally enter a comment to always be attached to the old schedule Schedule Before Procedure Running Procedure 1. Select call off employee by typing in their employee name or code, or using the Find Employee icon and click “Next” 2. Select dates by entering the date range the employee is calling off for and select “Next” • Date range defaults from the current day to the end of the week 3. Select Absentee Code under Select Type (if using employee awards) or leave blank and select “Next” 4.     Select the shift(s) check the box for the shift(s) that need to be set to open and select “Save” • Multiple shifts can be selected at a time if necessary • Will display Schedule Sales Types if checked in Settings • If the replacement employee is already scheduled, an overlap warning will display preventing the employee to be double scheduled • Colors assigned to the schedule(s) will also display 5. After the shift has been assigned a replacement employee  it will no longer display under Select Shifts Schedule After Procedure Old schedule's hours has been set to 0,  info only, with the call off comment and color, and a new schedule open shift has been created Create New Schedule with Replacement Employee and Set Old Schedule (with Call Off Employee) to 0 hours and Info Only Administrative Settings • Create new schedule: checked • Display schedule Sales Type: Optional • Old Schedule o Comment: Optionally enter a comment to always be attached to the old schedule o Set hours to 0: checked o Info only: checked o Color: Optionally enter a comment to always be attached to the old schedule Schedule Before Procedure Running Procedure 1. Select call off employee by typing in their employee name or code, or using the Find Employee icon and click “Next” 2. Select dates by entering the date range the employee is calling off for and select “Next” • Date range defaults from the current day to the end of the week 3. Select the replacement employee per shift by typing in the employee's name or code or using the Find Employe Icon • Availability Employees can be used to access availability criteria to select the most qualified employee • Multiple shifts can be assigned different employees at once • Will display Schedule Sales Types if checked in Settings 4. Select the shift(s) check the box for the shift(s) that need to be set to open and select “Save” • Multiple shifts can be selected at a time if necessary • Will display Schedule Sales Types if checked in Settings • If the replacement employee is already scheduled, an overlap warning will display preventing the employee to be double scheduled • Colors assigned to the schedule(s) will also display 5. After the shift has been assigned a replacement employee  it will no longer display under Select Shifts Schedule After Procedure Old schedule's hours has been set to 0,  info only, with the call off comment and color, and a new schedule shift has been created with Tracy</h3><h2>Timecard</h2><ul><li>Settings applied for schedules will also be applied when the timecard is created</li><li>Can be used with Employee Awards</li></ul><h4>Administrative Settings</h4>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_82ede70e.png",
+   "alt": "Call Off Timecard",
+   "width": 186,
+   "height": 132,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Create timecard:</strong> When checked, turns on the option to create timecard for the employee who called off<ul><li>Option to select Absentee Code</li><li>One timecard per schedule</li><li>Timecard hours will always be 0</li><li>Pay Rate will always be equal to 0</li></ul></li><li><strong>Pay Type:</strong>  Select a pay type to be used for the timecard(s) created</li><li><strong>Comment:</strong> Option to enter comment to be attached to the timecard(s) created</li></ul><h3> </h3><h3>Example:</h3><h4>Running the procedure: </h4><h4> </h4><p>1.Select call off employee by typing in their employee name or code, or using the Find Employee icon and click “Next”<br>\n <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "callofproa1.jpg",
+   "alt": "callofproa1",
+   "width": 296,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select dates by entering the date range the employee is calling off for and select “Next”<ul><li>Date range defaults from the current day to the end of the week</li></ul></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "callofproa2.jpg",
+   "alt": "callofproa2",
+   "width": 293,
+   "height": 86,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Absentee Code under Select Type to assign Absentee Code to tracking timecard or (if using employee awards) or leave blank and select “Next”</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "selecttype.jpg",
+   "alt": "selecttype",
+   "width": 294,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the shift(s) check the box for the shift(s) that need to be set to open or assign a new replacement employee and DO NOT select Save so additional may be modified<ul><li>Multiple shifts can be selected at a time if necessary<ul><li>Will display Schedule Sales Types if checked in Settings</li></ul></li></ul></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "callof4b.jpg",
+   "alt": "callof4b",
+   "width": 242,
+   "height": 82,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5. Open options tab</p><ul><li>Create tracking timecard will automatically be checked<ul><li>If a timecard should not be created for specific instances, uncheck the option</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "calofoptio1.jpg",
+   "alt": "calofoptio1",
+   "width": 298,
+   "height": 65,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6. Click Save</p>"
+  },
+  {
+   "type": "image",
+   "file": "callof4b.jpg",
+   "alt": "callof4b",
+   "width": 242,
+   "height": 82,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>After the shift has been set to open it will no longer display under Select Shifts</p>"
+  },
+  {
+   "type": "image",
+   "file": "callofproa.jpg",
+   "alt": "callofproa",
+   "width": 298,
+   "height": 62,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Tracking Timecard Created for Natalie Aliavnovna (Call off employee)</h4><h4> </h4>"
+  },
+  {
+   "type": "image",
+   "file": "calloftimecard.jpg",
+   "alt": "Timecard created for Natalie with 0 hours $0.00 pay rate, pay type U for call off, with comment Call Off, and with Absentee Code 105 for No Show",
+   "width": 1000,
+   "height": 76,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Timecard created for Natalie with 0 hours $0.00 pay rate, pay type U for call off, with comment Call Off, and with Absentee Code 105 for No Show</p><h4> </h4><h4> </h4><h4>NOTE: </h4><h4> </h4><p>If <a href=\"{{PAGEBASE}}/call-offs.aspx\">Create PTO record</a> is turned on in Administrative Settings, ensure Create PTO record is unchecked when creating a tracking timecard to avoid creating a PTO request and tracking tiemcard</p>"
+  },
+  {
+   "type": "image",
+   "file": "calofoptions1.jpg",
+   "alt": "calofoptions1",
+   "width": 292,
+   "height": 76,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>PTO</h2><ul><li>Settings applied for schedules will also be applied when the approved PTO request is created</li><li>Can be used with Employee Awards</li></ul><h4>Administrative Settings</h4><h4><strong>[Call Off Admin settings PTO]</strong></h4><h4> </h4><ul><li><strong>Create PTO Record:</strong> When checked, turns on the option to create a approved PTO request for the employee who called off<ul><li>One PTO request per schedule<ul><li>PTO request hours match schedule hours</li><li>PTO request is tracked on the PTO Request Report</li></ul></li><li><strong>Accrual Sequence:</strong> Choose the order 1-4 the pay type benefits to be used when \"use Accrual sequence\" is assigned under Absentee Code<ul><li>In the example below, Sick benefit hours would be used first, then Personal (if there are not enough Sick hours), then Vacation hours (if there are not enough Sick and Personal hours), then Holiday Benefit hours (if there are not enough Personal, Sick, and Vacation hours)</li></ul></li></ul></li><li>Must select an <strong>Absentee Code</strong> to use this option<ul><li><strong>Code </strong>(Absentee Code): Displays the Absentee Codes created in Staff and Client Scheduler<ul><li><strong>Accrual </strong>(Pay type or Accrual Sequence): Select pay type, accrual sequence (for PTO request), or No PTO record  to  correspond with Absentee Code when selected</li></ul></li></ul></li></ul><h3>Example:</h3><h3> </h3><h4>myBenefits Before the Procedure:</h4><h4> </h4><h4><strong>[calofmybenefitbefore]</strong></h4><h4> </h4><h4>Running the procedure: </h4><h4> </h4><p>1.Select call off employee by typing in their employee name or code, or using the Find Employee icon and click “Next”<br>\n <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_451426d0.png",
+   "alt": "Call Off Running Procedure Employee",
+   "width": 278,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select dates by entering the date range the employee is calling off for and select “Next”<ul><li>Date range defaults from the current day to the end of the week</li></ul></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_7a04205a.png",
+   "alt": "Call Off Running Procedure Dates",
+   "width": 269,
+   "height": 83,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Absentee Code under Select Type to correspond with the correct PTO pay type option and click “Next”</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_c6ff4580.png",
+   "alt": "Call Off Running The Procedure Absentee Code",
+   "width": 268,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the shift(s) check the box for the shift(s) that need to be set to open or assign a new replacement employee and DO NOT select Save<ul><li>Multiple shifts can be selected at a time if necessary<ul><li>Will display Schedule Sales Types if checked in Settings</li></ul></li></ul></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_e718c41f.png",
+   "alt": "Call Off Runnning the Procedure Shift",
+   "width": 285,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5. Open options tab</p><ul><li>Create PTO record will automatically be checked<ul><li>If a PTO request should not be created for specific instances, select an absentee code corresponding with No PTO Record</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_a5f1ad9b.png",
+   "alt": "Call Off Running The Procedure Options",
+   "width": 273,
+   "height": 91,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6. Click Save</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_ff6a3bb1.png",
+   "alt": "Call Off Save2",
+   "width": 272,
+   "height": 120,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>After the shift has been set to open it will no longer display under Select Shifts</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_0e718a87.png",
+   "alt": "Call Off Running The Procedure Shift1",
+   "width": 273,
+   "height": 64,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>myBenefits After the Procedure</h4><h4> </h4>"
+  },
+  {
+   "type": "image",
+   "file": "calofbenefitsafter.jpg",
+   "alt": "Personal, Sick, and Vacation were all used when creating the PTO request",
+   "width": 536,
+   "height": 194,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Personal, Sick, and Vacation were all used when creating the PTO request</p><h4>myCalendar After the Procedure</h4><h4> </h4>"
+  },
+  {
+   "type": "image",
+   "file": "calloffafterptocal.jpg",
+   "alt": "Natalie's calendar with info only shift and 8 hours of approved PTO",
+   "width": 165,
+   "height": 107,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Natalie's calendar with info only shift and 8 hours of approved PTO<br></p><h4> </h4><h4>PTO Request Report After Procedure</h4><h4> </h4>"
+  },
+  {
+   "type": "image",
+   "file": "callofptoreqreport.jpg",
+   "alt": "PTO Request Report tracking PTO requests created through Call Offs",
+   "width": 993,
+   "height": 408,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>PTO Request Report tracking PTO requests created through Call Offs<br></p><h2>Employee Awards</h2><ul><li>Settings applied for schedules will also be applied when the employee award is created</li><li>Can be used with Timecards</li><li>Can be used with PTO</li></ul><h4> </h4><h4>Administrative Settings </h4>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_54249a8d.png",
+   "alt": "Call Off Employee Awards",
+   "width": 424,
+   "height": 214,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Generate employee award points:</strong> When checked, turns on the option to create employee awards based on Absentee Code selected (with corresponding Point Type) in Absentee Code set up<ul><li>Must have Employee Awards installed</li><li>The absentee code selected will generate points based off the correlated Point Type</li></ul></li></ul><h4>Running the procedure: </h4><h4> </h4><ol><li>Select call off employee by typing in their employee name or code, or using the Find Employee icon and click “Next”<br></li></ol><p>2.</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_451426d0.png",
+   "alt": "Call Off Running Procedure Employee",
+   "width": 278,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select dates by entering the date range the employee is calling off for and select “Next”<ul><li>Date range defaults from the current day to the end of the week</li></ul></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_7a04205a.png",
+   "alt": "Call Off Running Procedure Dates",
+   "width": 269,
+   "height": 83,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Absentee Code under Select Type to correspond with the correct PTO pay type option and click “Next”</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_c6ff4580.png",
+   "alt": "Call Off Running The Procedure Absentee Code",
+   "width": 268,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the shift(s) check the box for the shift(s) that need to be set to open or assign a new replacement employee and DO NOT select Save<ul><li>Multiple shifts can be selected at a time if necessary<ul><li>Will display Schedule Sales Types if checked in Settings</li></ul></li></ul></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_c6d9224f.png",
+   "alt": "Call Off Shifts2",
+   "width": 271,
+   "height": 93,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5. Open options tab</p><ul><li>Create points automatically be checked<ul><li>If Employee Award Points should not be created for specific instances, select an absentee code corresponding with Point Type or do not select an Absentee Code<ul><li>Employee Awards generate the day procedure is ran</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_7669aa5c.png",
+   "alt": "Call Off Points",
+   "width": 269,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6. Click Save</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_f590a97d.png",
+   "alt": "Call Off Save1",
+   "width": 273,
+   "height": 121,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>After the shift has been set to open it will no longer display under Select Shifts</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_0e718a87.png",
+   "alt": "Call Off Running The Procedure Shift1",
+   "width": 273,
+   "height": 64,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Employee Awards After Procedure</h4><h4> </h4><h4><strong>[Call Off Employee Award12]</strong></h4>"
+  }
+ ]
+}

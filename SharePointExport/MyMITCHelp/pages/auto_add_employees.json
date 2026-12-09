@@ -1,0 +1,31 @@
+{
+ "slug": "auto_add_employees",
+ "title": "Auto Add Employees",
+ "source": "auto_add_employees.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Automatically grant myMITC access to new employees</li><li>Not recommended for customers with a limited number of myMITC licenses</li></ul><h2>Companies Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ca_autoaddweb.jpg",
+   "alt": "CA_AutoAddWeb",
+   "width": 478,
+   "height": 282,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Auto Add to Web</strong>: If enabled, automatically grants new employees entered into MITC to myMITC<ul><li>Automatically checks the staff admin check boxes selected in MITC RS2 &gt;Payroll Preparation\\Control File\\MyMITC</li></ul></li></ul><h2>MITC Settings</h2><ul><li>Select options to be auto-checked in <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Staff Admin</a> when employee added</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "rs2autoaddmymitc.jpg",
+   "alt": "RS2AutoAddmyMITC",
+   "width": 692,
+   "height": 445,
+   "caption": ""
+  }
+ ]
+}

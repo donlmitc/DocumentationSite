@@ -1,0 +1,111 @@
+{
+ "slug": "employee_reimbursement_request",
+ "title": "Employee Reimbursement Request",
+ "source": "employee_reimbursement_request.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "mycalendar1.jpg",
+   "alt": "MyCalendar1",
+   "width": 634,
+   "height": 594,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Submit Requests</h2><h4>• Employees use My Calendar to request mileage or expense reimbursement Administrative Settings • Note required for expense requests: If checked, user must enter a note before submitting an expense request • Restrict Jobs and Physical Locations by Employee \\ Job Validations: If checked, user is limited to selecting jobs for PTO and Expense Requests, including Start and Stop Locations (Physical Locations), based on assigned Job in Employee Job Validations o If no Employee \\ Job Validations exit for the user, the user will not be limited o To allow a Start and Top Location to be viewed by all users a * must be entered in the Physical Locations Jobs • Job Required for Expense Requests: If checked, user must select a job before submitting an expense request • Remove Odometer Entry from Mileage Request: If checked, odometer start and stop fields excluded from displaying in Mileage Request entry o Recommended if Total Miles should always be determined by the distance between the Start and Stop Physical Locations selected Expense Reimbursement • Select date expense incurred • Select \"Expense Reimbursement\" • Type: Select request type • Expense: Select expense type o Use \"Travel.Mileage\" for mileage reimbursement Mileage Fields o Start Location: Select start location or enter new o Start Odometer: Enter odometer reading from the beginning of trip o Stop Location: Select end location or enter new o Stop Odometer: Enter odometer reading from the end of trip o Total Miles: Calculates automatically based on the start and stop location with GPS cooridnates attached; this can be overwritten, but the actual miles will always show to the right of the editable text box Billing Expense Reimbursement Use when expenses may be billed for Self Directed services such as Mileage, Public Transportation, Education, Respite Camps, etc. • Companies Admin Setting \"Can enter Sales Type on expense request\" must be checked o Expense \\ Mileage Requests with Sales Types expenses are uploaded as Bill Expenses (instead of Expenses) • Employees use My Calendar to request mileage or expense billing • Select date expense incurred • Select \"Expense Reimbursement\" • Type: Select request type • Expense: Select expense type • Job: Select Job (If selection option enabled in Companies Admin) • Sales Type: Select Sales Type o Sales Types that may be selected include Job/Client's corresponding current Authorizations (Start - End Date #1 only) and Authorizations set to $ Annual Amount • Vendor: Optionally select Vendor • Use yellow colored expense options for mileage reimbursement Mileage Fields • Start Location: Select start location or enter new • Start Odometer: Enter odometer reading from the beginning of trip • Stop Location: Select end location or enter new • Stop Odometer: Enter odometer reading from the end of trip Additional Fields • Amount: Enter amount requested o If Amount being requested causes the total Billing Expenses (Total sum of Pending and Approved Billing Expense \\ Mileage Requests and Timecards) for the corresponding Authorization (Job and Sales Type) to exceed the Authorized Amount the request is denied • If \"No Reimbursement\" checked, will not generate timecard for this expense • Note: Enter note if needed • Use to attach receipt or other image o Select file o Enter note (Optional) o Use to save file • Select to submit current expense request and open new submit expense request window o Multiple expense requests may be submitted using this method • Select to submit request and close expense request window Submit Expense Requests without logging in to MyMITC • Select \"Expense Entry Link\" to access a personalized link to enter Expense requests without logging into MyMITC o Bookmark page in web browser o Link takes employee directly to his / her Expense request page for current day View Mileage \\ Expenses Information • Displays amount requested on calendar • Select  expense amount to view a detailed description o Select Expense Report to view all requests within the selected month o Use \"My Locations\" to save location information • Use to view calendar with only Expense requests • Use \"I Calendar Link\" to include Expense requests on email calendar Mileage Request with Normal Commute • Normal Commute: the amount of miles that an employee would not be reimbursed for when submitting a Reimbursement mileage request • Example Mileage Rate Set up in Expense Admin • For every mile driven the employee will be reimbursed $0.56. My Locations Set up in MyProfile • The My Location of Walmart has a Normal Commute of 10 miles. Submitting an Expense Request on myCalendar • The employee put in a Reimbursement Request for traveling 100 miles • Because the Normal commute for Walmart is 10 miles, the employee will only be paid for 90 miles; 100-10=90 o If the Stop Location was Walmart instead of the Start Location, the employee would also only be paid 90 miles Employee's myCalendar After Submitting Reimbursement Request • $0.56 × 90 = $50.40 Other Expense Types o Amount: Enter amount requested o If \"No Reimbursement\" checked, will not generate timecard for this expense • Note: Enter note if needed • Use to attach receipt or other image o Select file o Enter note (Optional) o Use to save file • Select \"Save\" to submit request</h4><h2>View Requests</h2><ul><li>Displays amount requested on calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expview.jpg",
+   "alt": "MyCal_ExpView",
+   "width": 117,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select  expense amount to view a detailed description</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exp_info.jpg",
+   "alt": "Exp_info",
+   "width": 312,
+   "height": 203,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Expense Report to view all requests within the selected month</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expensereport.jpg",
+   "alt": "ExpenseReport",
+   "width": 524,
+   "height": 464,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"My Locations\" to save location information</li><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expensescalendar.jpg",
+   "alt": "ExpensesCalendar",
+   "width": 76,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view calendar with only Expense requests</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expcal.jpg",
+   "alt": "MyCal_ExpCal",
+   "width": 415,
+   "height": 428,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"I Calendar Link\" to include Expense requests on email calendar</li></ul><h4> </h4><h2>Make Expense Requests Without Logging in to MyMITC</h2>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expentrylink.jpg",
+   "alt": "MyCal_ExpEntryLink",
+   "width": 630,
+   "height": 136,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>\\</p><ul><li>Select \"Expense Entry Link\" to access a personalized link to enter Expense requests without logging in to MyMITC<ul><li>Bookmark page in web browser</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expbookmark.jpg",
+   "alt": "MyCal_ExpBookmark",
+   "width": 361,
+   "height": 112,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Link takes employee directly to his / her Expense request page for current day</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_explink.jpg",
+   "alt": "MyCal_ExpLink",
+   "width": 261,
+   "height": 328,
+   "caption": ""
+  }
+ ]
+}

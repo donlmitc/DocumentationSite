@@ -1,0 +1,19 @@
+{
+ "slug": "list-admin",
+ "title": "List Admin",
+ "source": "list-admin.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Used with <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ProgressNotes/list-admin.html\">Progress Notes</a> and <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ClientProfiles/list-admin.html\">Client Profiles</a><br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "listadminex.jpg",
+   "alt": "listadminex",
+   "width": 722,
+   "height": 234,
+   "caption": ""
+  }
+ ]
+}

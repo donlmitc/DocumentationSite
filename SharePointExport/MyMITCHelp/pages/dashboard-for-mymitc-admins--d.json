@@ -1,0 +1,23 @@
+{
+ "slug": "dashboard-for-mymitc-admins--d",
+ "title": "Dashboard for myMITC Admins (Documentaiton Users)",
+ "source": "dashboard-for-mymitc-admins-(d.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p><strong>[uniform_blue_blocks]</strong></p><ul><li>myMITC Documentation Admins will have access to the Dashboard</li><li><strong>Dashboard Tile Display: </strong>Dashboards are a set height and will not expand or shrink past that by default and are mobile friendly. Two tile types:<ul><li>Text Tiles<ul><li>Used for displaying a single data point</li><li>Will always have 3 pieces of information: title, data point, data info</li></ul></li></ul></li></ul><h3>Example</h3><p>51 Attendance records that require documentation with incomplete documentation out of 77 from 1/1/2024 to 2/13/2025</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_86c16055.png",
+   "alt": "Text Tiles1",
+   "width": 481,
+   "height": 142,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>List Tiles<ul><li>Used for displaying groups of data<ul><li>Has up to 3 parts: the title, the list contents, and Expand Footer</li><li>Will always order from greatest to least for the data point</li><li>Contents will always display with Code – Description/ Name.<ul><li>Not compatible with myProfile Manager display preferences</li></ul></li></ul></li><li>If List contains more than 7 items, then the Expand Footer will be present</li></ul></li></ul><h3>Example</h3><p><strong>[ListView]</strong></p><p><strong>Note:</strong> <a href=\"{{PAGEBASE}}/application_settings.aspx\">Application Setting</a> available to enable Dashboard Log</p><h3>Dashboard</h3><h2>EVV Records Not Yet submitted • Displays the percentage of timecard records that have not already been exported to EVV o Only uses timecards that have not already been exported (Exported1 = F) For set up see Dashboard Admin EVV Records Rejected by Service • Displays a list of sales types and the percentage of total timecards returned with EVV errors o Only uses timecards o If timecards are corrected, then percentages will reflect changes as timecards are corrected and resubmitted For set up see Dashboard Admin EVV Records Submitted Successfully • Displays the percentage of timecard records submitted to EVV without pending errors or changes For set up see Dashboard Admin EVV Rejected Records Requiring Resolution • Displays a list of reason codes and the percentage of total timecards returned with EVV errors o Only uses timecards o If timecards are corrected, then percentages will reflect changes as timecards are corrected and resubmitted For set up see Dashboard Admin Records with Incomplete Individual Documentation • Displays the percentage of attendance records with Incomplete Individual Documentation o Only uses attendance records o Only looks at jobs with activity documentation required checked For set up see Dashboard Admin EVV Records Rejection by Reason Code • Displays a list of reason codes and the percentage of total timecards returned with EVV errors o Only uses timecards o If timecards are corrected, then percentages will reflect changes as timecards are corrected and resubmitted For set up see Dashboard Admin</h2>"
+  }
+ ]
+}

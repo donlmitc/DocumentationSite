@@ -1,0 +1,407 @@
+{
+ "slug": "managers",
+ "title": "Manager Dashboard",
+ "source": "managers.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "man_dash.jpg",
+   "alt": "man_dash",
+   "width": 678,
+   "height": 510,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Dashboard for Managers</h2>"
+  },
+  {
+   "type": "image",
+   "file": "mannotification.jpg",
+   "alt": "ManNotification",
+   "width": 262,
+   "height": 497,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "directreports.jpg",
+   "alt": "DirectReports",
+   "width": 59,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Requests from direct employees</p><ul><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "indirectreports.jpg",
+   "alt": "IndirectReports",
+   "width": 59,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Requests from indirect employees</p><ul><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "bothreports.jpg",
+   "alt": "BothReports",
+   "width": 102,
+   "height": 46,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Requests from both direct and indirect employes</p><ul><li><strong>Note: </strong>Managers cannot approve &gt; reject their own requests<ul><li>Count may be off if manager has permission to view all employees</li></ul></li><li>Select <a href=\"{{PAGEBASE}}/dashboard-for-admins.aspx\">Time and Attendance Dashboard for Admins</a> for additional Admin Dashboard</li></ul><h3>Notification Link</h3><ul><li>See <a href=\"{{PAGEBASE}}/application_settings.aspx\">Application settings</a> for more information.</li></ul><h3>No Show/ Missed Check In</h3><ul><li>Use with No Show Alerts</li><li>Shows the amount of No Show Alerts within the last 24 hours</li><li>Redirects the user to the Missed No Show Alert Records<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_01fba454.jpg",
+   "alt": "No ShowMissed Check In",
+   "width": 386,
+   "height": 144,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Overtime</h3><ul><li>Use with \"Clock-In Alerts and Restrictions\" Setting in <a href=\"https://mitcsoftware.com/documentation/BillingPreparation/control_file.htm\">Billing Preparation Control File</a> and Overtime Restrictions set up in <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/control-file.htm\">Time and Attendance Control File</a> &gt;  Overtime Restrictions</li><li>Shows Employees currently in overtime with filters, sorts, 15 minute Override, etc may be applied on the <a href=\"{{PAGEBASE}}/time_and_attendance.aspx\">Overtime Report</a></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereport.png",
+   "alt": "Overtimereport",
+   "width": 583,
+   "height": 332,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h3>PTO Requests</h3><ul><li>Use to approve or reject PTO requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_09c5d487.png",
+   "alt": "myMITC For The Web PTO Request1",
+   "width": 350,
+   "height": 279,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Splits employees by Direct and Indirect Reporters. This is determined by the manager's assigned Primary Manager ID. See Staff Admin &gt; <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Manager Access</a> for more details on Primary and and Secondary Manager set up.</li><li>Select PTO request date</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_21e72483.png",
+   "alt": "myMITC For The Web PTO Request2",
+   "width": 630,
+   "height": 509,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all PTO requests for that employee</li><li>PTO requests requested for deletion after approval are tinted yellow<ul><li>Considering the image above the request:<ul><li>09 \\14\\2024 is a regular PTO request</li><li>09 \\13\\2024  is a request for deletion (after it had already been approved)</li></ul></li><li>Optionally select a Work Code and/or Job<ul><li>If no job selected, PTO automatically costed to employee home job</li><li>PTO request excludes Work Codes marked as Use for EVV in Payroll Preparation &gt; Files &gt; Work Codes &gt; Use for EVV</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workcodesevv.png",
+   "alt": "workcodesevv",
+   "width": 377,
+   "height": 202,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Optionally enter a note<ul><li>If note was left by Employee on request, select yellow paper Icon to view <strong>[myMITC For The Web PTO Request Note]</strong></li><li>Select the specific PTO requests with the check boxes next to the PTO requests dates</li><li>Use employee's Benefit balances to help determine if a PTO request should be approved or rejected</li><li>Then click \"Approve\" or \"Reject\"</li></ul></li></ul><h3>   Attendance Requests</h3>"
+  },
+  {
+   "type": "image",
+   "file": "mymitcattendancerequest1.png",
+   "alt": "myMITCattendancerequest1",
+   "width": 586,
+   "height": 494,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Administrative Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "attendancerequestmanagernote.png",
+   "alt": "Setting Icon Displays on Attendance Log",
+   "width": 269,
+   "height": 98,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Setting Icon Displays on Attendance Log</p><ul><li><strong>Manager First Note Required: </strong>when checked, manager is required to enter a note (for text box only) or must select note from drop down when approving an attendance request<ul><li>If Drop Down selection and Text Note is also available, only the drop down is required to selected</li></ul></li><li>Use to approve or reject attendance requests (Example: Add \\ modify an attendance record)</li><li>Upon approval of Attendance Request Edits, geofencing (globes) are updated by comparing the Job PIN of the attendance request, the original GPS coordinates captured with web clock, and Physical Locations</li><li>Splits employees by Direct and Indirect Reporters. This is determined by the manager's assigned Primary Manager ID. See Staff Admin &gt; <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Manager Access</a> for more details on Primary and and Secondary Manager set up.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mymitcattendancerequest1.png",
+   "alt": "myMITCattendancerequest1",
+   "width": 586,
+   "height": 494,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select attendance request date</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "md_apar.jpg",
+   "alt": "MD_ApAR",
+   "width": 584,
+   "height": 389,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all requests for that employee for selected date<ul><li>Enter a note and/or select a note from drop down menu (Depends on administrative settings)<ul><li>Select \"Accept\" or \"Reject\"</li></ul></li></ul></li></ul><h3> </h3><h3> </h3><h3>Unapproved Attendance</h3><ul><li>List employees that have not approved their attendance records on their myTimesheet</li><li>Uses <a href=\"{{PAGEBASE}}/pay_cycles_companies_admin_setting.aspx\">Pay Cycles Admin</a> Manager Hours setting to determine which dates to notify</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "unapproveattendance.jpg",
+   "alt": "unapproveattendance",
+   "width": 435,
+   "height": 445,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes dates with unconfirmed attendance records<ul><li>Red = Current date</li><li>Yellow = Date within next 3 days</li><li>Black = Date more than 3 days from current date</li></ul></li><li>Option to email or text selected employees a reminder to check attendance records<ul><li>Only employees with an email or cell phone number in their <a href=\"{{PAGEBASE}}/user_information.aspx\">Preferred Notification Method</a> in myProfile may be sent a message</li><li>Outgoing email sms and/or smtp settings must be set up in <a href=\"{{PAGEBASE}}/application_settings.aspx\">Application Settings</a><ul><li>Text Service is required to send text messages</li></ul></li></ul></li><li>Note: Some email providers require certain settings to be turned off in order for myMITC mobile to send emails through the system.</li></ul><h3> Unapproved Timecards</h3><ul><li>Use to approve timecards<ul><li>Uses Companies Admin &gt;  <a href=\"{{PAGEBASE}}/pay_cycles_companies_admin_setting.aspx\">Pay Cycle Admin</a> &gt;  Managers &gt;  entered hours to display which timecards are still unapproved, then if entered<ul><li>Uses Companies Admin &gt;  <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Timecards</a> &gt;  Admin Time Card Edit Days to display which timecards are still unapproved</li><li>Uses Companies Admin &gt;  <a href=\"{{PAGEBASE}}/timecards.aspx\">Timecards</a> &gt;  Manager Time Card Edit Days to display which timecards are still unapproved</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "unapprovedtcfilter.jpg",
+   "alt": "UnapprovedTCFilter",
+   "width": 899,
+   "height": 246,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt;&gt; to select date range</li><li>Select sort<ul><li>Defaults at unapproved</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcreport_sort.jpg",
+   "alt": "TCReport_Sort",
+   "width": 257,
+   "height": 161,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select filters<ul><li>Select Employee(s)<ul><li>If no employees selected, displays all employees</li><li>Include or exclude employees<ul><li>Click once to include</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Click twice to exclude</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Job(s)<ul><li>If no jobs selected, displays all jobs<ul><li>Include or exclude jobs<ul><li>Click once to include</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob2.jpg",
+   "alt": "Includejob2",
+   "width": 154,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Click twice to exclude</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob2.jpg",
+   "alt": "ExcludeJob2",
+   "width": 149,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Pay Type(s)<ul><li>If no pay types selected, displays all pay types<ul><li>Include or exclude pay types<ul><li>Click once to include</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includept.jpg",
+   "alt": "IncludePT",
+   "width": 90,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Click twice to exclude</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludept.jpg",
+   "alt": "ExcludePT",
+   "width": 90,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Department(s)<ul><li>If no departments selected, displays all departments<ul><li>Include or exclude departments<ul><li>Click once to include</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Click twice to exclude</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays timecards with selected Employees, Jobs, Pay Types, and/or Departments</li><li>Displays Timecard Report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "unapprovedtcreport.jpg",
+   "alt": "UnapprovedTCReport",
+   "width": 1000,
+   "height": 525,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select  \"Approve\" to mark all timecards for approval</li><li>Select individual check boxes to mark only selected timecards for approval</li><li>Use \"Ready to Bill\" to mark timecards ready for billing</li><li>Use \"Rebill\" to mark timecards that need to be rebilled</li><li>Edit fields with text boxes (Example: Work Date)</li><li>Use <strong>[8]</strong> to add a new timecard</li><li>Edited unsaved timecards shaded red<ul><li>Edited fields shaded gray</li></ul></li><li>Use <strong>[7]</strong> to save timecard changes</li><li>Newly saved records shaded green</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedtc.jpg",
+   "alt": "SavedTC",
+   "width": 1000,
+   "height": 123,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Expense Requests</h3><ul><li>Use to approve mileage and expense requests</li><li>See <a href=\"{{PAGEBASE}}/mileage_and_expenses.aspx\">Mileage and Expenses</a> for more information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "md_er.jpg",
+   "alt": "MD_ER",
+   "width": 286,
+   "height": 376,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Month to view requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "md_erapr.jpg",
+   "alt": "MD_ERApr",
+   "width": 383,
+   "height": 295,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "expenserequests2.png",
+   "alt": "Companies Admin \"Can enter Sales Type on Expense Requests\" enabled",
+   "width": 417,
+   "height": 258,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Companies Admin \"Can enter Sales Type on Expense Requests\" enabled</p><ul><li>Check requests to be approved &gt; rejected</li><li>Select \"Approve\" to approve requests</li><li>Select \"Reject\" to reject requests</li><li><strong>[ERWarning]</strong> indicates a warning<ul><li>Reference mileage is not available for these locations</li><li>Expense amount exceeds maximum</li></ul></li><li>Use <strong>[Notes]</strong>  to view notes and warnings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "md_eraprnote.jpg",
+   "alt": "MD_ERAprNote",
+   "width": 378,
+   "height": 339,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Employee Restrictions Requests</h3><ul><li>Use to approve or reject Employee Restrictions requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "md_restrictionsrequests.jpg",
+   "alt": "MD_RestrictionsRequests",
+   "width": 169,
+   "height": 94,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employee to view requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "md_rrapr.jpg",
+   "alt": "MD_RRApr",
+   "width": 541,
+   "height": 440,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select each field change to approve<ul><li>Checking \\ unchecking a day of the week</li><li>A change to From time or date</li><li>A change to To time or date</li><li>Use \"All\" to approve all requests</li></ul></li><li>Select \"Approve\" to approve requests</li><li>Select \"Reject\" to reject requests</li></ul><h3>Unconfirmed Shifts</h3><ul><li>Lists employees with unconfirmed schedules</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "man_emailempconfsched.jpg",
+   "alt": "Man_EmailEmpConfSched",
+   "width": 351,
+   "height": 409,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes dates with unconfirmed schedules<ul><li>Red = Current date</li><li>Yellow = Date within next 3 days</li><li>Black = Date more than 3 days from current date</li></ul></li><li>Option to message selected employees a reminder to check schedules</li><li>Option to email or text selected employees a reminder to check attendance records<ul><li>Only employees with an email or cell phone number in their <a href=\"{{PAGEBASE}}/user_information.aspx\">Preferred Notification Method</a> in myProfile may be sent a message</li><li>Outgoing email sms and/or smtp settings must be set up in <a href=\"{{PAGEBASE}}/application_settings.aspx\">Application Settings</a><ul><li>Text Service is required to send text messages</li></ul></li></ul></li><li>Note: Some email providers require certain settings to be turned off in order for myMITC mobile to send emails through the system.</li></ul>"
+  }
+ ]
+}

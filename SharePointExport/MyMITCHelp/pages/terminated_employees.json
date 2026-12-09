@@ -1,0 +1,35 @@
+{
+ "slug": "terminated_employees",
+ "title": "Terminated Employees",
+ "source": "terminated_employees.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Once employee is terminated, name no longer displays in Staff Admin</li><li>Employee loses access to web clock and other core features</li><li>Employee has access to:<ul><li>Pay Stubs</li><li>W2's</li><li>Timesheet History</li><li>Training History</li><li>Calendar</li></ul></li></ul><h2>Terminating an Employee</h2><ol><li>Mark employee's classification A \"Terminated\" in MITC RS2 &gt;Employees</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "term_empsched.jpg",
+   "alt": "Term_EmpSched",
+   "width": 644,
+   "height": 417,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select \"No\" to keep employee's schedules</p><ul><li>Select \"Yes\" to delete employee's schedules</li></ul><p>3. Mark employee's classification B \"Terminated</p><p>4. Save record</p>"
+  },
+  {
+   "type": "image",
+   "file": "term_emppin.jpg",
+   "alt": "Term_EmpPin",
+   "width": 644,
+   "height": 417,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5. Select \"No\" to mark employee's PIN inactive and to keep existing call records</p><ul><li>Select \"Yes\" to delete employee's PIN and call records</li></ul><p>6. Run the myMITC employee updater for changes to take effect immediately</p><ul><li>Employee can view:<ul><li>Timesheet</li><li>myTraining</li><li>myCalendar</li><li>myProfile</li><li>myPaystubs</li><li>myW2s</li></ul></li><li><strong>Note: </strong>Terminated employees can no longer submit attendance or calendar requests</li></ul>"
+  }
+ ]
+}

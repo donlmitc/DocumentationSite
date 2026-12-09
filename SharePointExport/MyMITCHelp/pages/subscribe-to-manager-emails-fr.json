@@ -1,0 +1,51 @@
+{
+ "slug": "subscribe-to-manager-emails-fr",
+ "title": "Subscribe to manager emails from MITC",
+ "source": "subscribe-to-manager-emails-fr.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_4bcacf7d.png",
+   "alt": "Subscribe Prompt 1",
+   "width": 503,
+   "height": 750,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Used to subscribe to Mangers emails from MITC</li></ul><h2>Subscribe</h2><ul><li>Click Subscribe to manager emails from MITC<ul><li>Will pop up a new window tab in browser</li></ul></li><li>Fill in information on sign up page</li><li>Click Subscribe</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_07781334.png",
+   "alt": "Subscribe Form",
+   "width": 362,
+   "height": 509,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Check \"I'm not a robot\" box</li><li>Click Subscribe</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_013a14b7.png",
+   "alt": "Subscribe form 2",
+   "width": 469,
+   "height": 262,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Your subscription has been confirmed.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_4ec9292a.png",
+   "alt": "Subscribe form 3",
+   "width": 471,
+   "height": 310,
+   "caption": ""
+  }
+ ]
+}

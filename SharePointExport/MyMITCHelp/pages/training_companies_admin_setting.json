@@ -1,0 +1,19 @@
+{
+ "slug": "training_companies_admin_setting",
+ "title": "Training",
+ "source": "training_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_training.jpg",
+   "alt": "CA_Training",
+   "width": 469,
+   "height": 199,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show Training:</strong> If checked, allows <a href=\"{{PAGEBASE}}/mytraining_employee_access.aspx\">employees</a> to view their training classes under <a href=\"{{PAGEBASE}}/my_training.aspx\">myTraining</a> and enables Training Admin if user is set up as Training Admin in Staff Admin</li><li><strong>Mark Training Orange:</strong> Enter number of days for training to turn orange on calendar before it expires<ul><li>Use as an early warning that training is going to expire</li></ul></li><li><strong>Mark Training Red:</strong> Enter number of days for training to turn red on calendar before it expires</li><li><strong>Training Class Enrollment: </strong>Enables Training Calendar and option for employees to enroll in training classes</li><li><strong>Managers Can Approve Enrollment:</strong> If checked, allows <a href=\"{{PAGEBASE}}/mytraining_manager.aspx\">managers</a> to approve their employees’ class registrations<ul><li>If a manager enrolls an employee into a class, the registration is automatically approved</li></ul></li><li><strong>Employees Cannot Enroll Themselves:</strong> If checked, only Training Admins may enroll employees in Training Classes through Manager Dashboard &gt;  Employees &gt;  Employees &gt;  Training<ul><li>Training Admins must also be Managers</li><li>Use when training enrollment is centralized</li></ul></li><li><strong>Auto History:</strong> If checked, classes that are Passed <a href=\"{{PAGEBASE}}/auto_update_training.aspx\">auto-update</a> to Training History<ul><li>If the status is changed to anything other than Passed, the class isn’t added.  If the class has already been added, it will be deleted</li></ul></li></ul>"
+  }
+ ]
+}

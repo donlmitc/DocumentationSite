@@ -1,0 +1,711 @@
+{
+ "slug": "employee_view_calendar",
+ "title": "Employee View",
+ "source": "employee_view_calendar.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "mycalendar1.jpg",
+   "alt": "MyCalendar1",
+   "width": 634,
+   "height": 594,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><ul><li>Select Month</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_date.jpg",
+   "alt": "MyCal_Date",
+   "width": 197,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Date drop down includes one year behind and one year ahead</li><li>Includes:<ul><li><strong>[S]</strong>=Schedule information</li><li><strong>[P]</strong>=PTO requests</li><li><strong>[E]</strong>=Expense requests</li><li><strong>[T]</strong>=Training classes</li></ul></li></ul><p>o</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_task.jpg",
+   "alt": "MyCal_Task",
+   "width": 49,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Pending Tasks</p><ul><li><strong>[MyCal_pending]</strong>= Pending requests</li><li><strong>Open Shifts: </strong>Select to <a href=\"{{PAGEBASE}}/user_information.aspx\">view and request open shifts</a></li><li><strong>Confirm Checked Schedules: </strong>Select to confirm checked schedules</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_topbuttons.jpg",
+   "alt": "MyCal_TopButtons",
+   "width": 539,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Confirmed schedules have no checkbox</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_confsched.jpg",
+   "alt": "MyCal_ConfSched",
+   "width": 562,
+   "height": 510,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Managers can view unconfirmed schedules in <a href=\"{{PAGEBASE}}/managers.aspx\">Manager Dashboard</a></li><li>Option to view specialized calendars</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_speccal.jpg",
+   "alt": "MyCal_SpecCal",
+   "width": 422,
+   "height": 76,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"I Calendar Link\" to add main calendar (all schedules and requests) to email calendar<ul><li>Use <a href=\"{{PAGEBASE}}/my_calendar.aspx\">WebURL application setting</a> to enable ability to link myMITC calendar with email calendar<ul><li>Enter URL for external myMITC web address</li></ul></li><li>Copy and paste link into email client settings</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_icalendarlink.jpg",
+   "alt": "myCal_icalendarLink",
+   "width": 1000,
+   "height": 53,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Schedules</h2><ul><li>Displays time for employee's home job</li><li>Displays location and time for jobs that are not the employee's home job</li><li>Hover mouse over shift to view more information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_shiftinfo.jpg",
+   "alt": "MyCal_ShiftInfo",
+   "width": 234,
+   "height": 168,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select shift to view job information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_shiftinfo1.jpg",
+   "alt": "MyCal_ShiftInfo1",
+   "width": 246,
+   "height": 256,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes:<ul><li>Job Location<ul><li>Job manager</li><li>Job address</li><li>Phone number</li><li>Phone number 2</li><li>Shift times</li><li>Sales Type</li><li>Total hours</li></ul></li></ul></li></ul><p>oUse</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_close.jpg",
+   "alt": "MyCal_close",
+   "width": 57,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to close window</p><ul><li>Select Job Location to view Job Calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobcal.jpg",
+   "alt": "JobCal",
+   "width": 683,
+   "height": 485,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>[MyCal_POS]</strong>= Pending open shift request</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pendingschedreq.jpg",
+   "alt": "PendingSchedReq",
+   "width": 131,
+   "height": 82,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Job to view request</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_posinfo.jpg",
+   "alt": "MyCal_POSInfo",
+   "width": 243,
+   "height": 257,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Delete]</strong> to cancel request</li><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "scheduleslabel.jpg",
+   "alt": "SchedulesLabel",
+   "width": 103,
+   "height": 44,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>at bottom of calendar to view Schedule information only</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_schedulesview.jpg",
+   "alt": "MyCal_SchedulesView",
+   "width": 573,
+   "height": 518,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"I Calendar Link\" to link Schedules calendar to email calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_schedilink.jpg",
+   "alt": "MyCal_SchedILink",
+   "width": 907,
+   "height": 66,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Schedules\"  to return to main calendar</li></ul><h3> </h3><h2>PTO Requests</h2><h3>Submit PTO Requests • Select date to submit PTO request o Select PTO Type ▪ Select Pay Types may be hidden from selection due to Waiting Periods or Black Out dates • Enter number of hours (If different from default) o Select Work Code (may be required by your organization) ▪ PTO request excludes Work Codes marked as Use for EVV in MITC RS2 &gt; Timekeeping &gt; Payroll Preparation &gt; Files &gt; Work Codes &gt; Use for EVV o Select or enter Job (may be required by your organization) o Select start and end times (may be required by your organization) o Select or enter note (may be required by your organization) • Select to submit current PTO request and open new submit PTO request window o Multiple PTO requests may be submitted using this method • Select to submit request and close PTO request window • Use to close PTO request window • If myMITC verifies hours and not enough hours are available, a warning message displays and the request will not be allowed to be submitted • indicates pending PTO request • Hover mouse over request to view PTO request information o Select request to view request information or add an additional request ▪ Use to delete request • Requests can only be deleted before (pending) and after it is approved Deleting a Pending PTO Request • Deleting a pending PTO request does not need approval and the number of PTO hours will be yellow • Once the pending PTO request has been deleted it will no longer display on the employee's myCalendar Deleting an Approved PTO Request • Deleting an approved PTO request needs further manager approval, like a regular PTO request, and the number of PTO hours being requested for deletion will be green ▪ Important Note: The user that entered the original PTO request can request (and the employee) can request for it to be deleted after the request has already been approved - The manager can only request an approved PTO to be deleted if the manager entered in the request originally - The delete button will not display if the user did not enter in the original request • Once the original user has marked the approved PTO for deletion the delete button will have an additional pending icon indicating that it is pending approval for deletion • The request will display on the employee's myCalendar until the request for deletion is approved or deleted Partially Removing PTO • To partially remove a PTO request, enter a negative PTO request on same day up to the number of hours not needed for that day ▪ Example: If PTO request = 10 hours Vacation, but only 8 hours are needed -&gt; Enter request for up to -2 hours Vacation - An 8 hour Vacation timecard and a -2 hours Vacation timecard will be created when Upload Calendar Timecards is run ▪ NOTE: Can only delete and enter negative requests until: • \"Days in advance request must be made\" setting time expires • Approved request is turned into a timecard using Upload Calendar Timecards ▪ Make additional changes in MITC desktop software • indicates rejected PTO Request • Use at bottom of calendar to view only PTO requests o Use \"I Calendar Link\" to add PTO calendar to email calendar o Select \"PTO\" to return to main calendar</h3><h2>Expense Requests</h2><h3>Request Mileage \\ Expenses</h3><ul><li>Employees use My Calendar to request mileage or expense reimbursement</li><li>Select date expense incurred</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expensereimbursement.jpg",
+   "alt": "ExpenseReimbursement",
+   "width": 289,
+   "height": 363,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Expense Reimbursement\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expenserequest.jpg",
+   "alt": "ExpenseRequest",
+   "width": 328,
+   "height": 445,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Type: Select request type</li><li>Expense: Select expense type</li><li>Job: Select job (If, selection option enabled in Companies Admin)</li><li>Vendor: Optionally select Vendor</li><li>Use yellow colored expense options for mileage reimbursement</li></ul><p><strong>Mileage Fields</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "mileagefields.jpg",
+   "alt": "MileageFields",
+   "width": 219,
+   "height": 174,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Start Location: Select start location or enter new</li><li>Start Odometer: Enter odometer reading from the beginning of trip</li><li>Stop Location: Select end location or enter new</li><li>Stop Odometer: Enter odometer reading from the end of trip</li></ul><p><strong>Other Expense Types</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "expenserequest.jpg",
+   "alt": "ExpenseRequest",
+   "width": 328,
+   "height": 445,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Amount: Enter amount requested<ul><li>If \"No Reimbursement\" checked, will not generate timecard for this expense</li></ul></li><li>Note: Enter note if needed</li><li>Use <strong>[Attachment]</strong> to attach receipt or other image</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expensereceipt.jpg",
+   "alt": "ExpenseReceipt",
+   "width": 253,
+   "height": 165,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select file<ul><li>Enter note (Optional)</li><li>Use <strong>[Save1]</strong> to save file</li></ul></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "add.png",
+   "alt": "Add",
+   "width": 57,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to submit current expense request and open new submit expense request window</p><p>oMultiple expense requests may be submitted using this method<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "expenseadd1.jpg",
+   "alt": "expenseadd1",
+   "width": 348,
+   "height": 430,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "saveword3.png",
+   "alt": "saveword3",
+   "width": 60,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to submit request and close expense request window</p><h4>Submit Expense Requests without logging in to MyMITC</h4>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expentrylink.jpg",
+   "alt": "MyCal_ExpEntryLink",
+   "width": 630,
+   "height": 136,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Expense Entry Link\" to access a personalized link to enter Expense requests without logging into MyMITC<ul><li>Bookmark page in web browser</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expbookmark.jpg",
+   "alt": "MyCal_ExpBookmark",
+   "width": 361,
+   "height": 112,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Link takes employee directly to his / her Expense request page for current day</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_explink.jpg",
+   "alt": "MyCal_ExpLink",
+   "width": 261,
+   "height": 328,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h3>View Mileage \\ Expenses Information</h3><ul><li>Displays amount requested on calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expview.jpg",
+   "alt": "MyCal_ExpView",
+   "width": 117,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select  expense amount to view a detailed description</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exp_info.jpg",
+   "alt": "Exp_info",
+   "width": 312,
+   "height": 203,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Expense Report to view all requests within the selected month</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expreport.jpg",
+   "alt": "MyCal_ExpReport",
+   "width": 516,
+   "height": 431,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"My Locations\" to save location information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_explocation.jpg",
+   "alt": "MyCal_ExpLocation",
+   "width": 487,
+   "height": 284,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expenselogo.jpg",
+   "alt": "ExpenseLogo",
+   "width": 96,
+   "height": 42,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view calendar with only Expense requests</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expcal.jpg",
+   "alt": "MyCal_ExpCal",
+   "width": 415,
+   "height": 428,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"I Calendar Link\" to include Expense requests on email calendar</li></ul><h2>Billing Expense Requests</h2><p>Use when expenses may be billed for Self Directed services such as Mileage, Public Transportation, Education, Respite Camps, etc.</p><ul><li>Companies Admin Setting \"Can enter Sales Type on expense request\" must be checked<ul><li>Expense \\ Mileage Requests with Sales Types expenses are uploaded as Bill Expenses (instead of Expenses)</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "billexpensecompadmin.jpg",
+   "alt": "billexpensecompadmin",
+   "width": 473,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h3>Request Billing Mileage \\ Expenses</h3><ul><li>Employees use My Calendar to request mileage or expense billing</li><li>Select date expense incurred</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expensereimbursement.jpg",
+   "alt": "ExpenseReimbursement",
+   "width": 289,
+   "height": 363,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Expense Reimbursement\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "billreq.jpg",
+   "alt": "BilLReq",
+   "width": 291,
+   "height": 426,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Type: Select request type</li><li>Expense: Select expense type</li><li>Job: Select Job (If selection option enabled in Companies Admin)</li><li>Sales Type: Select Sales Type<ul><li>Sales Types that may be selected include Job/Client's corresponding current Authorizations (Start - End Date #1 only) and Authorizations set to $ Annual Amount</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "annualamountauth.jpg",
+   "alt": "annualamountauth",
+   "width": 566,
+   "height": 410,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Vendor: Optionally select Vendor</li><li>Use yellow colored expense options for mileage reimbursement</li></ul><p><strong>Mileage Fields</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "mileagefields.jpg",
+   "alt": "MileageFields",
+   "width": 219,
+   "height": 174,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Start Location: Select start location or enter new</li><li>Start Odometer: Enter odometer reading from the beginning of trip</li><li>Stop Location: Select end location or enter new</li><li>Stop Odometer: Enter odometer reading from the end of trip</li></ul><p><strong>Additional Fields </strong></p><ul><li>Amount: Enter amount requested<ul><li>If Amount being requested causes the total Billing Expenses (Total sum of Pending and Approved Billing Expense \\ Mileage Requests and Timecards) for the corresponding Authorization (Job and Sales Type) to exceed the Authorized Amount the request is denied</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "authorizedamount.jpg",
+   "alt": "authorizedamount",
+   "width": 568,
+   "height": 410,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_0f2efc6f.jpg",
+   "alt": "Exceeded Allowed Amount",
+   "width": 253,
+   "height": 74,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If \"No Reimbursement\" checked, will not generate timecard for this expense</li><li>Note: Enter note if needed</li><li>Use <strong>[Attachment]</strong> to attach receipt or other image</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expensereceipt.jpg",
+   "alt": "ExpenseReceipt",
+   "width": 253,
+   "height": 165,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select file<ul><li>Enter note (Optional)</li><li>Use <strong>[Save1]</strong> to save file</li></ul></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "add.png",
+   "alt": "Add",
+   "width": 57,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to submit current expense request and open new submit expense request window</p><p>oMultiple expense requests may be submitted using this method<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "expenseadd.jpg",
+   "alt": "ExpenseAdd",
+   "width": 351,
+   "height": 458,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "saveword3.png",
+   "alt": "saveword3",
+   "width": 60,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to submit request and close expense request window</p><h4>Submit Expense Requests without logging in to MyMITC</h4>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expentrylink.jpg",
+   "alt": "MyCal_ExpEntryLink",
+   "width": 630,
+   "height": 136,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Expense Entry Link\" to access a personalized link to enter Expense requests without logging into MyMITC<ul><li>Bookmark page in web browser</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expbookmark.jpg",
+   "alt": "MyCal_ExpBookmark",
+   "width": 361,
+   "height": 112,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Link takes employee directly to his / her Expense request page for current day</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_explink.jpg",
+   "alt": "MyCal_ExpLink",
+   "width": 261,
+   "height": 328,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h3>View Mileage \\ Expenses Information</h3><ul><li>Displays amount requested on calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expview.jpg",
+   "alt": "MyCal_ExpView",
+   "width": 117,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select  expense amount to view a detailed description</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exp_info.jpg",
+   "alt": "Exp_info",
+   "width": 312,
+   "height": 203,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Expense Report to view all requests within the selected month</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expreport.jpg",
+   "alt": "MyCal_ExpReport",
+   "width": 516,
+   "height": 431,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"My Locations\" to save location information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_explocation.jpg",
+   "alt": "MyCal_ExpLocation",
+   "width": 487,
+   "height": 284,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expenselogo.jpg",
+   "alt": "ExpenseLogo",
+   "width": 96,
+   "height": 42,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view calendar with only Expense requests</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_expcal.jpg",
+   "alt": "MyCal_ExpCal",
+   "width": 415,
+   "height": 428,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"I Calendar Link\" to include Expense requests on email calendar</li></ul><h2>Training</h2><ul><li>Calendar displays time of training</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_trainingview.jpg",
+   "alt": "MyCal_TrainingView",
+   "width": 492,
+   "height": 556,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Hover over training time to view more information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_traininginfo.jpg",
+   "alt": "MyCal_TrainingInfo",
+   "width": 387,
+   "height": 95,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select training time for detailed description</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_traininginfo1.jpg",
+   "alt": "MyCal_TrainingInfo1",
+   "width": 354,
+   "height": 251,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>[MyCal_PendTraining]</strong>indicates a pending training request</li><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingicon.jpg",
+   "alt": "TrainingIcon",
+   "width": 98,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view only training information</p>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_trainingview.jpg",
+   "alt": "MyCal_TrainingView",
+   "width": 492,
+   "height": 556,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"I Calendar Link\" to add training calendar to email calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycal_schedilink.jpg",
+   "alt": "MyCal_SchedILink",
+   "width": 907,
+   "height": 66,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Training\" to return to main calendar</li></ul>"
+  }
+ ]
+}

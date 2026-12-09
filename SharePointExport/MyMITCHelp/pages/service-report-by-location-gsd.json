@@ -1,0 +1,139 @@
+{
+ "slug": "service-report-by-location-gsd",
+ "title": "Service Report by Location",
+ "source": "service-report-by-location-gsd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review Group Service Documentation (ISD) timecards by location<ul><li>View records for Jobs \\ Clients manager has permission to view</li></ul></li><li>Only Activity Documentation Admins may view records that do not have a location</li><li>All records must have a service</li><li>Sorts by location, date, employee name</li><li>Includes:<ul><li>Location</li><li>Date</li><li>Client</li><li>Start &gt; Stop time</li><li>Duration</li></ul></li><li>Total hours by location</li><li>Created by: User who entered the timecard</li><li>Changed by: User who last edited the timecard</li></ul><h3>Running the Report</h3><p>1. Enter date range and select filters</p><ul><li>Filter by:</li></ul><p><strong>Select Locations:  </strong></p><ul><li>Include or exclude locations<ul><li>Single click to include locations</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includelocation.png",
+   "alt": "includelocation",
+   "width": 178,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude locations</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludelocation.png",
+   "alt": "excludelocation",
+   "width": 180,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected</li></ul><p><strong>Select Clients:</strong></p><ul><li>Include or exclude clients<ul><li>Single click to include clients</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectclient.png",
+   "alt": "selectclient",
+   "width": 117,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeclient.png",
+   "alt": "excludeclient",
+   "width": 117,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none</li></ul><p><strong>Select Services: </strong></p><ul><li>Include or exclude services<ul><li>Single click to include services</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeservice.png",
+   "alt": "includeservice",
+   "width": 89,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude services</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeservice.png",
+   "alt": "excludeservice",
+   "width": 84,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all services if none selected</li><li>Select \"Unapproved\" to view only unapproved records</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "srl_filter.jpg",
+   "alt": "SRL_Filter",
+   "width": 725,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select Go</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_srlocationreport.jpg",
+   "alt": "GSD_SRLocationReport",
+   "width": 693,
+   "height": 489,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[SDIcon]</strong>to view and edit Service Documentation record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_responses.jpg",
+   "alt": "GSD_Responses",
+   "width": 602,
+   "height": 608,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[yellowh]</strong> when reviewing document entries to view a history of changes made to the record<ul><li>Users who may view audit history include: user who created the record, the user who last edited the record, and managers of users who created and/or last edited the record</li></ul></li><li>Audit History includes:<ul><li>Employee Code (who made the change)</li><li>Last Name (who made the change)</li><li>First Name (who made the change)</li><li>Date and Time change was made</li><li>Field that was changed</li><li>Old Value</li><li>New Value</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdaudit.jpg",
+   "alt": "GSDaudit",
+   "width": 721,
+   "height": 82,
+   "caption": ""
+  }
+ ]
+}

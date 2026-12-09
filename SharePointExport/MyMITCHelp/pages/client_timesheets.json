@@ -1,0 +1,1455 @@
+{
+ "slug": "client_timesheets",
+ "title": "Client Timesheets",
+ "source": "client_timesheets.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "clienttsmenu.jpg",
+   "alt": "ClientTSMenu",
+   "width": 380,
+   "height": 162,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Related Companies Admin Settings</h2><h3>Pay Cycles Admin</h3><h3><strong>[PayCycleAdmin]</strong></h3><ul><li>Select Pay cycle</li><li><strong>Cycle Type: </strong>Select pay cycle type (Weekly, Bi-weekly, Semi-monthly, Monthly)</li><li><strong>Hours after Cycle Ends time can be edited:</strong><ul><li>Managers: Enter number of hours after the pay cycle ends that managers have to edit timecards</li></ul></li><li><em>For information see <a href=\"{{PAGEBASE}}/pay_cycles_companies_admin_setting.aspx\">Pay Cycles Admin</a> documentation </em></li></ul><h3>Timecards</h3>"
+  },
+  {
+   "type": "image",
+   "file": "ca_tcct.jpg",
+   "alt": "CA_TCCT",
+   "width": 475,
+   "height": 295,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Client Timesheets: </strong>If checked, enables client timesheets</li><li><strong>Door Clock Default Activity: </strong>Enter default activity for door clock<ul><li>If default activity entered, employee's default activity code in RS2\\Time and Attendance\\Employee PINs\\Timekeeping Options overrides door clock default activity as long as the PIN is active</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "doorclock_emppins.jpg",
+   "alt": "DoorClock_EmpPins",
+   "width": 564,
+   "height": 357,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Use Order Number for Client Timesheets:</strong> If checked, Order Number displays in Employees and Jobs and Data Entry by Job<ul><li>In Employees and Jobs, Order Number displays for existing Jobs and it may be copied or a new one be entered for a new job</li><li>In Data Entry by Job, Order Number displays for informational purposes</li></ul></li></ul><h2>Related Staff Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "cts_staffadmin.jpg",
+   "alt": "CTS_StaffAdmin",
+   "width": 562,
+   "height": 229,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Note: </strong>Must run Employee Updater for all changes to take affect</li></ul><pre></pre><ul><li><strong>Client Timesheet Manager:</strong> If checked, gives manager access to only <a href=\"http://mitcsolutions.com/documentation/MyMITCfortheWeb/ClientTimesheetsReportApproval/index.html\">client timesheets</a> in the side menu</li><li><strong>Manager ID: </strong>Enter manager ID<ul><li>First manager ID is primary manager ID<ul><li>Example:<ul><li>If Manager ID displays 300,100</li><li>Employees assigned to Manager 300 in MITC desktop application will be manager's main employee group<ul><li>Green \"P\" designates employee's primary manager</li></ul></li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "staffadmin_employeeinfoman.jpg",
+   "alt": "StaffAdmin_EmployeeInfoMan",
+   "width": 549,
+   "height": 98,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Manager will be able to view employees assigned to Manager 100, but won't be listed as their primary manager<ul><li>Note: Crosses companies<ul><li>Use different manager IDs in each company</li></ul></li></ul></li><li><strong>Job PINs: </strong>List job PINs for jobs Manager can view<ul><li>List individual jobs: 100,101,102</li><li>View a range of jobs: between '100' and '300'<ul><li>Manager can view all jobs with a job PIN between 100 and 300</li><li><strong>Note: </strong>Use only if all Job PINs are the same length</li></ul></li><li>Specify company: Company|100,101,102<ul><li>Multiple companies:   Company1|100,101,102|Company2|100,101,102</li></ul></li><li>View all employees in all companies: *</li><li>View all employees in one specific company: Company|*</li></ul></li><li><strong>Show Employees: </strong>Lists employees Manager can view using Employee PINs<ul><li>Crosses companies</li><li>List individual employees: 1000,1001,1002</li><li>Specify company: Company|1000,1001,1002<ul><li>Multiple companies:   Company1|1000,1001,1002|Company2|1000,1001,1002</li><li><strong>Note:</strong> Use if the same employee pins are used in multiple companies</li></ul></li><li>View all employees in all companies: *</li><li>View all employees in one specific company: Company|*</li></ul></li><li><strong>Block Employees: </strong>Lists employees manager <strong>can't </strong>see<ul><li>Crosses companies</li><li>List individual employees: 1000,1001,1002</li><li>Specify company: Company|1000,1001,1002<ul><li>Multiple companies:   Company1|1000,1001,1002|Company2|1000,1001,1002</li><li><strong>Note:</strong> Use if the same employee pins are used in multiple companies</li></ul></li></ul></li><li><strong>No Time Card Edits:</strong> If checked, disables ability to edit timecards</li><li><strong>Approve Time Card Only:</strong> If checked, manager can only approve time cards</li></ul><h2>Employees and Jobs</h2>"
+  },
+  {
+   "type": "image",
+   "file": "cts_empsjobs.jpg",
+   "alt": "CTS_EmpsJobs",
+   "width": 554,
+   "height": 628,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Administrative Settings</h4><h3><strong>[employeesandjobsadminsetting]</strong></h3><ul><li><strong>Show Error for Timecards With More than NN Number of Hours: </strong>Enter hours to display error if a client's Home Job timecard hours value is greater than the set value</li><li><strong>Display Job Order Number: </strong>If checked job's corresponding Order Number displays<ul><li>Order Number from MITC RS2 &gt; Jobs</li></ul></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "printgrouplist.jpg",
+   "alt": "printgrouplist",
+   "width": 109,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to print a list of clients with client information: photo, Name, ID (Employee Code), PIN, Home Department Code, and Home Job Code, and bar codes</p>"
+  },
+  {
+   "type": "image",
+   "file": "printgroup.jpg",
+   "alt": "PrintGroup",
+   "width": 420,
+   "height": 271,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "printtimesheetbutton.jpg",
+   "alt": "printtimesheetbutton",
+   "width": 113,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to print blank timesheets with each client's name, Title, and bar code</p>"
+  },
+  {
+   "type": "image",
+   "file": "printts.jpg",
+   "alt": "PrintTS",
+   "width": 703,
+   "height": 322,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Assigned Active Jobs</h3>"
+  },
+  {
+   "type": "image",
+   "file": "assignedjobmanager.jpg",
+   "alt": "Manager View (without Job Search)",
+   "width": 279,
+   "height": 237,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Manager View (without Job Search)</p>"
+  },
+  {
+   "type": "image",
+   "file": "assignedactivejobs.jpg",
+   "alt": "myMITC Admin View (with Job Search)",
+   "width": 273,
+   "height": 240,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>myMITC Admin View (with Job Search)</p><ul><li>Displays only jobs directly assigned to manager and that are active<ul><li>Manager must be the Primary manager of the Job, the first Manager ID assigned to the user is also assigned the Job in MITC RS2</li><li>Jobs in MITC RS2 do not have \"Inactive\" checked</li><li>Job must have at least one Job Standard Pay record set up in MITC RS2 &gt;  Timekeeping &gt;  Piece and Production</li></ul></li><li>Select Job description</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobdescript.jpg",
+   "alt": "jobdescript",
+   "width": 219,
+   "height": 42,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to be directed to \"Data Entry by Job\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "dataentryjob.jpg",
+   "alt": "DataEntryJob",
+   "width": 388,
+   "height": 161,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[ISquare]</strong> to view activity information and \"last run\" dates<ul><li>Select <a href=\"{{PAGEBASE}}/client_timesheets.aspx\">date</a> to be directed to Data Entry by Job for the particular date and job</li></ul></li></ul><p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "printjobicon.jpg",
+   "alt": "printjobicon",
+   "width": 80,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to <a href=\"{{PAGEBASE}}/client_timesheets.aspx\">print job</a> bar code and corresponding activities (with bar code) from Job Standard Pay</p><p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "copyjobicon.jpg",
+   "alt": "copyjobicon",
+   "width": 69,
+   "height": 25,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to <a href=\"{{PAGEBASE}}/client_timesheets.aspx\">copy job</a> and corresponding Job Standard Pay set up to a new job with randomly generated Job Code</p><p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "inactivatejob.jpg",
+   "alt": "inactivatejob",
+   "width": 82,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to<a href=\"{{PAGEBASE}}/client_timesheets.aspx\"> inactive a job</a> (only available to myMITC Administrators)</p><ul><li>Must have Display Job Order Number enabled in Administrative Settings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "assignedjob_info.jpg",
+   "alt": "Order Number Disabled",
+   "width": 595,
+   "height": 328,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Order Number Disabled</p>"
+  },
+  {
+   "type": "image",
+   "file": "assignedjob_info2.jpg",
+   "alt": "Order Number Enabled",
+   "width": 596,
+   "height": 353,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Order Number Enabled</p><ul><li>Select <strong>date</strong> to view employee clock-in/out information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "assignedjob_dateinfo.jpg",
+   "alt": "AssignedJob_DateInfo",
+   "width": 387,
+   "height": 295,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "printjobicon.jpg",
+   "alt": "printjobicon",
+   "width": 80,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to generate a bar code representing selected job</p><ul><li>Use with hand scanner</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobbarcode.jpg",
+   "alt": "JobBarCode",
+   "width": 406,
+   "height": 227,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "copyjobicon.jpg",
+   "alt": "copyjobicon",
+   "width": 69,
+   "height": 25,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to copy job and corresponding Job Standard Pay set up to a new job</p><ul><li><strong>Order Number</strong><em><strong> disabled</strong></em> in Admin Settings<ol><li>Select a different manager if necessary using type to search by Manager Code or description using <strong>[bluesearch]</strong></li></ol></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "copyjob1noord.jpg",
+   "alt": "copyjob1noord",
+   "width": 234,
+   "height": 114,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "copytonewjob.jpg",
+   "alt": "copytonewjob",
+   "width": 118,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.New Job and corresponding Job Standard Pay with selected Manager is created <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "copiedjobnoord.jpg",
+   "alt": "copiedjobnoord",
+   "width": 534,
+   "height": 98,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Order Number </strong><em><strong>enabled</strong></em> in Admin Settings<ol><li>Order Number selection:<ol><li>Enter a new Order Number or,</li></ol></li></ol></li></ul><p>b.Select from existing Order Numbers assigned to existing Jobs using <strong>[bluesearch]</strong><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "copyjob1ord.jpg",
+   "alt": "copyjob1ord",
+   "width": 440,
+   "height": 211,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select a different manager if necessary using type to search by Manager Code or description using <strong>[bluesearch]</strong></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "copyjob1orda.jpg",
+   "alt": "copyjob1orda",
+   "width": 444,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>1.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "copytonewjob.jpg",
+   "alt": "copytonewjob",
+   "width": 118,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "beforecopynewjob.jpg",
+   "alt": "beforecopynewjob",
+   "width": 442,
+   "height": 211,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>New Job, and corresponding Job Standard Pay is created, with selected Manager and entered \\ selected Order Number</li></ol><p>a.The Job Description, Other Code, Division, and Department are also copied from the original job into the new job <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "copynewjobordnumber.jpg",
+   "alt": "copynewjobordnumber",
+   "width": 503,
+   "height": 146,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "inactivatejob.jpg",
+   "alt": "inactivatejob",
+   "width": 82,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to inactivate a job (Checks \"Inactive\" in MITC RS2 jobs)</p><ul><li>Only available to myMITC Admins<ul><li>Must have Display Job Order Number enabled in Administrative Settings<ol><li>After selecting Inactivate the Job will no longer display under Assigned Active Jobs<ol><li>Inactive Jobs must be viewed under \"Search All Jobs\" (only myMITC Admins have access to Job Search)</li></ol></li></ol></li></ul></li></ul><h4>Job Search </h4><h4>•Only available to myMITC Admins</h4><h4>•Use to search through all jobs both active and inactive with Job Standard Pay set up</h4><h4>oJobs must be assigned to myMITC Admin user in Staff Admin through the Manager ID and/or Job PINs</h4><ul><li>Use to reactivate Inactive Jobs <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobsearchsearchalljobs.jpg",
+   "alt": "jobsearchSearchAllJobs",
+   "width": 556,
+   "height": 416,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Searching Jobs \\ Job</strong></p><h4>1.Select [bluesearch] to Search All Jobs</h4><p>a.Select <strong>[blueback2]</strong> to go back to Assigned Active Jobs at anytime<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "selectjobsearch.jpg",
+   "alt": "selectjobsearch",
+   "width": 289,
+   "height": 307,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>2.Select [bluego] to view all jobs with Job Standard Pay Records</h4><h4><strong>[searchjobs]</strong></h4><h4> <br>\n<strong>[jobsearchcomp]</strong></h4><h4> </h4><p>a.Sorts by Job Description, Last Changed Date <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "ctalljobs.jpg",
+   "alt": "ctalljobs",
+   "width": 270,
+   "height": 381,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Search Job Code, Description, or Order Number to search for a for particular Job and select <strong>[bluego]</strong><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "searchjobs2.jpg",
+   "alt": "searchjobs2",
+   "width": 263,
+   "height": 60,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "searchjobs.jpg",
+   "alt": "searchjobs",
+   "width": 215,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4><strong>[jobsearchcomp]</strong></h4><h4>4.Job Code, Description, Order Number (if enabled) Status: Inactive or Active, Last Changed Date display</h4><h4><strong>[ctspecificjob]</strong></h4><h4> </h4><h4><strong>Activating a Job</strong> </h4><h4>1.Search for the Inactive Job</h4><p>2.Select <strong>[ISquare]</strong> to open Job Information <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "jobinfoactivate.jpg",
+   "alt": "jobinfoactivate",
+   "width": 575,
+   "height": 280,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "activate.jpg",
+   "alt": "activate",
+   "width": 66,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to activate the Inactive Job; unchecked \"Inactive\" in MITC RS2 Job</p><ul><li>The active job will now display under Assigned Active Jobs for the Job's Primary Manager</li></ul><h3> </h3><h3>Employees</h3><h3><strong>[AssignedEmp]</strong><br>\n </h3><ul><li>Select Employee list</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cts_empgroup.jpg",
+   "alt": "CTS_EmpGroup",
+   "width": 133,
+   "height": 124,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Employee name</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectemployeect.jpg",
+   "alt": "selectemployeect",
+   "width": 194,
+   "height": 37,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to be directed to \" Data Entry by Employee\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "entrybyemp.jpg",
+   "alt": "EntryByEmp",
+   "width": 379,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[ISquare]</strong>to view client information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "assignedemp_clientinfo.jpg",
+   "alt": "AssignedEmp_ClientInfo",
+   "width": 388,
+   "height": 703,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes:<ul><li>Client Information</li></ul></li><li>Name</li><li>ID</li><li>PIN</li><li>Title</li><li>Department</li><li>Home Job</li><li>Phone Number</li><li>Supervisor Information</li><li>Dates worked with hours worked<ul><li>Error warnings</li></ul></li><li>Total hours worked<ul><li>Select Date to view and/or edit records</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "assignedemp_clockininfo.jpg",
+   "alt": "AssignedEmp_ClockInInfo",
+   "width": 430,
+   "height": 244,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "printtimesheet2.jpg",
+   "alt": "printtimesheet2",
+   "width": 69,
+   "height": 44,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>\"Print Timesheet\" to print a blank timesheet with client's name and bar code</p>"
+  },
+  {
+   "type": "image",
+   "file": "clienttimesheet.jpg",
+   "alt": "ClientTimesheet",
+   "width": 722,
+   "height": 218,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>My Jobs</h2>"
+  },
+  {
+   "type": "image",
+   "file": "myjobs.jpg",
+   "alt": "MyJobs",
+   "width": 455,
+   "height": 217,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select date</li><li>Lists Jobs with records for selected dates<ul><li>Indicates: number of clients working \\ worked at job, number of clients currently working , number of clients on break</li></ul></li><li>Select <strong>[MyJobsTransferIcon]</strong>to clock employees in or out, switch Job \\ Activity, or take a break</li><li><strong>NOTE:  </strong>Only available for client timesheet records<ul><li>Not available for jobs with only door clock records</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myjobsclockout.jpg",
+   "alt": "MyJobsClockOut",
+   "width": 387,
+   "height": 417,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Employees</strong><ul><li>Clients clocked in by user highlighted in blue<ul><li>Select \"My\" to only select employees (clients) highlighted blue</li></ul></li><li>Clients clocked in by other manager not highlighted<ul><li>Select \"None\" or \"All\" to uncheck or check all employees</li></ul></li></ul></li><li><strong>Clock-In: </strong>Use to clock in all selected clients</li><li><strong>Clock-Out: </strong>Use to clock out all selected clients</li><li><strong>Switch Job \\ Activity: </strong>Use to clock out all selected clients of one job or activity and into another<ul><li>Select new Job</li><li>Enter new activity code</li></ul></li><li><strong>Break:</strong> Use to clock-out all selected clients<ul><li>Creates a \"place holder\" record for when they are clocked back in</li></ul></li><li>Select <strong>[DownArrow]</strong>to view activity information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myjobs_activity.jpg",
+   "alt": "MyJobs_Activity",
+   "width": 411,
+   "height": 105,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select job to view and/or edit records</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myjobs_records.jpg",
+   "alt": "MyJobs_Records",
+   "width": 437,
+   "height": 358,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Data Entry by Job</h2><ul><li>Use to clock clients in/out by job<ul><li>Creates timecards</li></ul></li><li>Clients with Employee Additional Information &gt;  FLSA 14-Certification  field set to \"No\" are restricted from activities set up as Piece Work and Production Work set up in MITC RS2 &gt;  Timekeeping &gt;  Piece and Production &gt;  Job Standard Pay</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "flsa.png",
+   "alt": "flsa",
+   "width": 682,
+   "height": 435,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "dataentrybyjob1.jpg",
+   "alt": "Data Entry By Job \"Edit Sales Type\" disabled",
+   "width": 380,
+   "height": 370,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Data Entry By Job \"Edit Sales Type\" disabled</p><h3> </h3>"
+  },
+  {
+   "type": "image",
+   "file": "debjwithsalestype.jpg",
+   "alt": "Date Entry by Job \"Edit Sales Type\" enabled",
+   "width": 384,
+   "height": 373,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Date Entry by Job \"Edit Sales Type\" enabled</p><h4> </h4><h4>Admin Settings </h4><h4> </h4>"
+  },
+  {
+   "type": "image",
+   "file": "dataentrybyjobadminsetting.jpg",
+   "alt": "dataentrybyjobadminsetting",
+   "width": 134,
+   "height": 117,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Edit Sales Type</strong>: If checked allows user to assign sales type to timecard directly through Data Entry by Job</p><h3>Use Data Entry by Job</h3><h4>Useful tools: </h4><ol><li>Select <strong>[ISquare]</strong>to view Job Information<ol><li>Selecting <strong>[set]</strong> assigns the default Start time to existing timecards</li></ol></li></ol><p>c.Selecting</p>"
+  },
+  {
+   "type": "image",
+   "file": "setnow.jpg",
+   "alt": "setnow",
+   "width": 89,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Start time to existing timecards</p><ol><li>Selecting <strong>[stop]</strong> assigns the default Stop time to existing timecards</li></ol><p>e.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "setnow1.jpg",
+   "alt": "setnow1",
+   "width": 88,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Stop time to existing timecards</p><h4>Steps: </h4><p>1. Select date; use the <strong>[leftarrow]</strong> and <strong>[rightarrow]</strong>to toggle between dates</p>"
+  },
+  {
+   "type": "image",
+   "file": "debjd.jpg",
+   "alt": "debjd",
+   "width": 382,
+   "height": 315,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Select Job; use type to search by Job Code or description or the <strong>[bluesearch]</strong><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "debjj.jpg",
+   "alt": "debjj",
+   "width": 384,
+   "height": 312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "gomedium.jpg",
+   "alt": "GoMedium",
+   "width": 67,
+   "height": 27,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4.Select Employee Group or use <strong>[bluesearch]</strong> to select Employee Group <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "debjeg.jpg",
+   "alt": "debjeg",
+   "width": 382,
+   "height": 311,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Option to select default activity and/or start and stop times<ol><li>Selecting <strong>[set]</strong> assigns the default Start time to existing timecards</li></ol></li></ol><p>b.Selecting</p>"
+  },
+  {
+   "type": "image",
+   "file": "setnow.jpg",
+   "alt": "setnow",
+   "width": 89,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Start time to existing timecards</p><ol><li>Selecting <strong>[stop]</strong> assigns the default Stop time to existing timecards</li></ol><p>d.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "setnow1.jpg",
+   "alt": "setnow1",
+   "width": 88,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Stop time to existing timecards</p>"
+  },
+  {
+   "type": "image",
+   "file": "dataentryjob_defaults.jpg",
+   "alt": "DataEntryJob_Defaults",
+   "width": 385,
+   "height": 315,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6.Select <strong>[greenplus2]</strong> to add a record <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "debjadd.jpg",
+   "alt": "debjadd",
+   "width": 385,
+   "height": 345,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>7.Enter employee's PIN or select <strong>[bluesearch]</strong> to select and clock-in an employee <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "debjse.jpg",
+   "alt": "debjse",
+   "width": 383,
+   "height": 339,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employee</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeelist.jpg",
+   "alt": "EmployeeList",
+   "width": 451,
+   "height": 192,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Or</p><ul><li>Select Employee\\Client Group, then employees \\ clients (if the Employee Group has not already been selected)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "debjse2.jpg",
+   "alt": "debjse2",
+   "width": 495,
+   "height": 219,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[DownArrow]</strong>to view more information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cts_empinfo.jpg",
+   "alt": "CTS_EmpInfo",
+   "width": 486,
+   "height": 216,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select to select the Employee\\Client <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "debjes5.jpg",
+   "alt": "debjes5",
+   "width": 355,
+   "height": 99,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Activity: </strong>Select field to use default activity or enter activity code<ul><li><strong>Start: </strong>Select field to use default start time or enter time manually<ul><li>Selecting <strong>[set]</strong> assigns the default Start time to existing timecards</li></ul></li><li>Selecting</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "setnow.jpg",
+   "alt": "setnow",
+   "width": 89,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Start time to existing timecards</p><ul><li><strong>Stop: </strong>Select field to use default stop time or enter time manually<ul><li>Selecting <strong>[stop]</strong> assigns the default Stop time to existing timecards</li><li>Select</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "setnow1.jpg",
+   "alt": "setnow1",
+   "width": 88,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Stop time to existing timecards</p><ul><li><strong>Units:</strong> Enter units<ul><li>Use <strong>[AddUnits]</strong>to add units or to split units</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cts_addunits1.jpg",
+   "alt": "CTS_AddUnits1",
+   "width": 175,
+   "height": 185,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Sales Type: </strong>Enter employee PIN or use <strong>[greensearh]</strong> to select sales type if enabled</li><li>Record calculates hours worked and percentage of Job Standard Pay Pieces per Hour</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "debjftc.jpg",
+   "alt": "debjftc",
+   "width": 352,
+   "height": 59,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Or</p><p>6a. Select <strong>[greenplus2]</strong> to add a record</p>"
+  },
+  {
+   "type": "image",
+   "file": "debjse3.jpg",
+   "alt": "debjse3",
+   "width": 382,
+   "height": 342,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employee</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "debjse4.jpg",
+   "alt": "debjse4",
+   "width": 432,
+   "height": 186,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Or</p><ul><li>Select Employee\\Client Group, then employees \\ clients (if the Employee Group has not already been selected)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "debjse5.jpg",
+   "alt": "debjse5",
+   "width": 431,
+   "height": 189,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "clockinnow.jpg",
+   "alt": "clockinnow",
+   "width": 71,
+   "height": 53,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to clock in Employee\\Client using current time</p><p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "clockin2.jpg",
+   "alt": "clockin2",
+   "width": 70,
+   "height": 54,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to clock in Employee\\Client using default start time</p>"
+  },
+  {
+   "type": "image",
+   "file": "debj6.jpg",
+   "alt": "debj6",
+   "width": 353,
+   "height": 57,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Activity: </strong>Select field to use default activity or enter activity code<ul><li><strong>Start: </strong>Select field to use default start time or enter time manually<ul><li>Selecting <strong>[set]</strong> assigns the default Start time to existing timecards</li></ul></li><li>Selecting</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "setnow.jpg",
+   "alt": "setnow",
+   "width": 89,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Start time to existing timecards</p><ul><li><strong>Stop: </strong>Select field to use default stop time or enter time manually<ul><li>Selecting <strong>[stop]</strong> assigns the default Stop time to existing timecards</li><li>Select</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "setnow1.jpg",
+   "alt": "setnow1",
+   "width": 88,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>assigns the current time as the Stop time to existing timecards</p><ul><li><strong>Units:</strong> Enter units<ul><li>Use <strong>[AddUnits]</strong>to add units or to split units</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cts_addunits1.jpg",
+   "alt": "CTS_AddUnits1",
+   "width": 175,
+   "height": 185,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Sales Type: </strong>Enter employee PIN or use <strong>[greensearh]</strong> to select sales type if enabled</li><li>Record calculates hours worked and percentage of Job Standard Pay Pieces per Hour</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "debjftc.jpg",
+   "alt": "debjftc",
+   "width": 352,
+   "height": 59,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "downarrowbig.jpg",
+   "alt": "DownArrowBig",
+   "width": 43,
+   "height": 52,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view additional client information</p>"
+  },
+  {
+   "type": "image",
+   "file": "cts_clockinempinfo.jpg",
+   "alt": "CTS_ClockInEmpInfo",
+   "width": 351,
+   "height": 108,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Reset]</strong>to reset (clear) record information<ul><li>Use <strong>[Delete]</strong>to delete record</li><li>Use  <strong>[noteicon2]</strong> to view note after refreshing the page<ul><li>Tool tip displays the note</li></ul></li></ul></li></ul><h3>Warnings </h3><ul><li>If Employee is not selected \"Check Employee Pin\" warning displays<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ctwarning4.jpg",
+   "alt": "CTwarning4",
+   "width": 356,
+   "height": 106,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>•If activity is not selected \"Check Activity\" warning displays</h3><h3><strong>[CTwarning3]</strong></h3><h3>•If activity selected is not set up in Job Standard Pay \"Activity not found\" warning displays</h3><h3><strong>[CTwarning]</strong></h3><ul><li>If \"Check rate\" warning displays if the  Units &gt;  Hours &gt; Standard Production Units (from corresponding Job Standard Pay)</li></ul><h3><strong>[CTwarning2]</strong></h3><ul><li>If Units are missing \"Enter Pieces\" warning displays <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ctwarning5.jpg",
+   "alt": "CTWarning5",
+   "width": 348,
+   "height": 110,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Data Entry by Employee</h2><h4>• Use to clock-in/out clients into multiple jobs &gt; activities o Creates timecards • Use to view Avg Rate: which is the average production rate for all piece rate jobs that the employee has worked  for the last 6 months that calculates once a day • Use to view Total Hours : the employee's total hours of all types of work for the day • Clients with Employee Additional Information &gt; FLSA 14-Certification field set to \"No\" are restricted from activities set up as Piece Work and Production Work set up in MITC RS2 &gt;  Timekeeping &gt;  Piece and Production &gt;  Job Standard Pay Admin Settings Edit Sales Type : If checked allows user to assign sales type to timecard directly through Data Entry by Employee Example: Example of Data Entry by Employee with \"Edit Sales Type\" checked Use Data Entry by Employee 1. Select date • Select Employee group • Select Employee\\Client 2. Use to create new record • Select to search Jobs o Select Job to display related activities ▪ To search for a Job use the the scroll and/or type the Job Code or Description and select GO o Select activity code ▪ To search for an activity code use the the scroll and/or type Activity Code or Description and select GO o Select: Populate record with select job and activity o Job Info: View Job info o Close: Select to close window without selecting a job • Start: Enter start time • Stop: Enter stop time • Units: Enter units o Use to add units or to split units ▪ If client clocked into same job and activity, use \"Split\" to add units once and proportionally split units across multiple records ▪ Example: Client completed 1078 units across entire day • Units per hour: 1078 \\ 6 = 179.66 units per hour o Record 1: 08:00 - 12:00 (4 hours) ▪ Units: 179.66 * 4 = 719 units o Record 2: 1300 - 15:00 (2 hours) ▪ Units: 179.66 * 2 = 359 units • Use to view additional client information o Enter client notes o Use to reset (clear) record information o Use to delete record o Use to view note after refreshing the page - Hovering over the icon will display note in a pop up o Sales Type: Enter employee PIN or use to select sales type o Select to save the record ▪ Only one record may be saved at a time</h4><h2>Door Clock</h2><ul><li>Use to clock clients in and out</li><li>Uses MITC RS2 &gt;  Telephone Timekeeping &gt;  Advanced Payroll Parameters &gt;  Job Timekeeping Procedures &gt;  Time Zones corresponding to client's Home Job to determine the current clock-in/out time for the client</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jtktz.jpg",
+   "alt": "jtktz",
+   "width": 757,
+   "height": 527,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>myMITC Application \"tzoffset\" setting must not exist<ul><li>Example 1: If a client's Home Job Time Zone is 0 and the current server time is 08:00AM when the user clocks-in the client the timecard Clock-In time is recorded as 8:00AM</li><li>Example 2: If a client's Home Job Time Zone is -1 and the current server time is 08:00AM when the user clocks-in the client the timecard Clock-In time is recorded as 7:00AM</li><li>Example 3: If a client's Home Job Time Zone is 1 and the current server time is 08:00AM when the user clocks-in the client the timecard Clock-In time is recorded as 9:00AM</li><li>Example 4: If a client's Home Job Time Zone is -2 and the current server time is 08:00AM when the user clocks-in the client the timecard Clock-In time is recorded as 6:00AM</li><li>Example 5: If a client's Home Job Time Zone is 2 and the current server time is 08:00AM when the user clocks-in the client the timecard Clock-In time is recorded as 10:00AM</li></ul></li></ul><h3>Use Door Clock</h3><p>1. Select Employee Group</p>"
+  },
+  {
+   "type": "image",
+   "file": "cts_empgroup.jpg",
+   "alt": "CTS_EmpGroup",
+   "width": 133,
+   "height": 124,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select Default Job (Optional)</p>"
+  },
+  {
+   "type": "image",
+   "file": "dc_job.jpg",
+   "alt": "DC_Job",
+   "width": 392,
+   "height": 173,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Select \"In\" to clock in client</p>"
+  },
+  {
+   "type": "image",
+   "file": "dc_in.jpg",
+   "alt": "DC_In",
+   "width": 365,
+   "height": 113,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays clock-in time</li><li>Select \"In\" a second time to remove clock-in</li></ul><p>4. Select \"Out\" to clock out client</p>"
+  },
+  {
+   "type": "image",
+   "file": "dc_out.jpg",
+   "alt": "DC_Out",
+   "width": 365,
+   "height": 128,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays clock-out time</li><li>Select \"Out\" a second time to remove clock-out</li><li>Select Client name to go to \"Data Entry by Employee\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "dc_dataentryemp.jpg",
+   "alt": "DC_DataEntryEmp",
+   "width": 443,
+   "height": 195,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Employee Groups</h2>"
+  },
+  {
+   "type": "image",
+   "file": "employeegroups.jpg",
+   "alt": "EmployeeGroups",
+   "width": 272,
+   "height": 97,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[8]</strong> to add a new group or select a group to make edits<ul><li>Only myMITC Admins may edit all groups</li><li>Users, other than myMITC Admins, may only edit groups they created themselves</li></ul></li></ul><p>1. Enter group name and select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "groupname.jpg",
+   "alt": "GroupName",
+   "width": 340,
+   "height": 85,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Create group</p>"
+  },
+  {
+   "type": "image",
+   "file": "employeegroup_create.jpg",
+   "alt": "EmployeeGroup_Create",
+   "width": 372,
+   "height": 233,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Employees: </strong>Select client and select \"Add\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "eg_selectemp.jpg",
+   "alt": "EG_SelectEmp",
+   "width": 340,
+   "height": 276,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee added to \"Selected List\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "eg_selectedemp.jpg",
+   "alt": "EG_SelectedEmp",
+   "width": 395,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Delete]</strong>to remove employee from list</li><li><strong>Select Jobs: </strong>Select Job to add clients assigned to that Home Job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empgroup_selectjob.jpg",
+   "alt": "EmpGroup_SelectJob",
+   "width": 400,
+   "height": 315,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employees added to \"Selected List\" color coded by Job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectedempbyjob.jpg",
+   "alt": "SelectedEmpbyJob",
+   "width": 400,
+   "height": 188,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Delete]</strong>next to job to remove job and employees from list<ul><li><strong>Note: </strong>Job must be removed in order to remove employees associated with selected job</li></ul></li><li><strong>Group Defaults: </strong>Use to set default Job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empgroup_default.jpg",
+   "alt": "EmpGroup_Default",
+   "width": 404,
+   "height": 87,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Selected List: </strong>Displays list of selected clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectedempbyjob.jpg",
+   "alt": "SelectedEmpbyJob",
+   "width": 400,
+   "height": 188,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[DownArrow]</strong>to view client information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empgroup_clientinfo.jpg",
+   "alt": "EmpGroup_ClientInfo",
+   "width": 336,
+   "height": 177,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Client Timecard Report</h2><ul><li>Use to view, edit, and approve client timecards</li><li>Sort by:<ul><li>Employee</li><li>Job</li><li>Date (Ascending)</li><li>Date (Descending)</li></ul></li><li>Includes:<ul><li>Approval</li><li>Employee Name</li><li>Employee Code</li><li>Work date</li><li>Start time</li><li>End time</li><li>Hours</li><li>Activity Code</li><li>Activity description</li><li>Units of work</li><li>Pay rate</li><li>Piece rate</li><li>Gross pay = pay rate x hours OR flat amount<ul><li>Flat amount replaces hours x pay rate</li><li>Create separate time card for flat amount and hours worked to include both in Gross Pay</li></ul></li><li>Job code</li><li>Job description</li><li>Sales Type code</li><li>Sales Type description</li><li>Pay type</li><li>Work type description</li><li>Department code</li><li>Comments</li><li>Created By user</li><li>Total hours</li><li>Total amount</li></ul></li></ul><h3>Running the Report</h3><ul><li>Select date, sort order, and filters</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "clienttcr.jpg",
+   "alt": "ClientTCR",
+   "width": 1000,
+   "height": 314,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt;&gt; to move forward or backwards by pay cycle</li><li><strong>Select Sort order</strong><ul><li>Employee</li><li>Job</li><li>Date</li><li>Date Descending</li></ul></li><li><strong>Select Employee Groups</strong><ul><li>Include or exclude client groups<ul><li>Single click to include clients client groups</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeclientgroup.jpg",
+   "alt": "includeclientgroup",
+   "width": 99,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude client groups</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeclientgroups.jpg",
+   "alt": "excludeclientgroups",
+   "width": 99,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none selected</li><li><strong>Select Employees</strong><ul><li>Include or exclude clients<ul><li>Single click to include clients</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none selected</li><li><strong>Select Department</strong><ul><li>Include or exclude departments<ul><li>Single click to include departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all departments if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Pay Type</strong><ul><li>Include or exclude pay types<ul><li>Single click to include pay types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includept.jpg",
+   "alt": "IncludePT",
+   "width": 90,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude pay types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludept.jpg",
+   "alt": "ExcludePT",
+   "width": 90,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all pay types if none selected</li><li><strong>Select Division</strong><ul><li>Include or exclude divisions<ul><li>Single click to include divisions</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_cf7c8026.png",
+   "alt": "include div",
+   "width": 139,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude divisions</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_8769989e.png",
+   "alt": "exclude div",
+   "width": 165,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all divisions if none selected</li><li>Displays report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_fcc5606b.png",
+   "alt": "client timecard report w div",
+   "width": 1000,
+   "height": 455,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Approving Timecards </h4><ul><li>Select \"Approve all for, client name\"  to approve all timecards for selected client, then select <strong>[Save1]</strong></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "approve.jpg",
+   "alt": "Approve",
+   "width": 89,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to approve all timecards displayed on screen, then select <strong>[Save1]</strong></p><ul><li>Unsaved records display red</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "clienttc_unsaved.jpg",
+   "alt": "ClientTC_Unsaved",
+   "width": 1000,
+   "height": 195,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Newly saved records display green</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "clienttc_saved.jpg",
+   "alt": "ClientTC_Saved",
+   "width": 1000,
+   "height": 194,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Viewing Additional Employee Information  </h4><ul><li>Select employee name to view employee information<ul><li>Includes:<ul><li>Name</li><li>ID</li><li>PIN</li><li>Title</li><li>Department</li><li>Home Job</li><li>Phone number</li><li>Manager information</li><li>Dates Worked<ul><li>IN = Currently clocked into home job</li><li>IN-W = Currently clocked into a job other than the home job</li><li>Number of hours worked:  Home job and non-home job</li><li>Rate % graph</li><li>Hours Worked graph</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "assignedemp_clientinfo.jpg",
+   "alt": "AssignedEmp_ClientInfo",
+   "width": 388,
+   "height": 703,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Viewing Additional Date Entry Information </h4><ul><li>Select Work Date to view and/or edit client's records on selected date</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "assignedemp_clockininfo.jpg",
+   "alt": "AssignedEmp_ClockInInfo",
+   "width": 430,
+   "height": 244,
+   "caption": ""
+  }
+ ]
+}

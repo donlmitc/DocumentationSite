@@ -1,0 +1,19 @@
+{
+ "slug": "timecards_companies_admin_setting",
+ "title": "Timecards",
+ "source": "timecards_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_tc.jpg",
+   "alt": "CA_TC",
+   "width": 469,
+   "height": 292,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Admin Timecard Edit Days: </strong>Enter number of days admins have to edit timecards after edit hours in <a href=\"{{PAGEBASE}}/pay_cycles_companies_admin_setting.aspx\">Pay Cycles admin</a> expires</li><li><strong>Manager Time Card Edit Days: </strong>Enter number of days managers have to edit timecards after <u>end of pay cycle</u><ul><li><strong>Note: </strong>Use to separate approval time for attendance records from time needed to approve timecards</li><li>Overrides edit hours in <a href=\"{{PAGEBASE}}/pay_cycles_companies_admin_setting.aspx\">Pay Cycles Admin</a> for Timecards only</li></ul></li><li><strong>Edit Timecards: </strong></li><li>If checked, enables timecards to be edited and in Staff Admin allows the option to \"Disable Timecard Edits\" by individual user<ul><li>If unchecked disables all editing and approval for timecards and in Staff Admins allows the option to enable \"Edit Time Cards\" by individual user</li></ul></li><li><strong>Managers limited to approval only: </strong>If checked, managers can only approve timecards<ul><li>If checked, disables managers' ability to edit timecards</li></ul></li><li><strong>Admin Edit Timecards: </strong></li><li>If checked, enables myMITC Admins to edit timecards</li><li><strong>Disable ability to delete Time Cards: </strong>If checked, timecards cannot be deleted on myMITC</li><li><strong>Client Timesheets: </strong>If checked, enables client timesheets</li><li><strong>Door Clock Default Activity: </strong>Enter default activity for Client Timesheets &gt;  Door clock</li><li><strong>Use Order Number for Client Timesheets:</strong> If checked, Order Number displays in Employees and Jobs and Data Entry by Job<ul><li>In Employees and Jobs, Order Number displays for existing Jobs and it may be copied or a new one be entered for a new job</li><li>In Data Entry by Job, Order Number displays for informational purposes</li></ul></li><li><strong>Check for call record on Salary Timecard Generator: </strong>If checked, Salary Timecard Generator ensures employee has call records for the pay cycle before generating a timecard for that employee</li><li><strong>Salary Timecard Generator Daily Standard Hours multiplier: </strong>Enter the number that the Daily Standard Hours should be multiplied by for salary timecards when running the Salary Timecard Generator</li><li><strong>Display Legacy Timecard Reports: </strong>If checked, \"Timecards by Job\" and \"Timecards by Employee\" are activated on Manager Dashboard &gt;  Timecards</li></ul>"
+  }
+ ]
+}

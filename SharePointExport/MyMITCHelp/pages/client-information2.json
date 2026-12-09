@@ -1,0 +1,19 @@
+{
+ "slug": "client-information2",
+ "title": "Client Information",
+ "source": "client-information2.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gsdauths.png",
+   "alt": "gsdauths",
+   "width": 704,
+   "height": 72,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/authorizations-gsd.aspx\">Authorizations</a></li></ul>"
+  }
+ ]
+}

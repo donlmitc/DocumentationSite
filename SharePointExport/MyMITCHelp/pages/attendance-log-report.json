@@ -1,0 +1,239 @@
+{
+ "slug": "attendance-log-report",
+ "title": "Attendance Log Report",
+ "source": "attendance-log-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p>Use to review and <a href=\"{{PAGEBASE}}/attendance-log-report.aspx\">complete Consumer Attendance Check</a> (approval) of attendance records sorted by Job</p><ul><li>Highlights records with missing clock-in or out</li><li>Sorts by: Date, Clock-in time</li><li>Includes:<ul><li>Job code</li><li>Total hours</li><li>Budgeted hours</li><li>Variance (Total Hours - Budgeted Hours)</li><li>Date</li><li>Employee</li><li>Activity</li><li>Clock-in time<ul><li>***** = Missing clock-in</li></ul></li><li>Clock-out time<ul><li>***** = Missing clock-out</li></ul></li><li>Caller ID<ul><li>(***)***-**** = missing or invalid Caller ID</li><li>Web = clock-in/out using Web Clock<ul><li>Use __ to view GPS information</li></ul></li></ul></li><li><a href=\"{{PAGEBASE}}/attendance-log-report.aspx\">Consumer Attendance Check selection options</a> (<a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/consumer-view-attendance-check.html\">Consumer Attendance Check</a> documentation)</li><li>Consumer check (approval) status <strong>[managercheckheader]</strong> (If turned on in Companies Admin &gt;  Consumer View)</li><li>Checked (Approved) =</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mancheckstatus.jpg",
+   "alt": "mancheckstatus",
+   "width": 94,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Not Checked (Unapproved) =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 87,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Review =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "toreviewstatus.jpg",
+   "alt": "toreviewstatus",
+   "width": 87,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Rejected =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manrejstatus.jpg",
+   "alt": "manrejstatus",
+   "width": 88,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Checked (Approved) and locked =</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkedlocked.jpg",
+   "alt": "checkedlocked",
+   "width": 90,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Checked (approved) records become locked when timecards are created<ul><li>Locked checked records status cannot be changed</li></ul></li></ul><p><em>*Note: Records of </em></p>"
+  },
+  {
+   "type": "image",
+   "file": "manrejstatus.jpg",
+   "alt": "manrejstatus",
+   "width": 88,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>status are automatically excluded during the Time and Attendance Import (timecards are not created)</p><h3> </h3><h3>Running the Report</h3><ul><li>Enter date range and select filters</li></ul><h3><strong>[consumerviewattendancefilter]</strong></h3><ul><li>Use &lt; &gt; to advance date range forward and backwards by pay cycle dates</li><li><strong>Unchecked Only: </strong>If selected, will only display attendance records without a status for all attendance check methods turned on</li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 76,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 74,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "consumerattendancelog.jpg",
+   "alt": "consumerattendancelog",
+   "width": 528,
+   "height": 491,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Completing Consumer Attendance Check</p><ul><li>Consumer check (approval) status selections <strong>[managercheckheader]</strong>  (<a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/consumer-view-attendance-check.html\">Consumer Attendance Check</a> documentation)<ul><li>Must be turned on in <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Companies Admin &gt;  Consumer </a>View</li><li>Only attendance record pairs can be checked<ul><li>Select <strong>[mancheckto]</strong>to Checked (approved) attendance record pair</li><li>Do not select a status to leave record unchecked (unapproved)</li><li>Select <strong>[manreviewto]</strong> to apply Review status to attendance record pair</li><li>Select <strong>[manrejto]</strong> to apply Rejected status to attendance record pair</li><li>Reselect current status to clear status</li></ul></li><li>Select</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkall.jpg",
+   "alt": "checkall",
+   "width": 87,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to check (approve) all attendance record pairs of the subgroup of records</p><ul><li>Records with missing clock ins \\ outs are highlighted yellow and do not have</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 65,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>because only attendance record pairs can be checked</p><ul><li>If an attendance request is made for an existing attendance record pair, once the attendance request is approved the attendance check statuses (employee, manager, consumer) is removed<ul><li>Exception: If the user (manager) who entered the attendance request if the user who originally checked the original attendance records the records do not need to be rechecked</li></ul></li></ul><p><strong>Completing Consumer Attendance Check After Timecards Are Created</strong></p><ul><li>Attendance record pairs that do not have an assigned status may only be changed to</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 87,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(not checked \\ blank) or</p>"
+  },
+  {
+   "type": "image",
+   "file": "mancheckstatus.jpg",
+   "alt": "mancheckstatus",
+   "width": 94,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(Checked (approved)) statuses</p><ul><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkedlocked.jpg",
+   "alt": "checkedlocked",
+   "width": 90,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(Locked Checked) records status cannot be changed</p><ul><li>Checked (approved) records become locked when timecards are created</li><li><strong>Note: </strong>Managers and myMITC Admins use<a href=\"{{PAGEBASE}}/time_and_attendance.aspx\"> Attendance Log by Job</a> to verify attendance records have been approved by consumers with the Unchecked filter</li></ul><p>Activity Documentation users may use the Individual Service Documentation (ISD) <a href=\"{{PAGEBASE}}/individual_service.aspx\">Documentation Record - Individual Detail Report</a> to verify attendance records have been approved by consumers</p><ul><li><em>*Note: Records of </em></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manrejstatus.jpg",
+   "alt": "manrejstatus",
+   "width": 88,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>status are automatically excluded during the Time and Attendance Import (timecards are not created)</p>"
+  }
+ ]
+}

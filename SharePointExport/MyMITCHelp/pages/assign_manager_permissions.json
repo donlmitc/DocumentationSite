@@ -1,0 +1,67 @@
+{
+ "slug": "assign_manager_permissions",
+ "title": "Assign Manager Permissions",
+ "source": "assign_manager_permissions.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p><strong>Assign Managers in MITC</strong></p><ul><li>Manager Settings in MITC help determine which employees or jobs managers access on myMITC<ol><li>First Create New Managers</li></ol></li><li>MITC RS2 &gt;Time and Attendance\\Control File\\Managers</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mitcmanagers.jpg",
+   "alt": "MITCManagers",
+   "width": 625,
+   "height": 299,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Set up managers as either the Manager’s name or Title</li><li>Each level of management will need a manager profile<ol><li>Next Assign Managers to the Employee or Job</li></ol></li><li>When assigning employees or jobs to managers think about which manager will be responsible for approving requests- the employee manager or the job manager</li><li>Assign manager to specific employees to view all attendance records for those employees regardless of job worked</li><li>Assign manager to specific jobs to view all attendance records for those jobs regardless of which employees worked</li><li>A combination can be used to assign direct managers and indirect managers</li></ul><h3>Assign Manager to Employees</h3>"
+  },
+  {
+   "type": "image",
+   "file": "mitcemp1.jpg",
+   "alt": "MITCEmp1",
+   "width": 483,
+   "height": 312,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select manager assigned to employee</li></ul><h3>Assign Manager to Jobs</h3>"
+  },
+  {
+   "type": "image",
+   "file": "mitcjobs1.jpg",
+   "alt": "MITCJobs1",
+   "width": 478,
+   "height": 307,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select manager assigned to job</li></ul><h2>3. Next Assign Manager Access in MyMITC</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_managerex.jpg",
+   "alt": "SA_ManagerEx",
+   "width": 570,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "sa_managerempex.jpg",
+   "alt": "SA_ManagerEmpEx",
+   "width": 675,
+   "height": 278,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>o Assign a manager to view Employees in a company by using “Company|100,101,102”</p>"
+  }
+ ]
+}

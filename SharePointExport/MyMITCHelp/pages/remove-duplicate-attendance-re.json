@@ -1,0 +1,19 @@
+{
+ "slug": "remove-duplicate-attendance-re",
+ "title": "Remove Duplicate Attendance Records",
+ "source": "remove-duplicate-attendance-re.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to remove duplicate call records</li><li>Select \"Remove Duplicate Calls\"<ul><li>Directs user to screen to report duplicates found</li><li>Must have same date, time, Job Pin and Employee PIN</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "removedupcalls.jpg",
+   "alt": "RemoveDupCalls",
+   "width": 298,
+   "height": 126,
+   "caption": ""
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "slug": "fvv-fob-admin",
+ "title": "FVV Fob Admin",
+ "source": "fvv-fob-admin.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to set up / enter Fob information into myMITC to be used when entering <a href=\"{{PAGEBASE}}/timesheet.aspx\">attendance requests</a><ul><li>Fobs are used when entering attendance requests when internet service is not available and/or the user cannot be at the Job / Client location to clock-in/out</li></ul></li><li>Companies Admin &gt;  Attendance Records &gt;  \"Activity Tracking\" setting must be set to Yes to use FVV</li><li>Must have EVVFVV.dll file installed to display</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "fvvfobadmin1.png",
+   "alt": "fvvfobadmin1",
+   "width": 998,
+   "height": 382,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Includes: </strong></p><ul><li>Active setting / indicator</li><li>Fob Serial Number</li><li>Job / Client Code and description</li><li>First Use Date and Time</li><li>Last Use Date and Time</li><li>Test Section</li></ul><h4>Fob Rules</h4><ol><li>Only one fob may be active for the same Job or same Fob ID<ol><li>If a fob is active it cannot share a serial number of another active fob (see <a href=\"{{PAGEBASE}}/fvv-fob-admin.aspx\">Adding a New Record</a>)</li><li>If a fob has been used it's secret cannot be changed (see <a href=\"{{PAGEBASE}}/fvv-fob-admin.aspx\">Adding a New Record</a>)</li></ol></li></ol><h4>Viewing Fob Information &amp; Activating a Fob</h4><p><strong>All Fobs without a Job Assignment</strong></p><p>1.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "list1.png",
+   "alt": "List1",
+   "width": 50,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.All Fobs without an assigned Job display<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fobsassignment.jpg",
+   "alt": "fobsassignment",
+   "width": 354,
+   "height": 185,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>By Job </strong></p><ol><li>Use <strong>[SearchIcon]</strong> to search for a job or use to type to search</li></ol><p>2.Select the job <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobselect.png",
+   "alt": "fvvjobselect",
+   "width": 194,
+   "height": 243,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Job selected displays <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobselected.png",
+   "alt": "fvvjobselected",
+   "width": 215,
+   "height": 46,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "list1.png",
+   "alt": "List1",
+   "width": 50,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5.Fob(s) assigned to selected job display <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvlistbyjob.png",
+   "alt": "fvvlistbyjob",
+   "width": 563,
+   "height": 180,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the \"Active\" check box for a fob if needed<ol><li>Reminder: A fob may only be active for one Job at a time and a job may only have one active fob at a time</li></ol></li></ol><p><strong>By Fob ID</strong></p><p>2.Enter Serial Number <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvventerserial.png",
+   "alt": "fvventerserial",
+   "width": 266,
+   "height": 52,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "list1.png",
+   "alt": "List1",
+   "width": 50,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4.Fob(s) assigned to entered serial number display <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvlistbyserial.png",
+   "alt": "fvvlistbyserial",
+   "width": 554,
+   "height": 176,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the \"Active\" check box for a fob if needed<ol><li>Reminder: A fob may only be active for one Job at a time and a job may only have one active fob at a time</li></ol></li></ol><p><strong>By Job and Fob ID</strong></p><ol><li>Use <strong>[SearchIcon]</strong> to search for a job or use to type to search</li></ol><p>2.Select the job <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobselect.png",
+   "alt": "fvvjobselect",
+   "width": 194,
+   "height": 243,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Job selected displays <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobselected.png",
+   "alt": "fvvjobselected",
+   "width": 269,
+   "height": 58,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6.Enter Serial Number <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobandserial.png",
+   "alt": "fvvjobandserial",
+   "width": 265,
+   "height": 58,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>7.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "list1.png",
+   "alt": "List1",
+   "width": 50,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>8.The fob assigned displays<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobandseriallist.png",
+   "alt": "fvvjobandseriallist",
+   "width": 562,
+   "height": 155,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the \"Active\" check box if needed<ol><li>Reminder: A fob may only be active for one job at a time and a job may only have one active fob at a time</li></ol></li></ol><h4> </h4><h4>Adding a New Record &amp; Activating a Fob</h4><ul><li>Use to enter one fob record at a time (the Fob's Secret must be in base64. Contact <a href=\"https://tracker.phaseware.com/MITC/Main.aspx?rurl=\">MITC</a> for assistance adding individual records where the Secret is in base32)<ul><li>If a XML Container file is available that may be used to import the fob information instead (See <a href=\"{{PAGEBASE}}/fvv-fob-admin.aspx\">Import Fob Information</a>) **Recommended**</li></ul></li></ul><p>1.Select <strong>[plus4]</strong> to add a record<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvadd.png",
+   "alt": "fvvadd",
+   "width": 664,
+   "height": 169,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Enter Manufacturer description (up to 50 characters) <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvmanadd.png",
+   "alt": "fvvmanadd",
+   "width": 210,
+   "height": 108,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Enter Serial Number (up to 50 characters)<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvserialnumberadd.png",
+   "alt": "fvvserialnumberadd",
+   "width": 214,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4.Use <strong>[SearchIcon]</strong> to search for a job or use to type to search<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobadd.png",
+   "alt": "fvvjobadd",
+   "width": 215,
+   "height": 102,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5.Select Type <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvselectype.png",
+   "alt": "fvvselectype",
+   "width": 211,
+   "height": 135,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>30 sec, Sha1<ol><li>30 sec, Sha256<ol><li>60 sec, Sha1</li><li>60 sec, Sha256</li></ol></li></ol></li></ol><p>6.Enter secret (up to 30 characters) <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvaddsecret.png",
+   "alt": "fvvaddsecret",
+   "width": 204,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[save4]</strong> to save<ol><li>The service monitor displays while information is saving</li></ol></li></ol><p>a.If there is an issue with saving the service monitor will display the cause <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "servicemonitor.png",
+   "alt": "servicemonitor",
+   "width": 87,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>9.After saving, page is redirected to FVV Fod Admin <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvfobadmin2.png",
+   "alt": "fvvfobadmin2",
+   "width": 316,
+   "height": 173,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>10.Search for added Fob using the serial number <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "serialsearch.png",
+   "alt": "serialsearch",
+   "width": 431,
+   "height": 103,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Set added Fob to active by selecting the corresponding \"Active\"  check box if needed</li></ol><p>a.Reminder: A fob may only be active for one job at a time and a job may only have one active fob at a time<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "activatingnewfob.png",
+   "alt": "activatingnewfob",
+   "width": 431,
+   "height": 106,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Import Fob Information</h4><ul><li>Use to import / add fob information for multiple fobs at once (Fob's Secret may be in base32 or base64)<ol><li>Open the XML key container file provided (pskc plain text format)</li><li>Select <strong>[fvvimport]</strong></li></ol></li></ul><p>3.Copy and Paste the text from the XML file into the text import area<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvimport2.png",
+   "alt": "fvvimport2",
+   "width": 384,
+   "height": 192,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[save4]</strong> to import<ol><li>The service monitor displays while information is saving</li></ol></li></ol><p>a.If there is an issue with saving the service monitor will display the cause <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "servicemonitor.png",
+   "alt": "servicemonitor",
+   "width": 87,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>6.When file imports successfully the service monitor displays the fobs' serial numbers that imported <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "importfvvsuccess.jpg",
+   "alt": "importfvvsuccess",
+   "width": 268,
+   "height": 205,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[blueback]</strong>to go back to FVV Admin</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "fvvfobadmin2.png",
+   "alt": "fvvfobadmin2",
+   "width": 316,
+   "height": 173,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>8.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "list1.png",
+   "alt": "List1",
+   "width": 64,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view all imported fob records</p>"
+  },
+  {
+   "type": "image",
+   "file": "fobsassignment.jpg",
+   "alt": "fobsassignment",
+   "width": 354,
+   "height": 185,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Edit a Record</h4><p>1.Search for a fob by job and/or serial number <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobsearch.png",
+   "alt": "fvvjobsearch",
+   "width": 737,
+   "height": 219,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[Edit_White]</strong> for the corresponding record<ol><li>Edit and/or add the fields</li></ol></li></ol><p>a.Reminder: The secret may not be edited if the fob has been used <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "fvvedit.png",
+   "alt": "fvvedit",
+   "width": 233,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[save4]</strong> to save<ol><li>The service monitor displays while information is saving</li></ol></li></ol><p>a.If there is an issue with saving the service monitor will display the cause <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "servicemonitor.png",
+   "alt": "servicemonitor",
+   "width": 87,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>After saving, the page redirects to FVV Fob Admin to the last search applied</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobsearch.png",
+   "alt": "fvvjobsearch",
+   "width": 424,
+   "height": 126,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Testing a Fob</h4><ol><li>Search for the fob by job and/or serial number</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "fvvjobsearch.png",
+   "alt": "fvvjobsearch",
+   "width": 737,
+   "height": 219,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Use the fob to get the current FVV number</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "fobfvv.png",
+   "alt": "fobfvv",
+   "width": 181,
+   "height": 84,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Enter the FVV number into the \"Test\" for the fob</li></ol><p>a.While the FVV number is processing the number is highlighted in yellow<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "pendingfobtest.png",
+   "alt": "pendingfobtest",
+   "width": 738,
+   "height": 218,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>b.After the FVV number has passed testing it is highlighted in green with the corresponding time<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "savedfobtest.png",
+   "alt": "savedfobtest",
+   "width": 737,
+   "height": 232,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>c.If a FVV number is highlighted in red typically the FVV number is Invalid or the fob is missing a secret<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "invalidfvvtest.png",
+   "alt": "invalidfvvtest",
+   "width": 738,
+   "height": 231,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>If a FVV number is highlighted in red with \"Invalid length for a Base-64 char array\" the secret for the fob record is incorrect</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "fvvsecretwrong.jpg",
+   "alt": "fvvsecretwrong",
+   "width": 737,
+   "height": 301,
+   "caption": ""
+  }
+ ]
+}

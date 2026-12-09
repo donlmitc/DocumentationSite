@@ -1,0 +1,203 @@
+{
+ "slug": "new_daily_report",
+ "title": "Daily Dashboard",
+ "source": "new_daily_report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Displays attendance &amp; timecard records for pay periods open for editing</li><li>View summary or details</li><li>Sorts by: Employee, Job, date</li></ul><h2>Administrative Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_settings.jpg",
+   "alt": "NDR_Settings",
+   "width": 183,
+   "height": 228,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show CID Exceptions:</strong> If checked, highlights caller ID fields with invalid caller ID in red<ul><li>Attendance records captured with Biometric Readers &gt;  Reader Machine numbers automatically display valid for all Job Pins</li></ul></li></ul><h3>Additional Source ID Information Recorded:</h3><ul><li>Accepted Source ID from Phone: Displays phone number</li><li>Blocked Source ID from Phone: Displays (999)999-9999 or (000)000-0000 depedning on how phone company displays blocked caller-id</li><li>Web edit: Displays (888)888-8888</li><li>Web Clock Displays :1 or IP Address</li><li>Additional Source ID information when using Geofencing:</li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking</p><ul><li><strong>Show OT Early Warning: </strong>If checked flags employees who are 'at risk' for overtime</li><li><strong>Show Late Arrival Warning: </strong>If checked flags employees who have late arrivals</li><li><strong>Regular Pay Types: </strong>Enter pay type code for pay types to be included in \"Regular\" total</li><li><strong>Other Pay Types: </strong>Enter pay type code for pay types to be included in \"Other\" total<ul><li>Defaults to S,V,H,P pay types<ul><li>Includes pending and approved PTO requests</li></ul></li></ul></li><li><strong>Summary Days: </strong>If number entered, displays the last NN days each employee worked in summary view</li></ul><h2>Employee &amp; Job Filters</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_filters.jpg",
+   "alt": "NDR_Filters",
+   "width": 643,
+   "height": 214,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Pay Cycle to view only employees in selected pay cycle</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_paycycle.jpg",
+   "alt": "NDR_PayCycle",
+   "width": 146,
+   "height": 130,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employees to include or exclude</li><li>Select jobs to include or exclude</li></ul><h3>Example Report</h3><h3><strong>[dashboardfilter]</strong></h3><h3> </h3><h2>Icons</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_glblicons.jpg",
+   "alt": "NDR_GlblIcons",
+   "width": 892,
+   "height": 57,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>[numofmissingrecords]</strong>= Number of records with a missing clock-in or out</p><p><strong>[numofpendingpto]</strong> = Number of pending PTO Requests</p><p><strong>[numoflatearrival]</strong>= Number of records with a late arrival</p><p><strong>[numofinvalidcid]</strong>= Number of records with invalid Source ID</p><p><strong>[globeb]</strong> = View only employees with records where location services are disabled or declined</p><p><strong>[glober]</strong>= View only employees with records where the GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= View only employees with records where GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= Percentage of records with valid GPS coordinates</p><p><strong>[numatriskot]</strong> = Number of employees \"at-risk\" for overtime</p><h3>Use Icons as Employee Filter</h3><ul><li>When icon selected filters employees and automatically displays all records for those employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_missingatten.jpg",
+   "alt": "Filtered to view only employees with missing attendance records",
+   "width": 700,
+   "height": 342,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Filtered to view only employees with missing attendance records</p><ul><li>Icon used to filter highlighted for easy reminder</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_highlightedicon.jpg",
+   "alt": "NDR_HighlightedIcon",
+   "width": 524,
+   "height": 61,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select highlighted icon to remove filter</li></ul><h4>Icon Filters</h4><p><strong>[numofmissingrecords]</strong> = View only employees with a missing clock-in or out</p><p><strong>[numofpendingpto]</strong> = View only employees with PTO Requests</p><p><strong>[numoflatearrival]</strong>= View only employees with a late arrival</p><p><strong>[numofinvalidcid]</strong> = View only employees with invalid Source ID</p><p><strong>[globeb]</strong> = View only employees with records where location services are disabled or declined</p><p><strong>[glober]</strong>= View only employees with records where the GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= View only employees with records where GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= Percentage of records with valid GPS coordinates</p><p><strong>[numatriskot]</strong> = View only employees with records who are \"at-risk\" for overtime</p><h3>Employee Icons</h3><ul><li>Select icons next to individual employees perform a task</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_sumempicons.jpg",
+   "alt": "NDR_SumEmpIcons",
+   "width": 710,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Icon Functionality</h4><p><strong>[gototimesheet1]</strong> = Go to employee's timesheet</p><p><strong>[gototimesheet2]</strong> = Go to employee's timesheet</p><p><strong>[gotoptorequest]</strong> = Go to employee's PTO request</p><p><strong>[numoflatearrival]</strong> = No Action</p><p><strong>[noaction1]</strong> = No Action</p><p><strong>[globeb]</strong> = No Action</p><p><strong>[glober]</strong> = View a map with locations marked for all recent clock ins \\ outs with invalid GPS for the job</p><p><strong>[globeo]</strong> = View a map with locations marked for all recent clock ins \\ outs where GPS coordinates are assigned to a job other than the job the employee selected</p><p><strong>[globe]</strong> = View a map with locations marked for all recent clock ins \\ outs with valid GPS coordinates</p><p><strong>[otearl]</strong> = View employee's OT Early Warning Report record</p><h2>Summary View</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_sumempicons.jpg",
+   "alt": "NDR_SumEmpIcons",
+   "width": 710,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays summary information for each employee assigned to manager</li><li>Employee highlighted in green indicates employee is currently clocked in</li><li>Icons indicate number of records that may need attention</li><li>If \"Summary Days\" enabled, displays details for last NN days worked<ul><li>Includes:  Date, Job Code, Location, Time in, Time out</li><li>Sorts newest record to oldest</li><li>2 days recommended</li></ul></li></ul><h2>Details View</h2><ul><li>Use to view individual records for an employee</li><li>Displays records one week at a time</li><li>Sorts records by Job, Date (oldest to newest)</li><li>Includes:<ul><li>Job PIN</li><li>Activity</li><li>Clock-in date</li><li>Time in</li><li>Clock-In CID</li><li>Clock-out date</li><li>Time out</li><li>Clock-out CID</li><li>Total hours &amp; minutes from</li><li>Captured location for each call record</li><li>Camera icon indicating which call records have a photo attached</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_detailedview.jpg",
+   "alt": "NDR_DetailedView",
+   "width": 698,
+   "height": 343,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Filter by icon or select <strong>[OpenArrow]</strong> to view details</li><li>Green record indicates attendance record has been turned into a timecard and cannot be edited</li><li>White record indicates attendance record that can be edited</li><li>Blue record indicates record is part of current pay cycle</li><li>Edit records directly from the screen<ul><li>Edit time in and/or time out</li><li>Displays attendance request screen</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ndr_edit2.png",
+   "alt": "NDR_Edit2",
+   "width": 261,
+   "height": 336,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Automatically approves request when submitted<ul><li><strong>Note: </strong>Managers can submit attendance requests for themselves from the Daily Report, but they still need to be approved by another party</li></ul></li><li>Select <strong>[cameraicon]</strong>   to view photo(s) attached to call record</li><li>Select <strong>[globe]</strong> , <strong>[globeo]</strong>, or <strong>[glober]</strong> to view additional map information on GPS captured for the attendance record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gpsmapex.png",
+   "alt": "gpsmapex",
+   "width": 251,
+   "height": 245,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Radius from corresponding Physical Location<ul><li>Address from corresponding Physical Location<ul><li>Radius and Address will not display for <strong>[glober]</strong> records, because the GPS captured is invalid (does not match any Physical Locations)</li></ul></li></ul></li><li><strong>[yellowh]</strong> indicates clock-in or out has a request history; select it to view the request history for that record</li></ul><p><strong>Totals</strong><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "dailyreporttotals.jpg",
+   "alt": "dailyreporttotals",
+   "width": 470,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><u>Regular</u> = Attendance Records + Regular Timecard hours by default<ul><li>Includes any other pay types entered in \"Regular\" in administrative settings</li><li><strong>Note: </strong>\"Regular\" total may be slightly different than individual record totals when combined due to rounding<ul><li>Only occurs if attendance records turned into timecards in the middle of the pay period</li></ul></li></ul></li><li><u>Other</u> = Pending and Approved PTO Requests<ul><li>Pay Types included are listed in Admin Settings &gt;  <a href=\"{{PAGEBASE}}/new_daily_report.aspx\">Other Pay Types</a></li></ul></li></ul><p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "otherlink.jpg",
+   "alt": "otherlink",
+   "width": 61,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view Weekly PTO Hour Breakdown for the employee <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyptobreakdown.jpg",
+   "alt": "weeklyptobreakdown",
+   "width": 580,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes the following PTO request information:<ul><li>Request Status<ul><li>Work Date</li><li>Request Hours (Pending Approved PTO Deletion Requests display as a Pending negative hours request)</li><li>Pay Type</li><li>Work Code</li><li>Job Code - Job Description</li><li>Employee Note (Select <strong>[weeklyptodropdown]</strong> to view)</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyptoemployeenoteex.jpg",
+   "alt": "Example 1 Employee Note",
+   "width": 576,
+   "height": 81,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Example 1 Employee Note</p><ul><li>Manager Note (Select <strong>[weeklyptodropdown]</strong> to view)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyptoemployemnoteex.jpg",
+   "alt": "Example 2 Employee Note and Manager Note",
+   "width": 552,
+   "height": 127,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Example 2 Employee Note and Manager Note</p><ul><li><u>Total</u> = Regular + Other</li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "jobs3",
+ "title": "Jobs",
+ "source": "jobs3.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Read-only Admin &gt; Manager view that shows individual <a href=\"{{PAGEBASE}}/jobs.aspx\">Job settings</a><ul><li>Exception: Ability to reset \"Prevent clock-in if Job/Client Weekly Budget Exceeded\" check box and Number of Employees currently clocked-in from myMITC under \"Job Pins\"</li></ul></li><li>Manager and Admin level access can view the Admin section</li><li>Only shows jobs manager or admin is assigned</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobs.jpg",
+   "alt": "Jobs",
+   "width": 430,
+   "height": 322,
+   "caption": ""
+  }
+ ]
+}

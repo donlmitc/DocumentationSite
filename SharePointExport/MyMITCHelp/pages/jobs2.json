@@ -1,0 +1,211 @@
+{
+ "slug": "jobs2",
+ "title": "Jobs",
+ "source": "jobs2.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "jobsex.png",
+   "alt": "JobsEx",
+   "width": 428,
+   "height": 324,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Read-only Admin \\ Manager view that shows individual Job settings<ul><li>Exception: Ability to reset \"Prevent clock-in if Job/Client Weekly Budget Exceeded\" check box and Number of Employees currently clocked-in from myMITC under \"Job Pins\"</li></ul></li><li>Manager and Admin level access can view the Admin section</li><li>Only shows jobs manager or admin is assigned in <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Staff Admin </a></li></ul><p><strong>Header</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "adminjobsheader.jpg",
+   "alt": "AdminJobsHeader",
+   "width": 427,
+   "height": 148,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Data from MITC RS2 &gt;Jobs\\Budgets<ul><li>Address 1</li><li>Address 2</li><li>City</li><li>State</li><li>Zip</li><li>Job Code</li><li>Job Location Description</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mitcjobsbudget.jpg",
+   "alt": "MITCJobsBudget",
+   "width": 479,
+   "height": 308,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>General</h3>"
+  },
+  {
+   "type": "image",
+   "file": "jobsmymitcgen.jpg",
+   "alt": "jobsmymitcgen",
+   "width": 403,
+   "height": 316,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Data from MITC RS2 &gt;Jobs\\Budgets<ul><li>Division</li><li>Manager</li><li>Directions</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobsbudgets3.jpg",
+   "alt": "jobsbudgets3",
+   "width": 587,
+   "height": 373,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Data from MITC RS2 &gt;Jobs\\General<ul><li>Phone No</li><li>2nd Phone</li><li>Fax No</li><li>Email</li><li>Memo</li><li>Job Date</li><li>Gender</li><li>Region</li><li>Contract Start Date</li><li>Contract End Date</li><li>Medicaid</li><li>Tabs ID</li><li>Tabs Program</li><li>HCBS Waiver Enrolled</li><li>Self Directed</li><li>Facility or Community</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobsgeneral.jpg",
+   "alt": "jobsgeneral",
+   "width": 587,
+   "height": 374,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Budgets</h3>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_budget.jpg",
+   "alt": "Jobs_Budget",
+   "width": 397,
+   "height": 207,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Data from MITC RS2 &gt;Jobs\\Budgets<ul><li>Monday - Sunday Budget Hours</li><li>Monday - Sunday Payroll Budget</li><li>Monday - Sunday #Emps</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobsbudgets3.jpg",
+   "alt": "jobsbudgets3",
+   "width": 587,
+   "height": 373,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Job Statistics</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_stat.jpg",
+   "alt": "Jobs_Stat",
+   "width": 398,
+   "height": 280,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Data from MITC RS2 &gt;Jobs\\Job Statistics<ul><li>Contacts</li><li>Alarm Type</li><li>Deactivate Procedure</li><li>Alarm Code</li><li>Location of Key s</li><li>Janitors Closet In</li><li>Supplies Located In</li><li>Trash Placement</li><li>Set Out Sunday - Monday</li><li>Job Rules</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_mitcstats.jpg",
+   "alt": "Jobs_MITCStats",
+   "width": 589,
+   "height": 372,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Job Requirements</h3><ul><li>If Edit is turned on use <strong>[trainsearch]</strong> to assign a training and <strong>[xremovetrain]</strong> to remove a training.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_req.jpg",
+   "alt": "Jobs_Req",
+   "width": 397,
+   "height": 478,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Data from MITC RS2 &gt;Jobs\\Job Requirements</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_mitcreq.jpg",
+   "alt": "Jobs_MITCReq",
+   "width": 442,
+   "height": 285,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Job Pins</h3>"
+  },
+  {
+   "type": "image",
+   "file": "jobpins.jpg",
+   "alt": "Job Pins view with \"Allow Editing Attendance Block Out Dates\" turned on in Staff Admin for user",
+   "width": 396,
+   "height": 287,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Job Pins view with \"Allow Editing Attendance Block Out Dates\" turned on in Staff Admin for user</p><ul><li>Lists Job PINs associated with selected Job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobs_jobpin.jpg",
+   "alt": "Jobs_JobPIN",
+   "width": 566,
+   "height": 69,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Attendance Block Out Dates: </strong>Use to restrict users from clocking in during specific date range and days of the week<ul><li>Users can only edit attendance block out dates when granted access in <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/staff_admin.htm\">Staff Admin</a></li></ul></li><li>If not turned on Staff Admin Attendance Block Out dates will be view only</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobpinsnonedit.jpg",
+   "alt": "Example: Attendance Block Out Dates uneditable view",
+   "width": 329,
+   "height": 102,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Example: Attendance Block Out Dates uneditable view</p><ul><li>Will only show the last 10 non-current block-out dates<ul><li>Use with web clock and attendance requests<ul><li>If current date is a block out date job PIN will not show for selection in web clock, users timesheets, and Daily Report</li></ul></li><li>Create new record with <strong>[plusbutton]</strong><ul><li>Enter Start Date</li><li>Enter End Date</li><li>Enter Day of Week or All</li></ul></li><li>Save new records with <strong>[save]</strong></li><li>Pending records will be highlighted yellow<br></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pendingattendanceblockout.jpg",
+   "alt": "pendingattendanceblockout",
+   "width": 393,
+   "height": 71,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Saved records will turn green <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedattendanceblockoutdates.jpg",
+   "alt": "savedattendanceblockoutdates",
+   "width": 391,
+   "height": 70,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Delete a record with <strong>[delete2]</strong></li></ul>"
+  }
+ ]
+}

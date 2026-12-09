@@ -1,0 +1,19 @@
+{
+ "slug": "consumer_view_companies_admin_setting",
+ "title": "Consumer View",
+ "source": "consumer_view_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_cons.jpg",
+   "alt": "CA_Cons",
+   "width": 467,
+   "height": 99,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Consumer View: </strong>If checked, enables consumer view setting in Staff Admin</li><li><strong>Consumer approval</strong>: If checked, enables consumer view users to approve attendance records through Consumer View\\  Attendance Log<ul><li>Attendance records marked with status \"Rejected\" <em>automatically</em> do not import into timecards during Time and Attendance Import procedure in Payroll Preparation</li></ul></li><li><strong>Job Label</strong>: Enter replacement label for Job label for all consumer view pages</li></ul>"
+  }
+ ]
+}

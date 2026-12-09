@@ -1,0 +1,155 @@
+{
+ "slug": "consumerview",
+ "title": "Consumer View",
+ "source": "consumerview.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to give clients, guardians, or customers access to relevant reports on myMITC including:</li><li>Attendance Records</li><li>Check-In calls</li><li>Schedules</li><li>Timecards</li><li>Work Orders</li><li>Authorization Utilization (Individual Service)</li><li>Allow customers or clients to submit work order requests</li><li>View and Approve PTO Requests</li><li>View and Approve Expense Requests</li></ul><h2>MITC Set Up</h2><ul><li>Job = Client</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_jobs.jpg",
+   "alt": "CV_Jobs",
+   "width": 590,
+   "height": 375,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee = Staff members</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_empstaff.jpg",
+   "alt": "CV_EmpStaff",
+   "width": 589,
+   "height": 376,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Set up clients as employees in a separate pay cycle or company</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_empclient.jpg",
+   "alt": "CV_EmpClient",
+   "width": 587,
+   "height": 376,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>MyMITC Mobile Companies Admin Set up</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ca_cons.jpg",
+   "alt": "CA_Cons",
+   "width": 509,
+   "height": 108,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Include on Web: </strong>Use to add Client company to myMITC (if clients in separate company)</p><p><strong>Consumer View:</strong> If checked, Consumer View enabled</p><p><strong>Consumer Approval: </strong>If checked, consumers have the ability to approve timesheets in Attendance Log</p><ul><li>Note: Must enable in client company (if clients in separate company)</li></ul><p><strong>Job Label: </strong>Enter replacement label for Job label for all consumer view pages</p><h2>MyMITC Mobile Staff Admin Set up</h2><ul><li>Enable MyMITC Access in Staff Admin</li><li>Assign user a user name and password</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_mobileaccess.jpg",
+   "alt": "CV_MobileAccess",
+   "width": 562,
+   "height": 279,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Optionally disable employee (staff) options</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_empoptions.jpg",
+   "alt": "CV_EmpOptions",
+   "width": 414,
+   "height": 183,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enable Consumer View options<ul><li>Consumer view must be turned in Companies Admin for the user's company for Staff Admin settings to display</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "consumerviewstaffadmin.png",
+   "alt": "consumerviewstaffadmin",
+   "width": 560,
+   "height": 347,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Consumer View: </strong>Use to give consumers access to relevant information on myMITC<ul><li>If Consumer View user must access Consumer View for different companies the Consumer must exist as an employee in each company (with different log ins for each company)</li></ul></li><li>When given access, a Client Reports tab is used to access the reports that hold the relevant information</li><li><strong>Attendance Record Report: </strong>If checked, consumer can view Attendance Record Report</li><li><strong>Schedule Report: </strong>If checked, consumer can view Schedule Report</li><li><strong>Timecard Report: </strong>If checked, consumer can view Timecard Report</li><li><strong>Billing Reports:</strong> If checked, enables consumer view Utilization Report</li><li><strong>Check In Report:</strong> If checked, consumer can view Check In Report</li><li><strong>Schedule Calendar:</strong> If checked, consumer can view Schedule Calendar</li><li><strong>Work Orders:</strong> If checked, allows user to create work orders in consumer view and view work orders created in consumer view until it is completed</li><li><strong>Service Documentation Reports:</strong> If checked, Service Report (Individual Service Documentation (ISD) Detail Report) displays in Advanced Consumer View<ul><li>Must be used with Advanced Consumer permissions</li></ul></li><li><strong>Advanced Consumer:</strong> If checked, user has access to PTO Requests, Expenses Request Client Dashboard notifications and Daily Report in Consumer view<ul><li>User will only be able to view\\ approve records through Consumer View for the Jobs assigned</li><li>Consumer Manager also needs Consumer View checked</li><li>Requires separate license</li></ul></li><li><strong>Manager ID: </strong>Lists Manager IDs for user to view Jobs with corresponding Manager IDs in MITC RS2</li><li><strong>Jobs: </strong>Lists jobs Consumer can view<ul><li><strong>Note: </strong>Job codes are case sensitive</li><li><strong>Note: </strong>Supports cross company  permissions</li></ul></li><li>Enables Consumer View User to view jobs from another company</li><li>Enter: Company|Job<ul><li>For multiple jobs, separate each job with \",\"</li><li>For multiple companies, separate each company with \"|\"</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_crosscompperm1.jpg",
+   "alt": "CV_CrossCompPerm1",
+   "width": 392,
+   "height": 99,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Jobs permissions with one job</p>"
+  },
+  {
+   "type": "image",
+   "file": "cv_crosscompperm2.jpg",
+   "alt": "CV_CrossCompPerm2",
+   "width": 422,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Jobs permissions with two  jobs</p><h2>Logging in to Consumer View</h2><ul><li>Enter user name and password</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_login.jpg",
+   "alt": "CV_Login",
+   "width": 281,
+   "height": 249,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays \"Client Reports\" screen</li></ul><p><strong>Client Dashboard: Advanced Consumer unchecked in Staff Admin</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "clientdashboardnoconman.jpg",
+   "alt": "Dashboard notifications and the Daily Report are not included",
+   "width": 529,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Dashboard notifications and the Daily Report are not included</p><p><strong>Client Dashboard: Advanced Consumer Manager &amp; Service Documentation Reports checked in Staff Admin</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "clientdashboardconsumermanager.jpg",
+   "alt": "Includes PTO Requests and Expense Request Dashboard notifications, Daily Report, and Service Report",
+   "width": 508,
+   "height": 255,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Includes PTO Requests and Expense Request Dashboard notifications, Daily Report, and Service Report</p><h2>Client Dashboard</h2><ul><li><a href=\"{{PAGEBASE}}/attendance-log-report.aspx\">Attendance Log Report</a></li><li><a href=\"{{PAGEBASE}}/check-in-report.aspx\">Check In Report</a></li><li><a href=\"{{PAGEBASE}}/timecard-report.aspx\">Timecard Report</a></li><li><a href=\"{{PAGEBASE}}/schedules-consumer-view.aspx\">Schedule Report</a></li><li><a href=\"{{PAGEBASE}}/schedule-calendar.aspx\">Schedule Calendar</a></li><li><a href=\"{{PAGEBASE}}/utilization-report2.aspx\">Utilization Report</a></li><li><a href=\"{{PAGEBASE}}/work-orders-consumer-view.aspx\">Work Orders</a></li></ul><h2>Advanced Consumer Manager Exclusive Features</h2><ul><li><a href=\"{{PAGEBASE}}/pto-requests-consumer-view.aspx\">PTO Requests</a></li><li><a href=\"{{PAGEBASE}}/expense-requests-consumer-view.aspx\">Expense Requests</a></li><li><a href=\"{{PAGEBASE}}/daily-report.aspx\">Daily Report</a></li><li><a href=\"{{PAGEBASE}}/service-report.aspx\">Service Report</a></li></ul><h3> </h3>"
+  }
+ ]
+}

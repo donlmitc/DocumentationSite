@@ -1,0 +1,103 @@
+{
+ "slug": "equipment_tracking",
+ "title": "Equipment Tracking",
+ "source": "equipment_tracking.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "equipmenttrackingmenu.jpg",
+   "alt": "EquipmentTrackingMenu",
+   "width": 524,
+   "height": 223,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>RS2 Set Up</h2>"
+  },
+  {
+   "type": "image",
+   "file": "etmenut.jpg",
+   "alt": "ETMenut",
+   "width": 168,
+   "height": 114,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Equipment Types</h3>"
+  },
+  {
+   "type": "image",
+   "file": "etequiptype.jpg",
+   "alt": "ETEquipType",
+   "width": 497,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter 3 character code</li><li>Enter description</li><li>Use \"Service Procedure\" memo field to enter further notes</li></ul><h3>Manufacturers</h3><h3><strong>[ETManufacturer]</strong></h3><h3> </h3><ul><li>Enter manufacturer code</li><li>Enter manufacturer name</li><li>Enter contact person</li><li>Enter phone #</li><li>Enter fax #</li></ul><h3>Service Schedules</h3>"
+  },
+  {
+   "type": "image",
+   "file": "etservicesched.jpg",
+   "alt": "ETServiceSched",
+   "width": 395,
+   "height": 219,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter 3 character code</li><li>Enter description</li></ul><h3>Vendors</h3><h3><strong>[ETVendors]</strong></h3><ul><li>Enter Vendor code</li><li>Enter company name</li><li>Enter contact person</li><li>Enter phone number</li><li>Enter fax number</li><li>Enter terms</li><li>Use \"Vendor History\" memo to enter further details</li></ul><h2>Permissions</h2><h3>Work Order Admin</h3><ul><li>Create and edit equipment records assigned to all jobs</li><li>View Equipment Report for equipment assigned to all jobs</li><li>View Repair History for equipment assigned to all jobs</li><li>View Service History for equipment assigned to all jobs</li><li>Input inventory for equipment assigned to all jobs</li></ul><h3>Manager Access</h3><ul><li>Create and edit equipment records assigned to specified jobs</li><li>View Equipment Report for equipment assigned to specified jobs</li><li>View Repair History for equipment assigned to specified jobs</li><li>View Service History for equipment assigned to specified jobs</li><li>Input inventory for equipment assigned to specified jobs</li></ul><h3>Employee Access</h3><ul><li>Read only view of equipment record assigned to employee</li><li>View Equipment Report for equipment assigned to employee</li><li>View Repair History for equipment assigned to employee</li><li>View Service History for equipment assigned to employee</li></ul><h2>Notifications</h2>"
+  },
+  {
+   "type": "image",
+   "file": "equipmentnotifications.jpg",
+   "alt": "EquipmentNotifications",
+   "width": 494,
+   "height": 229,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Red = Overdue</li><li>Yellow = Upcoming services</li><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_overdue.jpg",
+   "alt": "WO_Overdue",
+   "width": 61,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Number of overdue services \\ inventory</p><ul><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pendingworkorders.jpg",
+   "alt": "PendingWorkOrders",
+   "width": 61,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Number of upcoming services \\ inventory</p><ul><li><strong>[UnaccountedIcon]</strong>= Number of unaccounted pieces of equipment</li></ul><h3>Service Due</h3><ul><li>Displays Equipment Report filtered to show equipment with upcoming or past due next service date</li><li>Sorted by Service Due Date</li></ul><h3><strong>[ServiceDue]</strong></h3><h3> </h3><p>Unaccounted</p><ul><li>Displays Equipment Report filtered to show equipment with \"unaccounted\" status</li><li>Sorted by Equipment ID</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "unaccounted.jpg",
+   "alt": "Unaccounted",
+   "width": 1000,
+   "height": 165,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Pending Inventory</h3><ul><li>Displays Equipment Report filtered to show equipment with \"pending inventory\" status</li><li>Sorted by Equipment ID</li></ul><h3><strong>[PendingInventory]</strong></h3><h2>Manager Dashboard</h2><ul><li><a href=\"{{PAGEBASE}}/equipment-tracking.aspx\">Equipment</a></li><li><a href=\"{{PAGEBASE}}/equipment-report.aspx\">Equipment Report</a></li><li><a href=\"{{PAGEBASE}}/repair-history.aspx\">Repair History</a></li><li><a href=\"{{PAGEBASE}}/service-history.aspx\">Service History</a></li><li><a href=\"{{PAGEBASE}}/inventory.aspx\">Inventory</a></li></ul><h4> </h4>"
+  }
+ ]
+}

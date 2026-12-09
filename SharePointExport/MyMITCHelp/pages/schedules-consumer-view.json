@@ -1,0 +1,43 @@
+{
+ "slug": "schedules-consumer-view",
+ "title": "Schedule Report",
+ "source": "schedules-consumer-view.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view jobs user (consumer) has permission to view</li><li>Includes:<ul><li>Employee</li><li>Job code</li><li>Location</li><li>Day of the Week</li><li>Date</li><li>Shift number</li><li>Time In</li><li>Time Out</li><li>Hours</li><li>Sales Type</li><li>Comment</li><li>Schedule Color</li></ul></li></ul><h4>Running the Report</h4><ol><li>Select date range, filters, and sort</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "cv_schedulefilter.jpg",
+   "alt": "CV_ScheduleFilter",
+   "width": 394,
+   "height": 233,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select \"Go\"</li></ol><p>3.</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Displays Report</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "cv_schedulereport.jpg",
+   "alt": "CV_ScheduleReport",
+   "width": 697,
+   "height": 290,
+   "caption": ""
+  }
+ ]
+}

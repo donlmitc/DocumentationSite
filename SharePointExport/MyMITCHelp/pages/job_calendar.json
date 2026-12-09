@@ -1,0 +1,115 @@
+{
+ "slug": "job_calendar",
+ "title": "Job Calendar",
+ "source": "job_calendar.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>Related Companies Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ca_disableempjobcal.jpg",
+   "alt": "CA_DisableEmpJobCal",
+   "width": 471,
+   "height": 480,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employees cannot view the Job Calendar: </strong>If checked, Job Calendars are disabled for employees from both the user menu AND the myCalendar page</li></ul><h2>Navigating Job Calendars</h2><ul><li>Monthly Job calendar displays all shifts for the selected Job for the selected month</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobcal5.jpg",
+   "alt": "JObcal5",
+   "width": 667,
+   "height": 673,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Job</li><li>Use &lt; &gt; to select prior or future months</li><li>Open shifts display as \"OPEN SHIFT\"</li><li>Shifts that cross over midnight display on day shift starts<ul><li>Create 2 schedules (one for each day) to place shift hours entirely on day when service is provided</li></ul></li><li>Color coded for easy viewing:<ul><li><strong>[JobCalendar_pink]</strong> = Days from previous/next month</li><li><strong>[Cal_Weekend]</strong> = Weekend</li><li><strong>[CurrentDayColor]</strong> = Current day</li></ul></li><li>Schedule color  or Sales Type (on the schedule) color display<ul><li>The job calendar prioritizes displaying the sales type color, then the schedule color<ul><li>If the schedule and sales type assigned to the schedule have two different assigned color the job calendar will display the sales type color</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobcal2.jpg",
+   "alt": "Jobcal2",
+   "width": 798,
+   "height": 455,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Managing Schedules</h2><h3>By Day</h3><ul><li>Select day in Job Calendar to view Job Schedules for only specified job &amp; day</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobcalday.jpg",
+   "alt": "jobcalday",
+   "width": 804,
+   "height": 264,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Automatically sets filter to selected date and job<ul><li>Use quotations around entered information for exact matches</li><li>Ex: Under the Select Jobs, Search \"CLIENT6\" would match to a Job with Job Code CLIENT6</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobcalendarday2.jpg",
+   "alt": "JobCalendarDay2",
+   "width": 876,
+   "height": 255,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Go\" to view schedules</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobschedulesbyday2.jpg",
+   "alt": "JobSchedulesbyDay2",
+   "width": 821,
+   "height": 350,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>By Employee</h3><ul><li>Select employee name to view Job Schedules for only specified employee &amp; day of shift(s)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobcalday.jpg",
+   "alt": "jobcalday",
+   "width": 804,
+   "height": 264,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Auto-filters to selected date and employee<ul><li>Use quotations around entered information for exact matches</li><li>Ex: Under the Select Employees, Search \"2000\" would match to an employee with Employee Code 2000</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobscheddateemp2.jpg",
+   "alt": "jobscheddateemp2",
+   "width": 876,
+   "height": 249,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Go\" to view schedules<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "scheddaye-p2.jpg",
+   "alt": "scheddaye,p2",
+   "width": 815,
+   "height": 295,
+   "caption": ""
+  }
+ ]
+}

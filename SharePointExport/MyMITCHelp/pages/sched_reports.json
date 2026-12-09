@@ -1,0 +1,323 @@
+{
+ "slug": "sched_reports",
+ "title": "Scheduling Reports",
+ "source": "sched_reports.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use reports to view schedule information</li><li>Compare schedules to actual attendance</li><li>Compare schedules to budgets</li></ul><h2>Weekly Schedules Report</h2><ul><li>Displays weekly schedules<ul><li>Run report up to 7 days at a time</li></ul></li><li>Sorts by Job</li><li>Includes:<ul><li>Job code</li><li>Job location</li><li>Manager</li><li>Employee code</li><li>Employee name</li><li>Employee title</li><li>Scheduled hours for week</li><li>Total daily scheduled hours for job</li><li>Total weekly scheduled hours for each employee</li></ul></li></ul><h3>Administrative Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyschedreportsettings.jpg",
+   "alt": "WeeklySchedReportSettings",
+   "width": 175,
+   "height": 150,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Hide Employee ID: </strong> If checked, employee ID does not display on report<ul><li><strong>Show Department instead of Title:</strong> If checked, displays department instead of title</li><li><strong>Group on shift:</strong> If checked, sorts by shift then employee</li></ul></li></ul><h4> </h4><h3>Running the Report</h3>"
+  },
+  {
+   "type": "image",
+   "file": "wsr_filter.jpg",
+   "alt": "WSR_Filter",
+   "width": 450,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range<ul><li>Select up to 7 days at a time</li></ul></li><li><strong>Job: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyschedulesreport.jpg",
+   "alt": "WeeklySchedulesReport",
+   "width": 889,
+   "height": 385,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Schedules vs. Attendance Report</h2><ul><li>Compares schedules to actual hours worked</li><li>Includes:<ul><li>Variance</li><li>Total Missed Punches</li><li>Total Errors</li><li>Employee ID</li><li>Employee name</li><li>Job code</li><li>Job Description (first 15 characters)</li><li>Date</li><li>Time in (Scheduled)</li><li>Time out (Scheduled)</li><li>Hours (Scheduled)</li><li>Punches (Actual clock-in/out times)</li><li>Activity Code</li><li>Hours (Actual)</li><li>Variance (Scheduled - Actual)</li><li>Errors</li><li>Message</li></ul></li><li>Error examples:<ul><li>Early Arrival</li><li>Unscheduled shift</li><li>No Show</li></ul></li></ul><h3>Administrative Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "sareport_settings.jpg",
+   "alt": "SAReport_Settings",
+   "width": 175,
+   "height": 215,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Late Arrival:</strong> Enter number of minutes after scheduled start time an attendance record counts as a late arrival</li><li><strong>Early Arrival, Early Departure, Late Departure:</strong> Enter number of minutes before scheduled start \\ end or after scheduled end time time an attendance record counts as an early arrival, early Departure, late Departure</li><li><strong>No Show: </strong>Enter number of minutes used to define a no show<ul><li>Example: If Employee A is &gt; 90 minutes late, employee considered a no show</li></ul></li></ul><h3>Running the Report</h3><h4><strong>[SchedVsAtt_Filter]</strong></h4><h4> </h4><ul><li>Use  &lt; &gt; to select date range</li><li><strong>Select Employees: </strong>Check individual employees to view schedules for selected employees only<ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Jobs: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select sort order</li><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schedvsatt_report.jpg",
+   "alt": "SchedvsAtt_Report",
+   "width": 1000,
+   "height": 469,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Export to Excel\" to export report to excel</li></ul><h2>Budget Summary Report</h2><ul><li>Compares schedule to budgets and actual hours worked</li><li>Data from attendance records database</li><li>Sort by:<ul><li>Job</li><li>Scheduled time</li><li>Schedule variance</li><li>Actual time</li><li>Actual variance</li></ul></li><li>Includes:<ul><li>Job code</li><li>Job location</li><li>Budget (Budgeted hours)</li><li>Schedule (Scheduled hours)</li><li>Variance (Budgeted hours - Scheduled hours)</li><li>% (Percent of budgeted hours scheduled)</li><li>Actual (Hours worked)</li><li>Variance (Budgeted hours - Actual hours)</li><li>% (Percent of budgeted hours actually worked)</li><li>Missing Punches</li></ul></li></ul><h3>Running the Report</h3>"
+  },
+  {
+   "type": "image",
+   "file": "bsr_filter.jpg",
+   "alt": "BSR_Filter",
+   "width": 391,
+   "height": 214,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select date range</li><li><strong>Job: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select sort order</li><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "bsr_report.jpg",
+   "alt": "BSR_Report",
+   "width": 605,
+   "height": 235,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Export to Excel\" to export report to excel</li></ul><h2>Budget Summary Report (Timecards)</h2><ul><li>Compares schedule to budgets and actual hours worked</li><li>Data from timecards database</li><li>Sort by:<ul><li>Job</li><li>Actual Time</li><li>Actual Variance</li></ul></li><li>Includes:<ul><li>Job code</li><li>Job location</li><li>Budget</li><li>Schedule (Scheduled hours)</li><li>Variance (Budget - Scheduled hours)</li><li>% (Percent of budgeted hours scheduled)</li><li>Actual (Actual hours)</li><li>Variance (Budget - Actual hours)</li></ul></li></ul><h3>Running the Report</h3>"
+  },
+  {
+   "type": "image",
+   "file": "bst_filter.jpg",
+   "alt": "BST_Filter",
+   "width": 677,
+   "height": 361,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select date range</li><li><strong>Select Jobs: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Pay Types: </strong>Check individual jobs to view schedules for select pay types only<ul><li>Include or exclude pay types<ul><li>Single click to include pay types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude pay types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all pay types if none selected</li><li>Select sort order</li><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "bst_report.jpg",
+   "alt": "BST_Report",
+   "width": 509,
+   "height": 121,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Employee\\Jobs Map</h2><h3>• Uses Staff Admin Scheduling Manager Settings • Use to compare employee's home address and compares it to their home job • Data from: o Employee icon uses employee's home address o Job icon uses physical locations o Must have an API key in the application setting smapikey • Includes: o Employee icons with employee initials, first and last name, home job code, and classification A o Job icons with job code, physical location description, and job description o Map view o Satellite view Using the Map • Select Employees: Check individual employees to view employee's home address location and selected job locations o Include or exclude employees ▪ Single click to include employees ▪ Double click to exclude employees • Select Jobs: Check individual jobs to view  job locations and selected employee's home address locations o Include or exclude jobs ▪ Single click to include jobs ▪ Double click to exclude jobs o Displays all jobs if none selected • Select \"Go\" to display report Interacting with the map Zooming in and out options • Use the scroll wheel • Click on the (zoom in) and (zoom out) sign buttons • Click on the (job icon) to zoom in on the particular location(s) area • Click on (group of employees) to zoom in on the particular group Viewing specific information for a specific employee • Zoom in until the individual employee icon displays the employee's initial • Hover over the icon to display the employee's first and last name • Click on the individual icon to display the employee's first and last name, home job code, and classification A o Click the to close out of the individual employee's information Viewing specific information for a specific job • Zoom in until the individual job icon displays the first two letters of the physical location name • Hover over the icon to display the job code • Click on the individual icon to display the job's job code, physical location name, and job description o In the example, the job code is CLIENT6, physical location name is Apartment A, and the job description is Amy Jackson o Click the to close out of the individual employee's information</h3><h2>Shift Request Report</h2><ul><li>Use to track employee shift requests</li><li>Exportable to Excel</li><li>Data from shift requests through Open Shifts</li><li>Select Sort by:<ul><li>Employee</li><li>Job</li><li>Shift</li><li>Shift Date Descending</li></ul></li><li>Includes following fields of who requested the shift:<ul><li>Employee Code</li><li>Employee First Name</li><li>Employee Last Name</li></ul></li><li>Includes following fields pertaining to the requested shift:<ul><li>Shift Date</li><li>Job Code</li><li>Job Description</li><li>Time In</li><li>Total Hours</li></ul></li><li>Includes following fields pertaining to the status of the request for the shift:<ul><li>Request Date and Time</li><li>Status of the request: Approved, Pending, or Not selected for shift</li><li>Employee Code of manager who approved or rejected the request</li><li>Employee First Name of manager who approved or rejected the request</li><li>Employee Last Name of manager who approved or rejected the request</li></ul></li></ul><h3>Running the Report</h3><h3> </h3><h3><strong>[filtersshiftrequest]</strong></h3><ul><li>Use &lt; &gt; to select date range</li><li><strong>Select Employees: </strong>Check individual employees to view shift requests for selected employees only<ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Jobs: </strong>Check individual jobs to view shift requests for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select sort order: Employee, Job, Shift Date, or Shift Date Descending<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "shiftrequestsort.jpg",
+   "alt": "shiftrequestsort",
+   "width": 250,
+   "height": 142,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Go\" to display report</li></ul><h3><strong>[shiftrequestreport]</strong></h3><h3> </h3>"
+  }
+ ]
+}

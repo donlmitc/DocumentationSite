@@ -1,0 +1,67 @@
+{
+ "slug": "todays-work-orders",
+ "title": "Todays Work Orders",
+ "source": "todays-work-orders.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Today's Work Orders</h3><ul><li>Use to view all incomplete work orders scheduled for current date or before</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todaysworkorders.jpg",
+   "alt": "TodaysWorkOrders",
+   "width": 280,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists incomplete work orders up to current day<ul><li>Yellow = Past due</li><li>Grey = Due today</li></ul></li><li>Filter by project</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "complete.jpg",
+   "alt": "Complete",
+   "width": 91,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to mark complete</p><ul><li>Select <strong>[OpenArrow]</strong> to view work ticket information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todayswo_ticketinfo.jpg",
+   "alt": "TodaysWO_TicketInfo",
+   "width": 273,
+   "height": 93,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[OpenArrow]</strong> to view additional information if included in work order<ul><li>Work Rules<ul><li>Personnel</li><li>Equipment</li><li>Materials</li><li>Tasks</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todayswo_tasks.jpg",
+   "alt": "TodaysWO_Tasks",
+   "width": 273,
+   "height": 114,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Ticket Number to view or edit work ticket</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "todayswo_editticket.jpg",
+   "alt": "TodaysWO_EditTicket",
+   "width": 514,
+   "height": 388,
+   "caption": ""
+  }
+ ]
+}

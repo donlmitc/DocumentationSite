@@ -1,0 +1,111 @@
+{
+ "slug": "upload_expense_timecards",
+ "title": "Upload Expense Timecards",
+ "source": "upload_expense_timecards.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use Calendar Timecard Upload</li><li>Must have MyMITC Admin permissions</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "uploadcalendartc_ca.jpg",
+   "alt": "UploadCalendarTC_CA",
+   "width": 489,
+   "height": 293,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Upload Calendar Time Cards\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "uploadcaltc_proc.jpg",
+   "alt": "UploadCalTC_Proc",
+   "width": 525,
+   "height": 216,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>1. Select Company</p><p>2. Select Pay Cycle</p><p>3. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "uploadcalendartc_summary.jpg",
+   "alt": "UploadCalendarTC_summary",
+   "width": 527,
+   "height": 272,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists number of records uploaded for each employee</li><li>View timecards in MITC or on MyMITC reports</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "uploadcalendartc_edittc.jpg",
+   "alt": "MITC\\Payroll Preparation\\Edit Timecards",
+   "width": 907,
+   "height": 252,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>MITC\\Payroll Preparation\\Edit Timecards</p><h2>MyMITC Timecard Report</h2>"
+  },
+  {
+   "type": "image",
+   "file": "man_tcreports.jpg",
+   "alt": "Man_TCReports",
+   "width": 492,
+   "height": 183,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>View expenses on report if turned on in settings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "timecardexpenseadmin2.png",
+   "alt": "timecardexpenseadmin2",
+   "width": 323,
+   "height": 240,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "timecardreport_expenses.jpg",
+   "alt": "TimeCardReport_Expenses",
+   "width": 1000,
+   "height": 201,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Expense Requests Made for Current Pay Period</h4><ul><li>Requests in Comments: Expense Request Date is included in the Comment of the uploaded timecard</li><li>Work Date of timecard: Work Date of the timecard matches Expense Request date</li></ul><h4> </h4><h4>Expense Requests Made for Previous Pay Periods </h4><ul><li>Requests in Comments: Expense Request Date is included in the Comment of the uploaded timecard<ul><li>(Example) Expense Request was uploaded during pay period where 09 &gt; 01 &gt; 2024 is the pay period start date but the request was made for date 08 &gt; 21 &gt; 2024</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_9e67389f.png",
+   "alt": "Upload Calander timecards Exspense request 1",
+   "width": 1000,
+   "height": 80,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Filter by Pay Type to view only expenses</li><li>Select date range and filters<ul><li>Use quotations around entered information for exact matches</li><li>Ex: Under the Select Employees, Search \"2000\" would match to an employee with Employee Code 2000</li><li>Only effective if specific pay type(s) used for all expenses and only expenses</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "filtertimecardreport_expenses.jpg",
+   "alt": "FilterTimecardReport_Expenses",
+   "width": 897,
+   "height": 215,
+   "caption": ""
+  }
+ ]
+}

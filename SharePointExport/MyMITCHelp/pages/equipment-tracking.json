@@ -1,0 +1,139 @@
+{
+ "slug": "equipment-tracking",
+ "title": "Equipment",
+ "source": "equipment-tracking.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Equipment</h3><h4>Administrative Settings</h4><ul><li>Set separate settings for Administrators, Managers, and Employees<ul><li>For example: Make fields \"read only\" for employees by unchecking \"Edit\"</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "equipmentsettings1.jpg",
+   "alt": "EquipmentSettings1",
+   "width": 248,
+   "height": 508,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "equipmentsettings2.jpg",
+   "alt": "EquipmentSettings2",
+   "width": 248,
+   "height": 125,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"Field Text\" to modify report headings</li><li>Field displays if \"Show\" checked</li><li>Field can be edited if \"Edit\" checked</li></ul><h4>Select Equipment</h4>"
+  },
+  {
+   "type": "image",
+   "file": "selectequipment.jpg",
+   "alt": "SelectEquipment",
+   "width": 794,
+   "height": 188,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Equipment:</strong> Lists all equipment records</li><li><strong>Select Jobs: </strong>Use to filter equipment records by selected job</li><li><strong>Select Location: </strong>Use to filter equipment records by selected location</li><li><strong>Select Status: </strong>Use to filter equipment records by selected status</li></ul><h4>Equipment Record</h4><h4><strong>[Equipmentfields2]</strong></h4><p><strong>Fields</strong></p><ul><li>Equipment ID</li><li>Description</li><li>Vendor**</li><li>Vendor Inv. #</li><li>Service Schedule**</li><li>Last Service Date<ul><li>Use <strong>[8]</strong> to update last service date</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "newservicerecord.jpg",
+   "alt": "NewServiceRecord",
+   "width": 272,
+   "height": 349,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Service Date: </strong>Enter service date (Updates \"Last Service Date\")<ul><li><strong>Next Service Date: </strong>Enter date of next service (Updates \"Next Service Date\")<ul><li><strong>Short Description: </strong>Enter a short description of service performed</li><li><strong>Cost: </strong>Enter cost</li><li><strong>Equipment Hours: </strong>Enter hours logged by equipment being serviced (if applicable)</li><li><strong>Equipment Mileage: </strong>Enter miles logged by equipment being serviced (if applicable)</li><li><strong>Note: </strong>Enter notes</li><li>Select \"Save\" to save record and update fields</li></ul></li></ul></li><li>Payment Method</li><li>Assignment<ul><li>Select <strong>[List]</strong>to assign equipment to an employee</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "assignequipment.jpg",
+   "alt": "AssignEquipment",
+   "width": 274,
+   "height": 195,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Assign Date: </strong>Enter date equipment assigned to employee<ul><li><strong>Assigned To: </strong>Select employee<ul><li><strong>Note: </strong>Enter notes</li><li>Select \"Save\" to save record and update field</li></ul></li></ul></li><li>Delivery Date</li><li>Job</li><li>Manufacturer**</li><li>Purchase Order #</li><li>Warranty Expires</li><li>Next Service Date</li><li>Service Notes</li><li>Status<ul><li>Select <strong>[List]</strong> to assign a status</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "equipmentstatuschange.jpg",
+   "alt": "EquipmentStatusChange",
+   "width": 274,
+   "height": 198,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Change Date: </strong>Enter date status updated<ul><li><strong>New Status: </strong>Select Status<ul><li><strong>Note: </strong>Enter notes</li></ul></li></ul></li><li>Equipment Type</li><li>Serial #</li><li>Man. Part #</li><li>Warranty Period</li><li>Original Cost</li><li>Acquisition Type</li><li>Operation Notes</li><li>Location<ul><li>Select <strong>[List]</strong> to update location</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "equipmentlocationchange.jpg",
+   "alt": "EquipmentLocationChange",
+   "width": 274,
+   "height": 198,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Change Date: </strong>Enter date location updated<ul><li><strong>New Location: </strong>Enter location<ul><li><strong>Note: </strong>Enter note</li></ul></li></ul></li></ul><p>**Requires set up in MITC RS2 &gt;Equipment Tracker\\Files</p><h4>New Service Record</h4>"
+  },
+  {
+   "type": "image",
+   "file": "newservicerecord.jpg",
+   "alt": "NewServiceRecord",
+   "width": 272,
+   "height": 349,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Service Date: </strong>Enter service date (Updates \"Last Service Date\")</li><li><strong>Next Service Date: </strong>Enter date of next service (Updates \"Next Service Date\")</li><li><strong>Short Description: </strong>Enter a short description of service performed</li><li><strong>Cost: </strong>Enter cost</li><li><strong>Equipment Hours: </strong>Enter hours logged by equipment being serviced (if applicable)</li><li><strong>Equipment Mileage: </strong>Enter miles logged by equipment being serviced (if applicable)</li><li><strong>Note: </strong>Enter notes</li><li>Select \"Save\" to save record and update fields</li></ul><h4>Service History</h4><h4><strong>[ServiceHistory]</strong></h4><ul><li>Displays service history</li><li>Includes:<ul><li>Service Date</li><li>Description</li><li>Hours</li><li>Mileage</li><li>Cost</li><li>Note</li></ul></li><li>Option to export report to Excel</li></ul><h4>New Repair Record</h4>"
+  },
+  {
+   "type": "image",
+   "file": "newrepairrecord.jpg",
+   "alt": "NewRepairRecord",
+   "width": 275,
+   "height": 306,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to enter a new repair record</li><li><strong>Repair Date: </strong>Enter date of repair</li><li><strong>Short Description: </strong>Enter short description of repair</li><li><strong>Warranty Expires: </strong>Enter warranty expiration date</li><li><strong>Cost: </strong>Enter costs incurred</li><li><strong>Equipment Hours: </strong>Enter hours logged by piece of equipment</li><li><strong>Equipment Mileage: </strong>Enter miles logged by piece of equipment</li><li><strong>Note: </strong>Enter notes</li></ul><h4>Repair History</h4>"
+  },
+  {
+   "type": "image",
+   "file": "repairhistory.jpg",
+   "alt": "RepairHistory",
+   "width": 374,
+   "height": 97,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays repair history for selected equipment</li><li>Includes:<ul><li>Repair Date</li><li>Description</li><li>Hours</li><li>Mileage</li><li>Cost</li><li>Note</li></ul></li><li>Option to export report to Excel</li></ul><p><em>x</em></p><h4>Status History</h4>"
+  },
+  {
+   "type": "image",
+   "file": "statushistory.jpg",
+   "alt": "StatusHistory",
+   "width": 293,
+   "height": 121,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays Status History for selected equipment</li><li>Includes:<ul><li>Status Date</li><li>New Status (First initial of selected status)</li><li>Old Status (First initial of selected status)</li><li>Note</li></ul></li><li>Option to export report to Excel</li></ul><h4>Location History</h4><h4><strong>[LocationHistory]</strong></h4><ul><li>Displays location History</li><li>Includes:<ul><li>Move Date</li><li>New Location</li><li>Moved From Location</li><li>Note</li></ul></li><li>Option to export report to Excel</li></ul><h4> </h4>"
+  }
+ ]
+}

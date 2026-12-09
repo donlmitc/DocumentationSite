@@ -1,0 +1,19 @@
+{
+ "slug": "schedule-calendar",
+ "title": "Schedule Calendar",
+ "source": "schedule-calendar.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Displays Job calendar(s) user (consumer) has permission to view</li><li>Includes:<ul><li>Provider</li><li>Scheduled time</li></ul></li><li>Select Job</li><li>Use &lt;&gt; to move forward and backwards between months</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cv_sc.jpg",
+   "alt": "CV_SC",
+   "width": 681,
+   "height": 420,
+   "caption": ""
+  }
+ ]
+}

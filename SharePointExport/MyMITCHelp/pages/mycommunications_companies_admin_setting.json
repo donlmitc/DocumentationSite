@@ -1,0 +1,19 @@
+{
+ "slug": "mycommunications_companies_admin_setting",
+ "title": "myCommunications",
+ "source": "mycommunications_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "mycomcompadmin.jpg",
+   "alt": "mycomcompadmin",
+   "width": 466,
+   "height": 61,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Send new message notification:</strong> If checked, when a user receives a new myCommunication a notification is sent to their preferred notification method under <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/user_information.htm\">myProfile</a></li><li><strong>Reroute Notifications to myCommunications: </strong>If checked, when a message is sent through myMITC it is rerouted to myCommunications, instead of sending to the users preferred notification method</li></ul>"
+  }
+ ]
+}

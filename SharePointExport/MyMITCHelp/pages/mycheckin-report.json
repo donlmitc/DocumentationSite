@@ -1,0 +1,31 @@
+{
+ "slug": "mycheckin-report",
+ "title": "myCheckIn Report",
+ "source": "mycheckin-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to track check-in calls</li><li>Tracks all check-in calls, including check-in calls that are not scheduled</li><li>Sorts by: Date, Time</li><li>Includes:<ul><li>Date</li><li>Time</li><li>Employee Name</li><li>Employee Number</li><li>Captured location and/or Caller ID</li></ul></li><li>Note: If using the XLS Fingerprint Reader to check-in the check-ins display within 30 minutes on the report</li></ul><h3>Running the Report</h3><ol><li>Select date range and job</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "mycheckin.png",
+   "alt": "mycheckin",
+   "width": 603,
+   "height": 158,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select \"Go\"</li></ol><p><strong>[GoSmall]</strong></p><ol><li>Displays report</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "mycheckinreport2.png",
+   "alt": "mycheckinreport2",
+   "width": 595,
+   "height": 287,
+   "caption": ""
+  }
+ ]
+}

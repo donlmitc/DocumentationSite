@@ -1,0 +1,35 @@
+{
+ "slug": "expense-requests-consumer-view",
+ "title": "Expense Requests",
+ "source": "expense-requests-consumer-view.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to approve and view expense requests</li><li>User can only view requests for Jobs assigned in Staff Admin &gt;  Consumer View</li><li>See <a href=\"{{PAGEBASE}}/mileage_and_expenses.aspx\">Mileage and Expenses</a> for more information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cvexpenses.jpg",
+   "alt": "cvexpenses",
+   "width": 376,
+   "height": 161,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Month to view requests</li><li>Check requests to be approved &gt; rejected</li><li>Select \"Approve\" to approve a singular request</li><li>Select \"Reject\" to reject a singular request</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cvexpenses2.jpg",
+   "alt": "cvexpenses2",
+   "width": 353,
+   "height": 203,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Approve Checked Requests\" to approve multiple selected requests</li><li>Select \"Reject Checked Requests\" to reject multiple selected requests</li><li><strong>[ERWarning]</strong>indicates a warning</li><li>Reference mileage is not available for these locations</li><li>Expense amount exceeds maximum</li><li>Use <strong>[Notes]</strong>to view notes and warnings</li></ul>"
+  }
+ ]
+}

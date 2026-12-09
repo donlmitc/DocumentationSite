@@ -1,0 +1,19 @@
+{
+ "slug": "admin",
+ "title": "Admin",
+ "source": "admin.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_aa74b8a4.png",
+   "alt": "Admin Menu 1",
+   "width": 496,
+   "height": 778,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/organization-chart.aspx\">Organization Chart</a></li><li><a href=\"{{PAGEBASE}}/jobs2.aspx\">Jobs</a></li><li><a href=\"{{PAGEBASE}}/edit-job-activity-validation.aspx\">Edit Job Activity Validation</a></li><li><a href=\"{{PAGEBASE}}/jobs-map.aspx\">Jobs Map</a></li><li><a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a></li><li><a href=\"{{PAGEBASE}}/subscribe-to-manager-emails-fr.aspx\">Subscribe to manager emails from MITC</a></li></ul>"
+  }
+ ]
+}

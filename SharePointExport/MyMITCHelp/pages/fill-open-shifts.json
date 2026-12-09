@@ -1,0 +1,215 @@
+{
+ "slug": "fill-open-shifts",
+ "title": "Fill Open Shifts",
+ "source": "fill-open-shifts.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Displays Job Schedules filtered to only show open shifts</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "fosfilter2.jpg",
+   "alt": "fosfilter2",
+   "width": 816,
+   "height": 237,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; select date range</li><li>\"View Open Schedules\" checked by default</li><li><strong>Select Employees: </strong>Check individual employees to view schedules for selected employees only<ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select \"Go\" to display schedules</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "fil2.jpg",
+   "alt": "fil2",
+   "width": 1000,
+   "height": 398,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><u>Employee Selection Options:</u><ul><li>Type in the employee's first name<ul><li>Type in the employee's last name<ul><li>Type in the employee's employee code</li><li>Use the <strong>[mag2]</strong> to select an employee from a list</li></ul></li></ul></li></ul></li><li>Type in the employee's name or code in the search section and click go to find a specific employee(s)<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "searchemployee.jpg",
+   "alt": "searchemployee",
+   "width": 237,
+   "height": 276,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[availreq]</strong>to view and approve open shift requests<ul><li>Filters \"Available Employees\" to show only employees who submitted requests</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "fosspp2.jpg",
+   "alt": "Fosspp2",
+   "width": 1000,
+   "height": 197,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[foscheck2]</strong> to approve shift request<ul><li>Other employees that have requested the shift are automatically not approved when a different employee is selected</li></ul></li></ul><p>- If an employee is chosen for the open shift the employee will be notified via email that they were selected.</p><p>- If an employee is not chosen for the open shift the employee(s) will be notified via email they were not selected.</p><p>- <strong>Note:</strong> Outgoing smtp settings must be set up in <a href=\"{{PAGEBASE}}/application_settings.aspx\">Application Settings</a> and the employees have emails in MITC for emails to be received.</p>"
+  },
+  {
+   "type": "image",
+   "file": "availemployees3.jpg",
+   "alt": "availemployees3",
+   "width": 1000,
+   "height": 438,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[calendaricon]</strong> to view 3 day window of employee's calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "fos_empcal.jpg",
+   "alt": "FOS_EmpCal",
+   "width": 267,
+   "height": 147,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Fills shift with selected employee</li></ul><h3>Edit Shift</h3><ul><li>Use <strong>[Edit]</strong>to edit shifts and access <a href=\"{{PAGEBASE}}/job-schedules.aspx\">edit history</a></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editshift.jpg",
+   "alt": "editshift",
+   "width": 300,
+   "height": 416,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>OR</p><ul><li>Directly type the employee's information in spreadsheet view to assign an employee and access other scheduling tools<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "directlyenter.jpg",
+   "alt": "Directlyenter",
+   "width": 911,
+   "height": 62,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[mag3]</strong> for list of employees<ul><li>Use <strong>[empjobcal]</strong> for three day calendar view (See below for more information)</li><li>Use <strong>[advancereplaceicon]</strong> for <a href=\"{{PAGEBASE}}/visual-schedules.aspx\">Advance Replace</a></li><li>Use <strong>[copy]</strong>to copy shift</li></ul></li><li>Directly type the Start and End Times</li><li>The hours will automatically calculate unless \"Disable Hours Calculation in 'Edit Multi-Week Schedules' and 'Master Schedules' is turned on in MITC RS2 &gt;  Timekeeping &gt;  Staff and Client Scheduler &gt;  Files &gt;  Control File</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editablehours.jpg",
+   "alt": "The hours field does not automatically calcuate and becomes and editable field (Use for flex shifts)",
+   "width": 1000,
+   "height": 65,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>The hours field does not automatically calcuate and becomes and editable field (Use for flex shifts)</p><ul><li>Use <strong>[hedit]</strong> to access the schedules edit history including:</li><li>Date and time stamp of the change</li><li>The field that was changed</li><li>The old value of the field</li><li>The new value of the field</li><li>Employee number of the user who made the change</li><li>Last name (name) of the user who made the change</li></ul><p>oFirst name of the user who made the change <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "edithistory.jpg",
+   "alt": "edithistory",
+   "width": 770,
+   "height": 545,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Available Employees</h3><ul><li>Use <strong>[availemployees]</strong> to view and select available employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "availemployees3.jpg",
+   "alt": "availemployees3",
+   "width": 1000,
+   "height": 437,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Sort:</strong> Option to sort by Employee, Seniority, Schedules Hours, or Distance<ul><li>Seniority uses the employees' hire dates</li><li>Distance uses the employees' home addresses in their employee file and <a href=\"{{PAGEBASE}}/physical-locations.aspx\">physical location</a> of the job</li></ul></li><li>Use page number selection to navigate through the available employees<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "arrowsavail.jpg",
+   "alt": "arrowsavail",
+   "width": 125,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Check]</strong>to assign employee to selected shift</li><li>Select <strong>[EmpJobCal]</strong>to view preview employee's calendar 3 day view<ul><li>Select \"Full calendar for McKinley, George\" to view employee's full myCalendar</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeecalendar3day.jpg",
+   "alt": "employeecalendar3day",
+   "width": 284,
+   "height": 157,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Send Email: </strong>Select to email available employees about open shift<ul><li>Employees must have an email address entered in Employee file</li><li>Set up outgoing email in Application Settings</li></ul></li><li><strong>Availability Criteria:</strong> Select to view or modify Availability Criteria applied to search<ul><li>Uses selected saved <a href=\"{{PAGEBASE}}/job-schedules.aspx\">Availability Criteria</a> record</li></ul></li></ul><h3>Examples of Emails When Filling Open Schedules</h3><h4>Example of Email Sent to All Available Employees Example of Email Sent to Employee Who's Requested Shift was Approved Example of Email Set to Employees Who were Not Selected for a Shift Requested</h4><h4> </h4>"
+  }
+ ]
+}

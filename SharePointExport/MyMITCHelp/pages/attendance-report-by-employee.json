@@ -1,0 +1,79 @@
+{
+ "slug": "attendance-report-by-employee",
+ "title": "Attendance Report by Employee",
+ "source": "attendance-report-by-employee.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view attendance records</li><li>Sorts by Employee \\ Job Number or Employee \\ Time</li><li>Links to Employee's myTimesheet</li><li>Includes:<ul><li>Job PIN</li><li>Job name</li><li>Employee code</li><li>Employee name</li><li>in/out times</li><li>Hours</li><li>Total hours</li></ul></li></ul><h3>Running the Report</h3><ol><li>Enter dates<ul><li>Use &lt; &gt; to move date range forward or backward by a pay cycle</li></ul><ol><li>Select Employees to include</li></ol></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "attendancebyempselection.png",
+   "alt": "attendancebyempselection",
+   "width": 554,
+   "height": 306,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select Employeess: </strong>Check individual Employees to view schedules for select Employees only<ul><li>Include or exclude Employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li></ul><p>3. Displays Report</p><p>- Example sorted by Employee \\ Job Number</p>"
+  },
+  {
+   "type": "image",
+   "file": "attendancebyempreportbyjob.png",
+   "alt": "attendancebyempreportbyjob",
+   "width": 521,
+   "height": 579,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>- Example sorted by Employee \\ Time</p>"
+  },
+  {
+   "type": "image",
+   "file": "attendancebyempreportbytime.png",
+   "alt": "attendancebyempreportbytime",
+   "width": 659,
+   "height": 388,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Employee name to view employee's timesheet</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attendancebyemptimesheet.png",
+   "alt": "attendancebyemptimesheet",
+   "width": 837,
+   "height": 502,
+   "caption": ""
+  }
+ ]
+}

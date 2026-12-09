@@ -1,0 +1,103 @@
+{
+ "slug": "dashboard-admin",
+ "title": "Dashboard Admin",
+ "source": "dashboard-admin.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_14fc9195.png",
+   "alt": "ISD Company",
+   "width": 576,
+   "height": 461,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>ISD Company</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_72263abb.png",
+   "alt": "GSD Company",
+   "width": 544,
+   "height": 449,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>GSD Company<br></p><ul><li>Located in myMITC RS2 &gt; Company Admin &gt; Dashboard Admin</li><li>Select appropriate company before accessing Dashboard Admin</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_20333ede.png",
+   "alt": "Dashboard Admin menu",
+   "width": 685,
+   "height": 478,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Used to organize all the critical information to help ensure EVV compliance, documentation capture, billing and payroll readiness</li><li>Provide at-a-glance, snap-shots of a company’s EVV metrics<ul><li>Dashboard only displays for myMITC <a href=\"{{PAGEBASE}}/staff-admin.aspx\">Admins</a></li><li>Dashboard reports data for the entire company (all employees and jobs)</li><li>Dashboard is turned on per company, not per user</li><li>Dashboard will calculate every 4 hours</li><li>No way to manually update</li></ul></li></ul><h2>Dashboard Set up</h2><ul><li>Company Specific chron setting can be added via<a href=\"https://mitcsoftware.com//documentation/MyMITCMobile/application_settings.htm\"> Application Admin</a><ul><li>When setting up EVV Dashboard for multiple companies, the chron settings should be set up so they are not run at the same time for each company</li><li>Examples available in setting and/or use <a href=\"https://www.freeformatter.com/cron-expression-generator-quartz.html\">Free Cron Expression Generator</a></li><li>Cron expression should not be set up to run more often than every 2 hours</li><li>Specific tiles may be set up to run on a specific timer; contact MITC if needed<ul><li>Use when specific tiles need to recalculate more or less often</li><li>Example</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_17496523.png",
+   "alt": "Chron setting for Dashboard Admin",
+   "width": 497,
+   "height": 485,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Dashboard Control Options</h2><ul><li><strong>Check Box: </strong>On\\Off</li><li><strong>Dashboard Name: </strong>Not editable</li><li><strong>Look back days: </strong>Number of days from current date the dashboard will use to determine reporting date range<ul><li>Can look up to 999 days <strong>(Numeric Only)</strong></li></ul></li><li><strong>Position:</strong> The order in which dashboards display on the Documentation Menu<ul><li><strong>(Numeric Only)  </strong>Can use up to 99</li></ul></li><li>Any changes to the Dashboard Control Panel will Automatically Save</li><li>Changes to the Position column will instantly update the Control Panel rows to reflect the position change<ul><li>Row will turn yellow if save fails</li></ul></li></ul><h3> Attendance with GPS Outside of Service Area </h3><p>If checked enables <strong>Attendance with GPS Outside of Service Area</strong> tile on <a href=\"{{PAGEBASE}}/dashboard-for-admins.aspx\">Manager Dashboard </a> (for Admins only)</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_5249b4cb.png",
+   "alt": "Attendance with GPS outside of Service area",
+   "width": 454,
+   "height": 155,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays the percentage of attendance records with Invalid GPS (Red globes; invalid= 20 or 30)<ul><li>Uses attendance records only from myMITC (ports 99 and 97)</li></ul></li></ul><h2>Attendance with Valid GPS</h2><p>If checked enables <strong>Attendance with Valid GPS</strong> tile on<a href=\"{{PAGEBASE}}/dashboard-for-admins.aspx\"> Manager Dashboard</a> (For Admins only)</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b7aa17a8.png",
+   "alt": "Attendance with Vaild GPS",
+   "width": 451,
+   "height": 154,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays the percentage of attendance records with valid GPS (green globes; GPS_valid = 1)<ul><li>Uses attendance records only from myMITC (ports 99 and 97)</li></ul></li></ul><h3> EVV Records Not Yet Submitted</h3><p>If checked enables <strong>EVV Records Not Yet Submitted</strong> tile on <a href=\"{{PAGEBASE}}/dashboard-for-mymitc-admins--d.aspx\">Documentation / Client Billing </a> (For Admins only)</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_71e4fb9d.png",
+   "alt": "EVV Records Not Yet Submitted",
+   "width": 528,
+   "height": 135,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays the percentage of EVV records that have not yet been submitted</li></ul><h3>EVV Records Rejected by Reason Code</h3><p>If checked enables EVV Records Rejected by Reason Code tile on <a href=\"{{PAGEBASE}}/dashboard-for-mymitc-admins--d.aspx\">Documentation / Client Billing</a> (For Admins only)</p><p><strong>[err]</strong></p><ul><li>Displays a list of reason codes and the percentage of total timecards returned with EVV errors<ul><li>Only uses timecards</li><li>If timecards are corrected, then percentages will reflect changes as timecards are corrected and resubmitted</li></ul></li></ul><h2>EVV Records Rejected by Service</h2><p>If checked enables <strong>EVV Records Rejected by Service</strong> tile on <a href=\"{{PAGEBASE}}/dashboard-for-mymitc-admins--d.aspx\">Documentation / Client Billing</a> (For Admins only)</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_8b100647.png",
+   "alt": "EVV Records Rejected By Service",
+   "width": 596,
+   "height": 102,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays the percentage of EVV records that have been rejected by service</li><li>If timecards are correct, then percentages will reflect changes as timecards are corrected and resubmitted</li><li>Only used timecards</li></ul><h2>EVV Records Submitted Successfully</h2><p>If checked enables <strong>EVV Records Submitted Successfully</strong> tile on <a href=\"{{PAGEBASE}}/dashboard-for-mymitc-admins--d.aspx\">Documentation / Client Billing</a> (For Admins only)</p><p><strong>[evs]</strong></p>"
+  }
+ ]
+}

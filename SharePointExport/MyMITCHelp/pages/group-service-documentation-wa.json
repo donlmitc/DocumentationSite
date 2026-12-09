@@ -1,0 +1,131 @@
+{
+ "slug": "group-service-documentation-wa",
+ "title": "Group Service Documentation Warnings & Restrictions",
+ "source": "group-service-documentation-wa.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to warn or restrict staff upon clock out (in the staff company) if Group Service Documentation (ISD) (in the clients / group services company) has not been completed<ul><li>Activity Documentation Managers and Admins of the staff company will be warned &gt; restricted from clocking out if Group Service Documentation (ISD) entries are incomplete (missing clock out)</li></ul></li><li>If staff are warned vs restricted is dependent on Companies Admin Group Service Documentation (ISD) set up</li></ul><h3>Set Up</h3><h4>Web Clock Admin Settings (Staff Company) </h4>"
+  },
+  {
+   "type": "image",
+   "file": "checkgsdwebclocksetting.png",
+   "alt": "checkgsdwebclocksetting",
+   "width": 467,
+   "height": 476,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Check GSD:</strong> Select Check GSD of the staff company to enabled GSD warnings and restrictions</li></ul><h4> </h4><h4>Companies Admin Settings (Client &gt; GSD Company) </h4>"
+  },
+  {
+   "type": "image",
+   "file": "ca_sd.jpg",
+   "alt": "Group Service Documentation Settings",
+   "width": 703,
+   "height": 1070,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Group Service Documentation Settings</p><ul><li>If<strong> Restrict clock-outs</strong> is <em>unchecked</em>, then staff are <em>warned</em> about incomplete GSD upon web clock clock-out</li><li>If<strong> Restrict clock-outs</strong> is <em>checked</em>, then staff are <em>restricted </em>from web clock clock-out due to incomplete GSD</li><li>Recommended to use with Companies Admin setting \"Responses Required\" that prevents GSD clients from being clocked out until all documentation prompts are answered</li><li>For additional information on Group Service Documentation (ISD) Companies Admin set up and examples see <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Group Service Documentation (ISD)</a></li></ul><h2>GSD Web Clock Warning</h2><ul><li>Web Clock Admin Setting \"Check GSD\" is checked in the staff company</li><li>Companies Admin Service Documentation Setting \"Restrict clock-outs\" is unchecked in the client groups &gt; group services company</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkinggsd.png",
+   "alt": "checkinggsd",
+   "width": 383,
+   "height": 213,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Web clock displays \"Checking GSD\" as it searches for incomplete documentation responses</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdwcwarn.png",
+   "alt": "gsdwcwarn",
+   "width": 381,
+   "height": 206,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>After web clock is finished checking GSD, if incomplete documentation entries entered by the staff exists warning displays<ul><li>Warning displays yellow/orange with <strong>[warning]</strong></li></ul></li><li>Warning includes company name if Group Service Documentation (ISD) is enabled in more than one company</li><li>Staff may clock out while the warning displays; clock out button is red</li><li>Select the warning to be redirected to GSD Incomplete Documentation Report<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdmissingdoc.png",
+   "alt": "gsdmissingdoc",
+   "width": 551,
+   "height": 102,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Report includes:<ul><li><strong>[gsdredirect]</strong>to redirect users to Service Entry by Client<ul><li>Company Name</li><li>Client name with missing documentation</li><li>Work Date of GSD entry (timecard)</li><li>Job of GSD entry (timecard)</li><li>Time of GSD entry (Clock In of timecard)</li></ul></li></ul></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exporttoexcelgrey.png",
+   "alt": "exporttoexcelgrey",
+   "width": 94,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to export list of incomplete GSD entries to excel</p><ul><li>Select <strong>[gsdredirect]</strong> to be redirected to <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Service Entry by Client</a> for the specific entry</li></ul><h2>GSD Web Clock Restriction</h2><ul><li>Web Clock Admin Setting \"Check GSD\" is checked in the staff company</li><li>Companies Admin Service Documentation Setting \"Restrict clock-outs\" is checked in the client groups &gt; group services company</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkinggsd.png",
+   "alt": "checkinggsd",
+   "width": 383,
+   "height": 213,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Web clock displays \"Checking GSD\" as it searches for incomplete documentation responses</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdwebclockrestrict.png",
+   "alt": "gsdwebclockrestrict",
+   "width": 382,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>After web clock is finished checking GSD, if incomplete documentation entries entered by the staff exists restriction displays<ul><li>Restriction displays red with <strong>[restrictdisplay]</strong></li></ul></li><li>Restriction includes company name if Group Service Documentation (ISD) is enabled in more than one company</li><li>Staff may not clock out while the restriction displays; clock out button is gray</li><li>Select the restriction to be redirected to GSD Incomplete Documentation Report<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdmissingdoc.png",
+   "alt": "gsdmissingdoc",
+   "width": 551,
+   "height": 102,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Report includes:<ul><li><strong>[gsdredirect]</strong>to redirect users to Service Entry by Client<ul><li>Company Name</li><li>Client name with missing documentation</li><li>Work Date of GSD entry (timecard)</li><li>Job of GSD entry (timecard)</li><li>Time of GSD entry (Clock In of timecard)</li></ul></li></ul></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exporttoexcelgrey.png",
+   "alt": "exporttoexcelgrey",
+   "width": 94,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to export list of incomplete GSD entries to excel</p><ul><li>Select <strong>[gsdredirect]</strong> to be redirected to <a href=\"{{PAGEBASE}}/group_service_documentation.aspx\">Service Entry by Client</a> for the specific entry</li></ul><h2><em>Note: </em>May be used with other available <a href=\"{{PAGEBASE}}/web_clock_restrictions.aspx\">Web Clock warnings and restrictions </a></h2>"
+  }
+ ]
+}

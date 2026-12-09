@@ -1,0 +1,447 @@
+{
+ "slug": "task_scheduler",
+ "title": "Task Scheduler",
+ "source": "task_scheduler.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "tasks.jpg",
+   "alt": "Tasks",
+   "width": 430,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Companies Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "ca_task.jpg",
+   "alt": "CA_Task",
+   "width": 534,
+   "height": 117,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Task Scheduler: </strong>If enabled, Task Scheduler turned on</li><li><strong>Employees Can Link Attendance Records With Tasks: </strong>If enabled, employees can clock-in/out of specific tasks<ul><li>Use if task assigned to a different job</li></ul></li><li><strong>Allow Creating Custom Fields for Tasks: </strong>If enabled, managers can create custom fields when creating a master task</li><li><strong>Allow Creating Task Outside of Schedules: </strong>If enabled, tasks not tied to a schedule can be created<ul><li>Managers can add tasks directly through employee's timesheet or calendar</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mastertasks_ts.jpg",
+   "alt": "myTimesheet",
+   "width": 895,
+   "height": 237,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>myTimesheet</p>"
+  },
+  {
+   "type": "image",
+   "file": "task_manager.jpg",
+   "alt": "myCalendar",
+   "width": 537,
+   "height": 260,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>myCalendar</p><h2>Edit Master Tasks</h2><ul><li>Access in Managers section under \"Schedules\"</li><li>Use to create new tasks, assign tasks to employees, and view Task Reports</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mastertasks_selecttask.jpg",
+   "alt": "MasterTasks_SelectTask",
+   "width": 364,
+   "height": 177,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[SearchIcon]</strong> to search tasks</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "searchtasks.jpg",
+   "alt": "SearchTasks",
+   "width": 322,
+   "height": 319,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Use <strong>[8]</strong> to create a new task</p><h3>Create New Tasks</h3><ul><li>Use <strong>[8]</strong> to create new task</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mastertasks.jpg",
+   "alt": "mastertasks",
+   "width": 338,
+   "height": 385,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Task: </strong> Enter task name (Up to 30 characters)</li><li>Use <strong>[Save1]</strong>to save</li><li>Use <strong>[Delete]</strong>to delete task</li></ul><h4>Task Type</h4><h4> </h4><h4><strong>[tasktype]</strong></h4><h4> </h4><ul><li>Task Type defaults to none</li><li>Other option is save the Task Type as \"Working With Client\"</li><li>Administrators can assign the Task Type to an existing Master Task and a brand new Master Task</li><li>Managers cannot change the Task Type of already existing Master Tasks</li><li>Managers can save the Task Type as \"Working With Client\" when creating a brand new Master Task</li><li>Tasks with type \"Working With Client\" display on the Task Type Report and Task Calendar</li><li>There is not an ability to create other tasks types</li></ul><h4> </h4><h4>Task Default Values</h4><h3><strong>[MasterTasks_DefaultValues]</strong></h3><ul><li>Use to auto-populate scheduled tasks</li><li>The fields below are optional</li><li><strong>Default Job: </strong>Enter or select job code</li><li><strong>Default Program: </strong>Enter or select program code</li><li><strong>Default Sales Type: </strong>Enter or select sales type</li><li>Use <strong>[SearchIcon]</strong>to search corresponding database</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mastertasks_search.jpg",
+   "alt": "MasterTasks_Search",
+   "width": 319,
+   "height": 315,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Task Custom Fields</h4><h3><strong>[TaskCustomFields]</strong></h3><h3> </h3><ul><li>Use <strong>[8]</strong> to add new custom field</li><li>Enter field text</li><li>Select field type</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcustomfieldstype.jpg",
+   "alt": "TaskCustomFieldsType",
+   "width": 430,
+   "height": 196,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employee Edit: </strong>If checked, employees can edit the field</li><li><strong>Edit after Complete: </strong>If checked, field can be edited after task is completed</li></ul><h3> </h3><h3>Add Employee Task</h3><ul><li>Select \"Add Employee Task\"</li><li>These tasks are not affiliated with a schedule, so show on the top right of the employee's myCalendar and the top right of the myTimesheet</li></ul><h3><strong>[MasterTask_AddEmpMenu]</strong></h3><h3> </h3><ul><li>Enter appropriate information</li></ul><h3><strong>[MasterTasksAddEmp]</strong></h3><h3> </h3><ul><li><strong>Employee:</strong> Select employee<ul><li>Select \"All\" to assign task to all employees under manager</li></ul></li><li><strong>Date From: </strong>Enter start date</li><li><strong>Date To: </strong>Enter end date</li><li><strong>Time From: </strong>Enter start time</li><li><strong>Time To: </strong>Enter end time</li><li><strong>Hours: </strong>Enter number of hours</li><li><strong>Job:</strong> Enter job code (If no default)</li><li><strong>Program: </strong>Enter program code (If no default) (Optional)</li><li><strong>Sales Type: </strong>Enter sales type code (If no default) (Optional)</li><li><strong>Custom Fields: </strong>Fill in custom fields as appropriate</li><li><strong>Note: </strong>Enter note if appropriate</li></ul><p><strong>TIP: </strong>Use notes field to add an attachment</p><ol><li>Save file in  c:\\\\inetpub\\wwwroot\\MyMITC on server</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "task_attach1.jpg",
+   "alt": "Task_Attach1",
+   "width": 624,
+   "height": 142,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Add command and file path to notes</li></ol><ul><li>Must use specific format:</li></ul><p>&lt;a href=\"FilePath\"&gt;Link Text&lt;/a&gt;</p><p><strong>Example:  </strong>&lt;a href=\"Policy.pdf\"&gt;Policy.pdf&lt;/a&gt;</p>"
+  },
+  {
+   "type": "image",
+   "file": "mastertaskaddfile.jpg",
+   "alt": "MasterTaskAddFile",
+   "width": 363,
+   "height": 391,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Attachment displays as a link</li></ol><ul><li>Use <strong>[Save1]</strong> to save</li></ul><h3>Task Report</h3><h3><strong>[TaskReport1]</strong></h3><ul><li>Use <strong>[BackArrow]</strong><strong>[ForwardArrow]</strong>  to select date range</li><li><strong>Complete:</strong> If checked, displays completed tasks<ul><li>If unchecked, displays incomplete scheduled tasks</li></ul></li><li>Includes:<ul><li>Employee code</li><li>Employee name</li><li>Task</li><li>Task date</li><li>Complete date (Date task checked as completed)</li><li>Note</li><li>Custom fields (such as Number of Medications)</li></ul></li></ul><h2>Task Type Report</h2><ul><li>Only displays tasks that have a task type of \"Working With Client\"</li><li>Used to determine when tasks with task type of \"Working With Client\" have been completed compared to when they are are assigned through schedules and/our outside of schedules</li><li>Sorts by:</li><li>Schedule Date</li><li>Includes:</li><li>Task (with Task Type of Working With Client)</li><li>Employee Name</li><li>Employee Number</li><li>Job Code</li><li>Job Location</li><li>Schedule Start Time (Will not be included if Tasks are assigned outside of schedules)</li><li>Schedules End Time (Will not be included if Tasks are assigned outside of schedules)</li><li>Schedule Date (No schedule will display if Tasks are assigned out of schedules)</li><li>Task Start Time</li><li>Task End Time</li><li>Task Date (if task crosses over one day only the task start date will display)</li><li>Complete Date</li></ul><h4> </h4><h4>Running the Report</h4><p>1.Select date range and/or other report filters<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "tasktypefilters_zoom50.png",
+   "alt": "tasktypefilters",
+   "width": 545,
+   "height": 154,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Click</p>"
+  },
+  {
+   "type": "image",
+   "file": "biggo_zoom50.png",
+   "alt": "biggo",
+   "width": 160,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Report displays<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "tasktypereport_zoom80.png",
+   "alt": "tasktypereport",
+   "width": 1000,
+   "height": 247,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Task Calendar</h2><ul><li>Used to view tasks labeled with Task Type \"Working With Client\" in calendar form by Task and month</li><li>If the task is assigned to a schedule the scheduled time will display with the employee's name displayed below for that date</li><li>If the task was assigned outside of schedules through \"Add Employee Task\" then then no times will display and \"No Time Entered\" will display instead</li><li>Clicking on the employee's name on a specific date will open the Task Type report for that specific day, specific employee(s), and assigned task</li><li>If tasks are assigned over a 24 hour period the calendar will only indicate the task as assigned on the start date</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcalendar_zoom75.png",
+   "alt": "taskcalendar",
+   "width": 614,
+   "height": 488,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Adding Tasks to Schedules</h2>"
+  },
+  {
+   "type": "image",
+   "file": "shiftwithtask.jpg",
+   "alt": "ShiftWithTask",
+   "width": 922,
+   "height": 46,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view assigned tasks and/or add <a href=\"{{PAGEBASE}}/task_scheduler.aspx\">tasks</a> to schedule</li><li>Use Job Schedules</li><li>Tasks attached to schedules using Job, Date, Time &amp; Shift</li><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcount.jpg",
+   "alt": "TaskCount",
+   "width": 54,
+   "height": 37,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>displays number tasks completed/number of tasks scheduled</p><ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcount.jpg",
+   "alt": "TaskCount",
+   "width": 54,
+   "height": 37,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to:</p><ul><li>View or edit scheduled tasks<ul><li>Schedule a new task tied to selected schedule</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schededittask.jpg",
+   "alt": "SchedEditTask",
+   "width": 246,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[EditWhite]</strong> to edit task</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "edittasks_jobschedules.jpg",
+   "alt": "EditTasks_JobSchedules",
+   "width": 296,
+   "height": 393,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[8]</strong> to add a new task</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schedtasks_add.jpg",
+   "alt": "SchedTasks_Add",
+   "width": 270,
+   "height": 407,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[SearchIcon]</strong> to select task<ul><li>For \"one time tasks\" enter task text<ul><li><strong>Note</strong>: If task text entered manually, task does not show up on task report</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schedtasks_addselect.jpg",
+   "alt": "SchedTasks_AddSelect",
+   "width": 268,
+   "height": 405,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Fill in appropriate fields not auto-populated from default settings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "addtaskcomp.jpg",
+   "alt": "AddTaskComp",
+   "width": 268,
+   "height": 405,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>From and To: </strong>Enter start and end time (optional)<ul><li>If entered, time frame must fall within scheduled shift</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskerror.jpg",
+   "alt": "Error message appears if time entered is not within scheduled shift",
+   "width": 252,
+   "height": 148,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Error message appears if time entered is not within scheduled shift</p><pre></pre><ul><li><strong>Hours: </strong>Enter number of hours (optional)</li><li><strong>Job:</strong> Enter job code (optional)</li><li><strong>Program: </strong>Enter program code  (optional)</li><li><strong>Sales Type: </strong>Enter sales type code (optional)</li><li><strong>Custom Fields: </strong>Fill in custom fields as appropriate (optional)</li><li><strong>Note: </strong>Enter note if appropriate (optional)</li><li>Use <strong>[Save1]</strong>to save task</li><li>Use <strong>[Delete]</strong>  to delete task</li></ul><h2>Roll Schedules and Tasks Forward</h2><ul><li>Add tasks to saved schedules in <a href=\"{{PAGEBASE}}/edit_saved_schedules.aspx\">Edit Saved Schedules</a> or saved Job Schedules</li><li>\"Roll Schedules Forward\" procedure displays number of schedules and tasks created</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "rollschedforwardtasks.jpg",
+   "alt": "RollSchedForwardTasks",
+   "width": 660,
+   "height": 156,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Employee View</h2><ul><li>Task menu located:<ul><li>Timesheet</li><li>MyCalendar</li><li>Clock In/Out screen</li></ul></li><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcountemp.jpg",
+   "alt": "TaskCountEmp",
+   "width": 56,
+   "height": 36,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view list of pending tasks</p><h3><strong>[EmpTaskList]</strong></h3><ul><li>Scheduled tasks also display on calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schedtasks_cal.jpg",
+   "alt": "SchedTasks_Cal",
+   "width": 146,
+   "height": 132,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcountemp.jpg",
+   "alt": "TaskCountEmp",
+   "width": 56,
+   "height": 36,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>or</p>"
+  },
+  {
+   "type": "image",
+   "file": "taskcount.jpg",
+   "alt": "TaskCount",
+   "width": 54,
+   "height": 37,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view task to-do list</p><p>o</p>"
+  },
+  {
+   "type": "image",
+   "file": "taskcount.jpg",
+   "alt": "TaskCount",
+   "width": 54,
+   "height": 37,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Completed tasks/Scheduled tasks</p><ul><li>Check task to mark completed<ul><li>Saves automatically when window closed</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "completedtask.jpg",
+   "alt": "CompletedTask",
+   "width": 393,
+   "height": 176,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Notes]</strong>  to add/edit task notes</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tasknotes.jpg",
+   "alt": "TaskNotes",
+   "width": 409,
+   "height": 275,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"+0 more\" to view Task Calendar</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskempreport.jpg",
+   "alt": "TaskEmpReport",
+   "width": 90,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>One line per Task Description unless no start and end date assigned<ul><li>Green = Completed task<ul><li>Red = Overdue tasks or tasks completed late<ul><li>Incomplete tasks turn from green to red as end time nears</li></ul></li></ul></li><li>Views<ul><li>Annual View</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskempreportannual.jpg",
+   "alt": "TaskEmpReportAnnual",
+   "width": 928,
+   "height": 119,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Monthly View<ul><li>Default view</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcalendar_month.jpg",
+   "alt": "TaskCalendar_Month",
+   "width": 923,
+   "height": 142,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Weekly View</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcalendar_week.jpg",
+   "alt": "TaskCalendar_Week",
+   "width": 923,
+   "height": 142,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Daily View</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskcalendar_daily.jpg",
+   "alt": "TaskCalendar_Daily",
+   "width": 923,
+   "height": 142,
+   "caption": ""
+  }
+ ]
+}

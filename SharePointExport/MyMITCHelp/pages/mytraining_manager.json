@@ -1,0 +1,87 @@
+{
+ "slug": "mytraining_manager",
+ "title": "Manager Access",
+ "source": "mytraining_manager.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "mytrainingman1.jpg",
+   "alt": "MyTrainingMan1",
+   "width": 365,
+   "height": 429,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Related Companies Admin Setting</h3>"
+  },
+  {
+   "type": "image",
+   "file": "ca_training.jpg",
+   "alt": "CA_Training",
+   "width": 469,
+   "height": 199,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Managers Can Approve Enrollment:</strong> If checked, allows <a href=\"{{PAGEBASE}}/mytraining_manager.aspx\">managers</a> to approve their employees’ class registrations<ul><li>If a manager enrolls an employee into a class, the registration is automatically approved</li></ul></li><li>\"Training Requests\" shows number of pending requests<ul><li>Button only displays if pending requests exist</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_95ab5915.png",
+   "alt": "MyTraining Manager Approval Dashboard",
+   "width": 484,
+   "height": 378,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Training Requests\" to view list of classes with pending approval</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "training_awaitingapproval.jpg",
+   "alt": "Training_AwaitingApproval",
+   "width": 350,
+   "height": 122,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select classes to see class information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mantrainingclass.jpg",
+   "alt": "ManTrainingClass",
+   "width": 181,
+   "height": 184,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select number under \"Pending\" to view list of employees enrolled</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mantraining.jpg",
+   "alt": "ManTraining",
+   "width": 224,
+   "height": 173,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Yellow = Pending request<ul><li>Green = Approved request<ul><li>Red = Rejected request</li></ul></li><li>Select employee with pending requests to approve or reject enrollment</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingapprove.jpg",
+   "alt": "TrainingApprove",
+   "width": 234,
+   "height": 334,
+   "caption": ""
+  }
+ ]
+}

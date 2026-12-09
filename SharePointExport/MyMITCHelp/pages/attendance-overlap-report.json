@@ -1,0 +1,131 @@
+{
+ "slug": "attendance-overlap-report",
+ "title": "Attendance Overlap Report",
+ "source": "attendance-overlap-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view employee attendance records and total hours that overlap within a job</li><li>Sort by:<ul><li>Total Job Overlap</li><li>Job</li></ul></li><li>Includes:<ul><li>Job</li><li>Job location description</li><li>Date</li><li>Employee Code</li><li>Employee Name</li><li>Activity Code</li><li>Time In</li><li>Source on clock-in (optional)<ul><li>Source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-in</p><ul><li>Time Out<ul><li>Source on clock-out (optional)<ul><li>Source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-out</p><ul><li>Total time for In and Out<ul><li>Total overlap hours per employee</li><li>Overlap employee first and last name</li><li>Overlap employee's in and out times</li><li>Job Total Overlapping Hours<ul><li>Note:<ul><li>Employee must have a matching in and out attendance record to be included in the report<ul><li>See Related Companies Admin Settings below to see how many hours in the past the report includes from the selected date range<ul><li>See below for more information</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul><h3>Administrative Settings </h3><h3><strong>[attendanceoverlapreportadminsettings]</strong></h3><ul><li>Enter minimum overlap amount in minutes 0-99</li><li>The amount of employees' overlap time must be greater than what is entered to display in the report</li><li>If nothing is entered than all overlaps will be included in the report</li></ul><h3>Related Companies Admin Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "maxhoursinandout.jpg",
+   "alt": "Max hours between In and Out located in Admin/ Companies Admin/ Attendance",
+   "width": 474,
+   "height": 483,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Max hours between In and Out located in Admin/ Companies Admin/ Attendance</p><ul><li>If the setting is set to less than 24, then the report will include 24 hours + the hours entered in Max hours between In and Out</li><li>If the setting is equal to 24, then the report will include 24 hours in the past</li><li>If the setting is greater than 24, then the report will look back the entered amount of hours in the Max hours between In and Out setting</li></ul><h3> </h3><h3>Running the Report</h3><ul><li>Enter date range and select filters<ul><li>Use quotations around entered information for exact matches<ul><li>Ex: Under the Select Employees Search \"2000\" would match to an employee with Employee Code 2000</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attendanceemp.jpg",
+   "alt": "attendanceemp",
+   "width": 810,
+   "height": 231,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to advance date range forward and backwards by pay cycle dates<ul><li>Note: Report always looks back</li></ul></li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 76,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 74,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attendanceoverlapreport.jpg",
+   "alt": "attendanceoverlapreport",
+   "width": 1000,
+   "height": 281,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employee to view <a href=\"{{PAGEBASE}}/timesheet.aspx\">employee's timesheet</a></li><li>Select <strong>[globe]</strong> , <strong>[globeo]</strong>, or <strong>[glober]</strong> to view additional map information on GPS captured for the attendance record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gpsmapex.png",
+   "alt": "gpsmapex",
+   "width": 251,
+   "height": 245,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Radius from corresponding Physical Location<ul><li>Address from corresponding Physical Location<ul><li>Radius and Address will not display for <strong>[glober]</strong> records, because the GPS captured is invalid (does not match any Physical Locations)</li></ul></li></ul></li></ul>"
+  }
+ ]
+}

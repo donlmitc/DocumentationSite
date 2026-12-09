@@ -1,0 +1,95 @@
+{
+ "slug": "service-report",
+ "title": "Service Report",
+ "source": "service-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view same information as <a href=\"{{PAGEBASE}}/individual_service.aspx\">ISD Documentation Record - Individual Detail</a> Report</li><li>Advanced Consumers may complete Consumer Approval through the report if enabled in ISD Documentation Record - Individual Detail Report &gt;  Admin Settings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isdadminsettingcons.png",
+   "alt": "isdadminsettingcons",
+   "width": 286,
+   "height": 781,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Advanced Consumer user must also have \"Service Documentations Reports\" enabled in Staff Admin</li></ul><h4>Completing Consumer Attendance Check</h4><ul><li>Consumer check (approval) status selections <strong>[managercheckheader]</strong>  (<a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/consumer-view-attendance-check.html\">Consumer Attendance Check</a> documentation)<ul><li>Must be turned on in <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Companies Admin &gt; Consumer </a>View</li><li>Only attendance record pairs can be checked<ul><li>Select <strong>[mancheckto]</strong>to Checked (approved) attendance record pair</li><li>Do not select a status to leave record unchecked (unapproved)</li><li>Select <strong>[manreviewto]</strong> to apply Review status to attendance record pair</li><li>Select <strong>[manrejto]</strong> to apply Rejected status to attendance record pair</li><li>Reselect current status to clear status</li></ul></li><li>Select</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkall.jpg",
+   "alt": "checkall",
+   "width": 87,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to check (approve) all attendance record pairs of the subgroup of records</p><ul><li>Records with missing clock ins \\ outs are highlighted yellow and do not have</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 65,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>because only attendance record pairs can be checked</p><ul><li>If an employee makes an <em>attendance request</em> or a manager enters an attendance request on behalf of an employee the attendance record pair will need to be rechecked</li></ul><p><strong>Completing Consumer Attendance Check After Timecards Are Created</strong></p><ul><li>Attendance record pairs that do not have an assigned status may only be changed to</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manblankstatus.jpg",
+   "alt": "manblankstatus",
+   "width": 87,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(not checked \\ blank) or</p>"
+  },
+  {
+   "type": "image",
+   "file": "mancheckstatus.jpg",
+   "alt": "mancheckstatus",
+   "width": 94,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(Checked (approved)) statuses</p><ul><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkedlocked.jpg",
+   "alt": "checkedlocked",
+   "width": 90,
+   "height": 33,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>(Locked Checked) records status cannot be changed</p><ul><li>Checked (approved) records become locked when timecards are created</li><li><strong>Note: </strong>Managers and myMITC Admins use<a href=\"{{PAGEBASE}}/time_and_attendance.aspx\"> Attendance Log by Job</a> to verify attendance records have been approved by consumers with the Unchecked filter</li></ul><p>Activity Documentation users may use the Individual Service Documentation (ISD) <a href=\"{{PAGEBASE}}/individual_service.aspx\">Documentation Record - Individual Detail Report</a> to verify attendance records have been approved by consumers</p><ul><li><em>*Note: Records of </em></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manrejstatus.jpg",
+   "alt": "manrejstatus",
+   "width": 88,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>status are automatically excluded during the Time and Attendance Import (timecards are not created)</p><h4>Example of Report with Consumer Approval Enabled</h4><h4> </h4><h4><strong>[servicereport1.bmp]</strong></h4>"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "my_training",
+ "title": "myTraining",
+ "source": "my_training.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>About</h2><ul><li>Allows employees to sign up for training classes through myMITC</li><li>Allows Training Admin and Training Instructors to add, review, and edit training classes via myMITC in addition to HR Manager</li><li>Requires HR Manager to be installed or available as a separate product</li></ul><h2>Set-Up</h2><h3>HR Manager</h3>"
+  },
+  {
+   "type": "image",
+   "file": "hrmanager_trainingcodes_zoom65.png",
+   "alt": "HRManager_TrainingCodes",
+   "width": 813,
+   "height": 447,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <a href=\"{{PAGEBASE}}/hr_manager.aspx\">HR Manager</a>\\Files\\Training Codes to create new training codes</li><li>Use <a href=\"{{PAGEBASE}}/hr_manager.aspx\">HR Manager</a>\\ Files\\Training Classes to create new training classes</li></ul><h3>myMITC Companies Admin</h3>"
+  },
+  {
+   "type": "image",
+   "file": "ca_training.jpg",
+   "alt": "CA_Training",
+   "width": 469,
+   "height": 199,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Training</li><li><strong>Show Training:</strong> If checked, allows <a href=\"{{PAGEBASE}}/mytraining_employee_access.aspx\">employees</a> to view their training classes under <a href=\"{{PAGEBASE}}/my_training.aspx\">myTraining</a> and enables Training Admin if user is set up as Training Admin in Staff Admin</li><li><strong>Mark Training Orange:</strong> Enter number of days for training to turn orange on calendar before it expires<ul><li>Use as an early warning that training is going to expire</li></ul></li><li><strong>Mark Training Red:</strong> Enter number of days for training to turn red on calendar before it expires</li><li><strong>Training Class Enrollment: </strong>Enables Training Calendar and option for employees to enroll in training classes</li><li><strong>Managers Can Approve Enrollment:</strong> If checked, allows <a href=\"{{PAGEBASE}}/mytraining_manager.aspx\">managers</a> to approve their employees’ class registrations<ul><li>If a manager enrolls an employee into a class, the registration is automatically approved</li></ul></li><li><strong>Auto History:</strong> If checked, classes that are Passed <a href=\"{{PAGEBASE}}/auto_update_training.aspx\">auto-update</a> to Training History<ul><li>If the status is changed to anything other than Passed, the class isn’t added.  If the class has already been added, it will be deleted</li></ul></li></ul><h3>myMITC Staff Admin - Training </h3>"
+  },
+  {
+   "type": "image",
+   "file": "mytrainingstaffadmin.jpg",
+   "alt": "MyTrainingStaffAdmin",
+   "width": 566,
+   "height": 106,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enable Training Admin and Instructor for users in Staff Admin in Control Panel</li><li><strong>Training Admin:</strong> If checked, user can see all classes, add, edit, and copy classes, approve registration, and register employees</li><li><strong>Instructor:</strong> If checked, user can see all classes, edit and copy classes, and approve registration for classes where they are assigned as the instructor</li></ul>"
+  }
+ ]
+}

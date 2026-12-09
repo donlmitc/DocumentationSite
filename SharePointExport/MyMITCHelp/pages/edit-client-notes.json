@@ -1,0 +1,107 @@
+{
+ "slug": "edit-client-notes",
+ "title": "Edit Client Notes",
+ "source": "edit-client-notes.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Edit Client Notes adds the ability to add an activity record that is not attached to a Service Documentation Plan or attendance record and is not entered by employees.<ul><li>Currently these activity records are Client Notes Activities</li></ul></li><li>Client Note Activities can be used to enter end of month notes or track incidents.</li><li>Separate add-on to myMITC Individual Service Documentation (ISD) (contact MITC if you do not see Edit Client Notes on the Documentation Menu in myMITC)</li></ul><h3>Set Up</h3><ul><li>Only activities checked as “Use for Client Notes” can be used</li><li>Primary Activities cannot be used as Client Notes activity</li></ul><h3>Accessing the Form</h3><ul><li>Only available in myMITC Individual Service Documentation (ISD) menu</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_cda9686f.png",
+   "alt": "edit notes menu",
+   "width": 454,
+   "height": 669,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h3>Form Details</h3><ul><li>Only Activities checked as “Use for Client Notes”  and are not linked any other Individual Service Documentation (ISD) responses entered through Web Clock, myTimesheet, etc display on the report.<ul><li>Client Notes Activity must also have Activity Documentation Type selected: Numeric, Yes/No, or Hours and Minutes to display for report filters and selection</li></ul></li><li>Available Sorts: Activity (default), Employee, Job<ul><li>Activity = Activity, Job, Employee, Date, Time, Created On</li><li>Job = Job, Activity, Employee, Date Time, Created On</li><li>Employee = Employee, Activity, Job, Date, Time, Created On</li><li>Create On = Created On, Employee, Activity, Job, Date, Time</li></ul></li><li>Available Report Filters: Client Notes Activity, Employees, Jobs</li><li>Ability to view, add, edit, and delete Client Notes Activity records</li></ul><h3><strong>[form menu]</strong></h3><h3> </h3><h3>Admin Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b1c8eba0.png",
+   "alt": "admin settings note",
+   "width": 328,
+   "height": 261,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employee Field Required</strong>: If checked, Employee must be assigned to Client Note before saving.<ul><li>If a Client Note is entered without the Employee field a Warning will display and the note will not save</li></ul></li><li><strong>Use Job Activity Validations</strong>: If checked, when adding a new Client Note, it will only display Client Note Activities that correspond to records in the Job Activity Validation table.<ul><li>If unchecked, it will display all Activities that have “Use for Client Notes” checked</li></ul></li><li><strong>Time Field Required</strong>: If checked, Time must be assigned to Client Notes before saving.<ul><li>If a Client Note is entered without the Time field a Warning will display and the note will not save</li></ul></li></ul><h3> </h3><h3>Add/Edit Existing Record</h3><p>Selecting the Add button <strong>[clip0010]</strong> will bring up the Add New Client Notes Activity Form</p><h3><strong>[addoreditrecord]</strong></h3><p>Selecting the Edit button <strong>[clip0011]</strong> for an existing record will bring up the Edit Client Notes Activity Record Form</p><p><strong>Note</strong>: <em>Activity Documentation Managers may only edit records they created; Activity Documentation Admins may edit their own records and records entered by other users. </em></p><p>After selecting the job, the activities will populate based on job selected. Only Client Notes Activities will display in the drop down. Works with Job/Activity Validations.</p><p>After selecting the activity, the form will display the correct value field type depending on the activity type (Quantity, List, Yes/No, Hours). If the activity has a list attached, the list (List – from List Admin - assigned to Activity Desc. For Numeric Input) will display as a drop down.</p><p>Job, Activity, Date, and Activity Value are all required fields. The record will not save if any of those fields are left blank.</p><p>Employee and Time fields are optional by default unless the requirement(s) is enabled in the Admin Settings.</p><p>Fields will turn red and warning message specifying which fields will display. If warning message is not closed, warning message will disappear after a few seconds</p>"
+  },
+  {
+   "type": "image",
+   "file": "completednote.png",
+   "alt": "completednote",
+   "width": 444,
+   "height": 586,
+   "caption": "Example: Completed Client Notes Activity Entry"
+  },
+  {
+   "type": "text",
+   "html": "<p>After a successful save <strong>[clip0012]</strong>, the edit form will close and the row will update with new data and turn green.</p>"
+  },
+  {
+   "type": "image",
+   "file": "savedrecordnote.png",
+   "alt": "savedrecordnote",
+   "width": 1000,
+   "height": 405,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>If the record is new, the new record will display at the top of the page until the page is refreshed.</p>"
+  },
+  {
+   "type": "image",
+   "file": "newlysavednote.png",
+   "alt": "newlysavednote",
+   "width": 1000,
+   "height": 495,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Warning Examples:</h3><h3><strong>[warning1]</strong></h3><p><em>Example: Employee, Job, Activity, Time Validation Warning</em></p>"
+  },
+  {
+   "type": "image",
+   "file": "warning2.png",
+   "alt": "warning2",
+   "width": 382,
+   "height": 143,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><em>Example: List Item Validation Warning</em></p><h3> </h3><h3><strong>[warning3]</strong></h3><p><em>Example: Yes/No Validation Warning</em></p>"
+  },
+  {
+   "type": "image",
+   "file": "warning4.png",
+   "alt": "warning4",
+   "width": 397,
+   "height": 173,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><em>Example: Quantity Validation Warning</em></p>"
+  },
+  {
+   "type": "image",
+   "file": "warning5.png",
+   "alt": "warning5",
+   "width": 384,
+   "height": 172,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><em>Example: Hours Validation Warning</em></p><h3>Deleting Records</h3><p>Deleting records may only be done by an Activity Documentation Admin from the Edit Form.</p><p>Select the Edit button <strong>[clip0013]</strong>, then the <strong>[clip0014]</strong> button to delete the record.</p><p>After selecting the delete button, the Edit Form will close and the row will be removed from the report.</p><h3> </h3><h3> </h3>"
+  }
+ ]
+}

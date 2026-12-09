@@ -1,0 +1,663 @@
+{
+ "slug": "employees",
+ "title": "Employees",
+ "source": "employees.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3><strong>[employeesmandash]</strong></h3><h3> </h3><h2>Employees</h2><ul><li>Use to view and track employee information</li></ul><h3>Administrative Settings</h3><h3><strong>[Employeessettings1]</strong></h3><h3><strong>[Man_EmployeesSettings2]</strong></h3><ul><li>Enter new text to change field label</li><li>Check \"Show\" to display field<ul><li>Field hidden if unchecked</li></ul></li></ul><p><strong>Note: </strong>Select \"Reset\" to update list of available fields <u><strong>AND</strong></u> clear out customized field labels</p><h3>Select Employee</h3>"
+  },
+  {
+   "type": "image",
+   "file": "manemp1.jpg",
+   "alt": "ManEmp1",
+   "width": 544,
+   "height": 416,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Employee<ul><li><strong>Termination Date: </strong>Termination dates that have already passed, or is today's date will no longer list employees<ul><li>If the Termination Date is in the future, employees will still appear</li></ul></li></ul></li><li>Use \"Select Department\" to filter employee list by department</li><li>Use \"Select Job\" to filter employee list by job</li></ul><h3>Employee Heading</h3><h3><strong>[ManEmp_Header]</strong></h3><ul><li>Data from MITC RS2 &gt;Employees</li></ul><h4>Fields</h4><ul><li>From MITC RS2 &gt;Timekeeping\\Time and Attendance\\Employee PINs<ul><li>Active or Inactive</li></ul></li><li>From MITC RS2 &gt;Employees\\Employees<ul><li>Employee photo</li><li>Employee name</li><li>Employee Number</li><li>Manager</li><li>Employee PIN</li><li>Email Address</li><li>Pay Cycle</li><li>Classification (A)</li><li>Department</li><li>Hire Date</li><li>Rehire Date</li><li>Termination Date</li><li>Home Job</li><li>Weekly Standard Hours</li></ul></li><li>From MITC RS2 &gt;Employees\\HR Info<ul><li>Title</li><li>Anniversary Date</li><li>Review Date</li><li>Skills</li><li>Date of Birth</li></ul></li><li>Fields self-defined in Companies Admin<ul><li>User defines which field from MITC RS2 &gt;Employees populates fields on myMITC</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ca_appemp.jpg",
+   "alt": "CA_AppEmp",
+   "width": 474,
+   "height": 347,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Phone: Enter field name from MITC RS2 &gt;Employees database<ul><li>Example: \"phone_no\" to fill \"Phone\" field with \"Phone No\" from MITC RS2 &gt;Employees\\Employees<ul><li>If field not defined, phone number filled from employee's Staff Admin profile</li></ul></li><li>Room: Enter field name from MITC RS2 &gt;Employees database<ul><li>Example: \"Union\" to fill \"Room\" field with \"Union\" from MITC RS2 &gt;Employees\\HR Info</li></ul></li><li>Location:Enter field name from MITC RS2 &gt;Employees database<ul><li>Example: \"Home_locat\" to fill \"Location\" field with \"Home Location\" from MITC RS2 &gt;Employees\\HR Info</li></ul></li></ul></li></ul><p>Links</p><h4><strong>[EmpLinks]</strong></h4><ul><li>Only display if feature is activated</li><li><strong>Timesheet:</strong> Navigates to employee's timesheet</li><li><strong>Calendar:</strong> Navigates to employee's myCalendar</li><li><strong>Benefits:</strong> Navigates to employee's myBenefits</li><li><strong>Training:</strong> Navigates to employee's myTraining</li><li><strong>Award Points:</strong> Navigates to employee's Employee Award Points</li><li><strong>Employee Restrictions:</strong> Navigates to employee's Employee Restrictions</li><li><strong>Tasks:</strong> Navigates to employee's Task report</li></ul><h3>Employee Info</h3><h3><strong>[EmpInfo]</strong></h3><ul><li><strong>Termination Date: </strong>Termination dates that have already passed, or is today's date will no longer list employees<ul><li>If the Termination Date is in the future, employees will still appear <br></li></ul></li><li>Field from MITC RS2 &gt;Timekeeping\\Time and Attendance\\Employee PINs\\Call Options</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "emppin.jpg",
+   "alt": "emppin",
+   "width": 569,
+   "height": 358,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Inactive, if checked displays as \"Inactive\"<ul><li>Inactive, if not checked displays as \"Active\"</li></ul></li><li>Fields from MITC RS2 &gt;Employees\\Employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mitcemp_emp.jpg",
+   "alt": "MITCEmp_Emp",
+   "width": 679,
+   "height": 433,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee Number (code)<ul><li>Employee PIN</li><li>Pay Cycle</li><li>Department</li><li>Home Job</li><li>Manager</li><li>Email Address</li><li>Classification</li><li>Hire Date</li><li>Rehire Date</li><li>Termination Date</li><li>Weekly Standard Hours</li><li>Date of Birth</li></ul></li><li>Fields from MITC RS2 &gt;Employees\\HR Info</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mitcemp_hrinfo.jpg",
+   "alt": "MITCEmp_HRInfo",
+   "width": 680,
+   "height": 434,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Review date<ul><li>Skills &amp; Licenses</li><li>Anniversary Date</li><li>Date of Birth</li></ul></li></ul><h3>Employee Address</h3><h3><strong>[ManEmpAdd]</strong></h3><h3> </h3><ul><li>Address from MITC RS2 &gt;Employees</li><li>Select \"Edit Address\" to submit address changes</li><li>Related Companies Admin Settings:</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ca_address.jpg",
+   "alt": "CA_Address",
+   "width": 472,
+   "height": 60,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Address displays if Show Address = \"Yes\"<ul><li>Manager can edit address if Edit Address = \"Yes\"</li></ul></li></ul><h3>Employee Additional Information</h3><h3><strong>[Man_EmpAddInfo]</strong></h3><ul><li>Includes information from MITC RS2 &gt;HR Manager\\Data Files\\Employee Additional Information<ul><li>Table also located in Payroll Preparation, Piece and Production, Group Billing</li></ul></li></ul><h3>Jobs Trained &gt; Banned</h3><h3><strong>[ManEmp_JTJB]</strong></h3><h3> </h3><ul><li>Lists jobs for which employee is trained and/or banned</li><li>Select Jobs Trained to edit <a href=\"{{PAGEBASE}}/employees.aspx\">Jobs Trained</a></li><li>Select Jobs Banned to edit <a href=\"{{PAGEBASE}}/employees.aspx\">Jobs Banned</a></li></ul><h3>Employee Documents</h3>"
+  },
+  {
+   "type": "image",
+   "file": "manempdoc.jpg",
+   "alt": "ManEmpDoc",
+   "width": 447,
+   "height": 52,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays documents uploaded in MITC RS2 &gt;HR Manager\\Employee Documents<ul><li><strong>Note: </strong>Section only displays if Employee Documents set up in HR Manager</li></ul></li><li>Set up \"DocPaths\" in application settings<ul><li>Enter MITC Mapped Drive letter,Local Drive File Path for where file is saved (Both on server)</li><li>Separate multiple drive letters with a comma</li><li>Drive letter replaces Local Drive File Path so file can be located</li><li>Example:<ul><li>Value: mapped drive 1:\\,C:\\, mapped drive 2:\\,C:\\, etc<ul><li>Every mapped drive is paired with the C:\\ drive</li></ul></li></ul></li></ul></li></ul><p><strong>Example: </strong></p><ul><li>Mapped drives = T:\\ and X:\\</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "docpathsexample.jpg",
+   "alt": "docpathsexample",
+   "width": 374,
+   "height": 367,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select document to download file</li></ul><h2>Manager Employee Notes</h2><h4>• Use to create and review notes entered by myMITC managers and administrators • Must have HR Manager installed o No additional Companies Admins or Application Settings necessary • Displays up to twenty note records per page • Form allows creating, editing, and \"soft\" deleting records o Records that are \"soft\" deleted are marked Inactive so they do not display on myMITC but can be reviewed in MITC RS2 &gt;  HR Manager &gt;  Reports &gt; Employee Information &gt;  Manager Employee Notes Report • Follows Staff Admin permissions: Managers may only view, add, edit, and \"soft\" delete records for staff &gt; employees and jobs assigned through Staff Admin o Note: Admins and Managers may not view, add, or edit Manager Employee Notes for themselves • Sorts by: Employee, Job, Date, Category, Changed By, or Changed On Includes Employee and Manager Employee Notes Information o Employee Code and Name o Employee Manager Description (Manager Assigned to Employee in MITC RS2 &gt;  Employees) o Job Code and Description of Note o Date of Note o Category Code and Description of Note o Changed By user Employee Code and Name o Changed On user Employee Code and Name Set Up • Location: MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt; Files &gt;  Manager Employee Note Categories • Enter 3 character Category Code • Enter 30 character Description Examples of possible categories include: HR Conversation Notes, Review Notes, Payroll Issues, EVV Edits &gt; Changes, Scheduling Needs, and Incident Reporting Viewing Manager Employee Notes Records 1. Enter and select Date Range (defaults to current pay cycle) 2. Select Sort Options 3. Optionally, select filters o Include or exclude employees ▪ Single click to include employees ▪ Double click to exclude employees o Displays all employees if none selected o Include or exclude jobs ▪ Single click to include jobs ▪ Double click to exclude jobs o Displays all jobs if none selected o Include or exclude categories ▪ Single click to include categories ▪ Double click to exclude categories o Displays all categories if none selected 4. Select 5. Form loads and displays 6. Navigate to different pages with at the top or bottom of the form if necessary Adding Manager Employee Notes Records 1. Add a new row by selecting on the plus button at the top of the page o Date pre-populates with today’s date, but can be edited to any date 2. Use type to search (code or description) or the to select the Employee, Job and/or Category o Employee and Date fields are required 3. Enter Note description 4. Select to save the record o Row will turn green after a successful save o Employee's Manager, Changed By, and Changed On information will automatically populate and save ▪ A brand new record's Changed By and Changed On information is synonymous to record's Created By and Created On information 5. Repeat steps 1-4 for to add additional notes. Note: If invalid data is entered the record does not save and an On Save Warning displays Note: Employee Manager, Changed On, and Changed By are not editable Editing Manager Employee Notes Records 1. Select the edit button next to the note to be edited; switches an existing record over to edit mode a. Select to close edit view a. Job, Date, Category, and Note fields are editable i. All other fields pre-populate or intentionally cannot be edited ii. If a Manager Note has been entered in error for an employee, that note must be soft deleted and re-entered for the correct employee a. Expands edit options to include back, save, and soft delete 2. Make necessary edits a. Remove existing Employee, Job and/or Category information, then use type to search (code or description) or the to select the Employee, Job and/or Category b. Remove and enter new Date 3. Select to save record changes a. Record displays green after a successful save b. Changed On and Changed By update after a successful save 4. Repeat steps 1-3 for editing additional records Note: If invalid data is entered the record does not save and an On Save Warning displays Note: Employee Manager, Changed On, and Changed By are not editable \"Soft\" Deleting Manager Employees Notes Records 1. Navigate to record by entering date range, optionally using filters, and selecting a. Navigate to needed page if necessary 2. Select the edit button next to the note to be edited; switches an existing row over to edit mode a. Select to close edit view 2. Select to soft delete the record a. Soft deleted records are marked Inactive so they do not display on myMITC but can be reviewed in MITC RS2 &gt;  HR Manager &gt;  Reports &gt; Employee Information &gt;  Manager Employee Notes Report On Save Warnings • “Invalid date entered” displays if the date is left blank or a value is entered that is not an actual date • “Employee cannot be left blank” displays if an employee is not entered • “User does not have permission to make records for this employee” – if user if a manager or admin attempts to add or edit a record for themselves</h4><h2>Employee Award Points</h2><h3>Companies Admin Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "ca_appaward.jpg",
+   "alt": "CA_AppAward",
+   "width": 466,
+   "height": 343,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employees can see Employee Award Points: </strong>If checked, <a href=\"{{PAGEBASE}}/user_information.aspx\">employees</a> can view their award points</li><li><strong>Manager can see Employee Award Points:</strong> If checked, managers can view their employees' award points</li></ul><h3>Award Points</h3>"
+  },
+  {
+   "type": "image",
+   "file": "empawardpnts.jpg",
+   "alt": "EmpAwardPnts",
+   "width": 276,
+   "height": 784,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view employees' award points</li><li>Use <strong>[SearchIcon]</strong>to view more details<ul><li>View value for specific point types</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empawardpntstype.jpg",
+   "alt": "EmpAwardPntsType",
+   "width": 531,
+   "height": 227,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>View specific records that earned points</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empawardpnts_records.jpg",
+   "alt": "EmpAwardPnts_Records",
+   "width": 518,
+   "height": 96,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[CloseRed]</strong>to close window</li></ul><h2>Employee Map</h2><ul><li>Use to view employees home address on a map display<ul><li>Employee's must have employee addresses set up in MITC RS2</li><li>Must have an <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/application_settings.htm#geolocation\">API Key</a> to use the Map</li></ul></li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Home Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 231,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "employeemap.png",
+   "alt": "EmployeeMap",
+   "width": 552,
+   "height": 285,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Navigating the Map</h4><ul><li>Zoom in and out using the mouse scroll or use the Zoom in/out option in the bottom right corner of the map</li><li>Select the toggle full screen in the top right corner of the map to view the map in full screen, then select ESC key to exit full screen view</li><li>Hover your mouse over each employee to view the employee first and last name of who lives at the specific location</li></ul><h2>Edit Employee Job Validation</h2><ul><li>Use to create, edit, and delete Employee Job Validations through myMITC<ul><li>Same as <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/files.htm?zoom_highlightsub=Employee/Jobs%20Validation\">\"Employee \\ Job Validations\"</a> in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files<ul><li>Restricts employees' job selection when clocking in/out with web clock and VOIP</li></ul></li></ul></li></ul><p>- NOTE: If an employee is scheduled for a job not included in Employee Job Validations the job is still included in the employee's job selection</p><ul><li>Job Validations reference current and previous day's schedules to accommodate for starting shift close to midnight</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editempjobval.jpg",
+   "alt": "editempjobval",
+   "width": 516,
+   "height": 346,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Sort by:<ul><li>Employee</li><li>Job</li></ul></li><li>Includes the following information for each Employee Job Validation:<ul><li>Employee Code</li><li>Employee name</li><li>Job Code</li><li>Job Location</li></ul></li></ul><h3>Companies Admin Setting</h3><h3><strong>[compadminempjobval]</strong></h3><ul><li><strong>Allow admin and managers to edit Employee Job Validations</strong>: If checked, admins and managers can create, delete, and edit Employee Job Validations (for employees &amp; jobs assigned through Staff Admin) through Manager Dashboard &gt;  Employees<ul><li>Same as Employee \\ Job Validations in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/files.htm\">\"Employee \\ Jobs Validation\"</a></li></ul></li></ul><h3>Viewing Employee Job Validations</h3><ul><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "biggo_zoom75.png",
+   "alt": "biggo",
+   "width": 241,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display existing Employee Job Validations</p><h3>Creating new Employee Job Validations </h3><ul><li>Select <strong>[plusbutton]</strong> to create new Employee Job Validation(s) <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "newempjobvalrec.jpg",
+   "alt": "newempjobvalrec",
+   "width": 442,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records \\ lines will be created at the bottom of the list <br><ul><li><strong>[plusbutton]</strong> may be selected multiple times to create multiple validations</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "multipleempjobval.jpg",
+   "alt": "multipleempjobval",
+   "width": 438,
+   "height": 105,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[mag2]</strong> to open search menu to select either the Employee or Job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectempempjob.jpg",
+   "alt": "Select Employee",
+   "width": 194,
+   "height": 221,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Employee</p>"
+  },
+  {
+   "type": "image",
+   "file": "selectjob2.jpg",
+   "alt": "Select Job",
+   "width": 194,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Job</p><p>or</p><ul><li>Use incremental search (type to search) to select either Employee or Job <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "typetosearchempjobval.jpg",
+   "alt": "typetosearchempjobval",
+   "width": 444,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Save1]</strong>to save records<ul><li>New unsaved records will be red</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empjobvalbeforesave.jpg",
+   "alt": "empjobvalbeforesave",
+   "width": 439,
+   "height": 40,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records will turn green once they are saved</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empjobvalaftersave.jpg",
+   "alt": "empjobvalaftersave",
+   "width": 440,
+   "height": 36,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Messaging</h2><ul><li>Use to \"send\" an employee message to multiple employees</li><li>250 character limit</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manempmessage.jpg",
+   "alt": "ManEmpMessage",
+   "width": 476,
+   "height": 366,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter message in text box<ul><li>Use \"Reset\" to clear text box if needed</li></ul></li><li>Select employees<ul><li>Use \"Select All\" to auto-check all employees</li></ul></li><li>Select \"Save\"</li><li>Message displays at the top of every employee page</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empmessage.jpg",
+   "alt": "EmpMessage",
+   "width": 660,
+   "height": 93,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employees can select \"Delete\" to delete the message once seen</li></ul><p><strong>Note: </strong>Managers can also create, edit, or delete individual employee messages at the top of employee screens  (Example: Timesheet, Calendar, Benefits etc.)</p>"
+  },
+  {
+   "type": "image",
+   "file": "emplinks.jpg",
+   "alt": "EmpLinks",
+   "width": 504,
+   "height": 37,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter Employee Message and select \"Save\"</li><li>Select \"Delete\" to delete message</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manempmessage1.jpg",
+   "alt": "ManEmpMessage1",
+   "width": 450,
+   "height": 93,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Adding Pictures </h3><ul><li>Not Cloud Hosted: save the image file as a jpeg  C:\\inetpub\\wwwroot\\MyMITC RS2 &gt;2\\images</li><li>Cloud Hosted: save the image files as a jpeg in C:\\inetpub\\Company Name\\MyMITC RS2 &gt;2\\images</li><li>Name of image file cannot have commas, ampersands, apostrophes, or quotation marks</li><li>In the text field of Web News Admin enter in \"&lt;br&gt;&lt;br&gt;&lt;img src=\"images &gt; Image File Name.jpg\" width=\"450\" height=\"450\"&gt;\"</li><li>The width and height values control the size of the image and should be entered considering size of the image and image quality</li></ul><h3>Adding a Hyperlink</h3><ul><li>In the text field of Web News Admin enter \"Click &lt;a href=\"The Internet Link\"&gt; The hyperlink &lt; &gt; a&gt; to go to Name of the Website\"<ul><li>Example \"Click &lt;a href=\"https: &gt;  &gt; mitcsoftware.com\"&gt; here &lt; &gt; a&gt;to go to MITC's Homepage\"</li></ul></li></ul><p>Additional Formatting Options with <a href=\"https://www.w3schools.com/html/html_formatting.asp\">HTML</a>:</p><h4>•centering text and images</h4><h4>•bolding text</h4><h4>•italic text</h4><h4>•Font size</h4><h4>•Line breaks</h4><h4>•etc</h4><h4> </h4><p>Example of Messaging with Image and Hyperlink</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_dc4322be.png",
+   "alt": "Messaging example 1",
+   "width": 710,
+   "height": 322,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>&lt;br&gt; are line breaks</li><li>&lt;center&gt; \"text\" &lt; &gt; center&gt;  centers texts and images</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b6d5cf0a.png",
+   "alt": "Message example 2",
+   "width": 383,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><p>Skills and Licenses</p><ul><li>Used to view employees assigned skill or license and the expiration date of the skill or license</li><li>Can only view employees assigned in Staff Admin</li><li>Manager can view their own Skills and Licenses if assigned to themselves in Staff Admin</li><li>Manager does not need to be a Training Admin or Training Instructor to view the report</li><li>Sorts by expiration date, employee, record type<ul><li>Records with No Expiration Date are sorted to the top</li></ul></li><li>Includes:</li><li>Skills</li><li>Licenses</li><li>Immigration Documents</li><li>Review Date (not Review Period)</li><li>Can view report with the hyperlink attached to the Skills and Licenses Alert hyperlink \"Click Here to View Skills and Licenses Report\" once a day</li><li>myMITC Employee Alerts must be set up to receive the Skills and Licenses Alert and access the report with this method; see <a href=\"{{PAGEBASE}}/employee_alerts.aspx\">Employee Alerts</a></li><li>Employee Alerts must be turned on in Companies Admin to receive the Skills and Licenses Alert and access the report with this method; see <a href=\"{{PAGEBASE}}/employee_alerts.aspx\">Employee Alerts</a></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "clickhereforskillsandlicenses.jpg",
+   "alt": "clickhereforskillsandlicenses",
+   "width": 348,
+   "height": 133,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Running the Report</h3><ul><li>Enter Days Until Expiration Date (if needed) and select filters</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "skillsandlicensefil.png",
+   "alt": "skillsandlicensefil",
+   "width": 547,
+   "height": 211,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Days until expiration date: only shows records expiring within the number of days selected</li><li>Do Not Show No Expiration date: excludes records without an expiration date</li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Record Types</strong><ul><li>Include or exclude Record Types<ul><li>Single click to include Record Type</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includerecordtype.jpg",
+   "alt": "includerecordtype",
+   "width": 185,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to Record Type</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excluderecordtype.jpg",
+   "alt": "excluderecordtype",
+   "width": 175,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Record Types if none selected</li><li>Or View Only Expired Records</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 176,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display report</p><ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exportoexcel.jpg",
+   "alt": "exportoexcel",
+   "width": 119,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to export the reported information to Excel file</p><h2>Example of Skills and Licenses Report</h2><h2><strong>[skillsandlicensesreport2]</strong></h2><h2>Training</h2><ul><li>Use to view Training History for employees assigned to manager</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mantraininglist.jpg",
+   "alt": "ManTrainingList",
+   "width": 439,
+   "height": 366,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select classes under \"Enrolled in Class\" to approve &gt; reject a request or update status</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingapprove.jpg",
+   "alt": "Select \"Approve\" to approve training request",
+   "width": 312,
+   "height": 445,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select \"Approve\" to approve training request</p>"
+  },
+  {
+   "type": "image",
+   "file": "tce_updatestatusbefore.jpg",
+   "alt": "Update status after course is completed",
+   "width": 307,
+   "height": 376,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Update status after course is completed</p><h2>Job Trained</h2><ul><li>Use to view, add or delete employees Job Trained</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manjobtrained.jpg",
+   "alt": "ManJobTrained",
+   "width": 443,
+   "height": 428,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Job to view list of employees trained</li><li>Select <strong>[Delete]</strong> to delete record</li><li>Select <strong>[EditWhite]</strong> to edit record</li><li>Select <strong>[plus3]</strong> to add an employee</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "addemptrained.jpg",
+   "alt": "AddEmpTrained",
+   "width": 438,
+   "height": 163,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Employee<ul><li>Enter note (optional)</li><li>Select <strong>[Save1]</strong> to save record</li></ul></li></ul><h3>Companies Admin Settings</h3><h3><strong>[CA_SchedJTJB]</strong></h3><ul><li><strong>Allow editing Job Trained and Job Banned on the web: </strong>If checked, Job Trained and Job Banned records can be edited using MyMITC</li><li><strong>Allow managers to edit Job Trained and Job Banned on the web: </strong>If checked, Managers have permission to edit Job Trained and Job Banned on the web</li><li>If unchecked, managers will not be able to view Job Trained or Job Banned on manager dashboard and under Employees &gt;  Employees</li></ul><h2>Job Banned</h2><ul><li>Use to view, add or delete employees Job Trained</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobsbanned.png",
+   "alt": "jobsbanned",
+   "width": 438,
+   "height": 257,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Job to view list of employees trained</li><li>Select <strong>[Delete]</strong> to delete record</li><li>Select <strong>[EditWhite]</strong> to edit record</li><li>Select <strong>[8]</strong> to add an employee</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobbanned_addemp.jpg",
+   "alt": "JobBanned_AddEmp",
+   "width": 442,
+   "height": 166,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Employee<ul><li>Enter note (optional)</li><li>Select <strong>[Save1]</strong> to save record</li></ul></li></ul><h3>Companies Admin Settings</h3><h3><strong>[CA_SchedJTJB]</strong></h3><h3> </h3><ul><li><strong>Allow editing Job Trained and Job Banned on the web: </strong>If checked, Job Trained and Job Banned records can be edited using MyMITC</li><li><strong>Allow managers to edit Job Trained and Job Banned on the web: </strong>If checked, Managers have permission to edit Job Trained and Job Banned on the web</li><li>If unchecked, managers will not be able to view Job Trained or Job Banned on manager dashboard and under Employees &gt;  Employees</li></ul><h2>Employee Restrictions</h2><ul><li>Use to view and edit Employee Restrictions<ul><li>Works with <a href=\"{{PAGEBASE}}/job_schedules.aspx\">Job Schedules</a>, <a href=\"{{PAGEBASE}}/edit_saved_schedules.aspx\">Edit Saved Schedules</a>, and <a href=\"{{PAGEBASE}}/roll_schedules_forward.aspx\">Roll Schedules Forward</a><ul><li><strong>Note: </strong>Does not work with the following features<ul><li><a href=\"{{PAGEBASE}}/job_schedules.aspx\">Advanced Edit</a></li><li><a href=\"{{PAGEBASE}}/job_schedules.aspx\">Advanced Copy</a></li><li><a href=\"{{PAGEBASE}}/visual_schedules.aspx\">Advanced Replace</a></li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manempres.jpg",
+   "alt": "ManEmpRes",
+   "width": 545,
+   "height": 446,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Restrict specific days of the week:<ul><li>Check day of the week</li><li>Enter From time and To time</li><li>System can prevent employee from being scheduled during entered times until changed or removed</li></ul></li><li>Restrict specific date range<ul><li>Enter From date and To date</li><li>System can prevent employee from being scheduled during entered dates</li></ul></li></ul><h3>Companies Admin Settings</h3><h3><strong>[CA_SchedER]</strong></h3><h3> </h3><ul><li><strong>Allow editing Employee Restrictions on the web: </strong>If checked, employee restriction records can be edited on the web by myMITC admins on Manager Dashboard &gt;  Employees &gt;  Employees &gt;  Employee Restrictions &amp; Employee Incompatibilities</li><li><strong>Allow managers to edit Employee Restrictions on the web:  </strong>If checked, managers have permission to edit employee restrictions on the web on Manager Dashboard &gt;  Employees &gt;  Employees &gt;  Employee Restrictions &amp; Employee Incompatibilities</li></ul><h2>Employee Incompatibilities</h2><ul><li>Use with <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/HCBSScheduling/\">HCBS Scheduling</a></li></ul><h2>myMITC U Report</h2><ul><li>Use to track which myMITC U videos employee's watch</li><li>Exportable to Excel</li><li>Sorts by Employee</li><li>Select header (grey bar) to open filters</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mymitcureportfilter.jpg",
+   "alt": "myMITCUReportFilter",
+   "width": 760,
+   "height": 251,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employees<ul><li>Videos</li><li>Categories</li></ul></li><li>Includes:<ul><li>Video status icon<ul><li>Green = Completed Video</li><li>Yellow = Started Video</li></ul></li><li>Employee, Category</li><li>Category</li><li>Video</li><li>First Watched (date &amp; time video is started)</li><li>Complete Date (date &amp; time video is completed)</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mymitcureport.jpg",
+   "alt": "myMITCUReport",
+   "width": 860,
+   "height": 644,
+   "caption": ""
+  }
+ ]
+}

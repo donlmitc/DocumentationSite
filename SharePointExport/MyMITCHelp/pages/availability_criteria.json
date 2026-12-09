@@ -1,0 +1,59 @@
+{
+ "slug": "availability_criteria",
+ "title": "Availability Criteria",
+ "source": "availability_criteria.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to set Availability Criteria settings when assigning employees to schedules</li><li>Works in conjunction with Available Employees List</li></ul><h2>Accessing Availability Criteria</h2><ul><li>Go to <strong>[availemployees]</strong> (Available Employees), then</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "availcriteriaicon.jpg",
+   "alt": "Availcriteriaicon",
+   "width": 179,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to open</p><ul><li>Use to select the most appropriate staff member for a shift</li><li>Different options for time and attendance managers, scheduling managers, and scheduling admins<ul><li>See <a href=\"{{PAGEBASE}}/introduction.aspx\">Introduction</a> for more information</li></ul></li></ul><table><tbody><tr><td><strong>SEARCH CRITERIA</strong></td><td><strong>FURTHER EXPLANATION</strong></td><td><strong>EXAMPLE</strong></td><td><strong>REQUIRES SET UP IN</strong></td></tr><tr><td>Only Select My Employees</td><td>Only searches employees associated with this Manager, by Manager ID.<br>(Only available for Time and Attendance Managers)</td><td>For instance if managing a discreet specialized group within a larger organization</td><td>MITC RS2 &gt; Employees</td></tr><tr><td>Only select Employees with Title</td><td>Restrict search to employees who hold any of the Titles selected</td><td>Armed guard<br>Supervisor<br>CNA</td><td>MITC RS2 &gt; Employees &gt; HR Info</td></tr><tr><td>Omit Employees That Are Banned From This Job</td><td>Comply with customer requests or internal requirements, uses Jobs Banned</td><td>Customer has requested employee not work at their site</td><td>MITC RS2 &gt; Employee Schedules &gt; Data Files and/or myMITC RS2 &gt; Manager Dashboard &gt; Employees\\ Jobs Banned</td></tr><tr><td>Only Select Employees That Are Trained For This Job</td><td>Comply with regulations or customer requests</td><td>Customer or regulations requires employee to be formally trained to work at this site</td><td>MITC RS2 &gt; Employee Schedules &gt; Data Files and/or myMITC RS2 &gt; Manager Dashboard&gt; Employees\\s Jobs Trained</td></tr><tr><td>Ignore Employees With Restrictions</td><td>Selects employees even if their preferences  \\  restrictions indicate that they would not normally work this shift</td><td>Employee has indicated that they do not want to work on Sundays. Overrides preference</td><td>MITC RS2 &gt; Employee Schedules &gt; Data Files, myMITC &gt; myProfile\\ Employee Restrictions</td></tr><tr><td>Allow NN Hour Travel Time For Schedule Conflict</td><td>Allows time for employees to travel from one job location to another<br>OR<br>Allows time for employee to rest after earlier shift</td><td>Enter the hours to allow for travel time if job is in a remote location<br>Enter hours required for an employee to rest before starting another shift</td><td>Schedules</td></tr><tr><td>Only select Employees who have worked at this Job</td><td>Uses Timecards work history to search; does not include archived timecards</td><td>Location requires employee to be familiar with the job requirements, but not formal training</td><td>Timecards</td></tr><tr><td>Only Select Employees Schedules Less Than NN Hours</td><td>Uses Current Scheduling Period</td><td>Use to avoid selecting employees with the potential to go into overtime</td><td>Uses Time and Attendance Week Start Date and schedules to calculate the amount of hours scheduled for the week</td></tr><tr><td>Only Select Employee with Status</td><td>Create database of unique requirements</td><td>Armed\\Unarmed</td><td>MITC RS2 &gt; Employees &gt; HR Info</td></tr><tr><td>Only Select Employees With All Skills &gt; Licenses</td><td>Employee must have all skill requirements selected to be allowed to work the shift</td><td>First Aid<br>Guard card<br>CPR</td><td></td></tr><tr><td>Only Select Employees With All Trainings</td><td>Employee must have all training requirements selected to be allowed to work the shift</td><td>First Aid<br>Guard card<br>CPR</td><td>MITC RS2 &gt; HR Manager &gt; Employees Training History</td></tr><tr><td>Omit Employees With Shift This Date</td><td>Ignores employees who already have a shift for this day</td><td>Use to avoid daily overtime or increase chances that employee will accept extra hours</td><td>Schedules</td></tr><tr><td>Only Select Employees With Home Location</td><td>Use in organizations where employees live far apart or job locations are far apart<br>Restrict search to employees who have any of the Home Locations selected</td><td>Select by county, area etc<br>Supports an unlimited number of user-defined areas</td><td>MITC RS2 &gt; Employees &gt; HR Info</td></tr><tr><td>Omit Employees Scheduled For More Than NN Hours Including This Shift</td><td>Ignores employees whose total hours, including this shift, exceed the number entered</td><td>Use to avoid employees effected by Daily Overtime rules</td><td>Uses Time and Attendance Week Start Date  and schedules to calculate the amount of hours scheduled for the week</td></tr><tr><td>Omit Employees Scheduled Over Their Weekly Standard Hours (Including This Shift)</td><td>Ignores employees whose total hours, including this shift, exceed the employee’s Weekly standard Hours</td><td>Use to avoid scheduling beyond Weekly Standard Hours</td><td>Uses Time and Attendance Week Start Date and schedules to calculate the amount of hours scheduled for the week</td></tr><tr><td>Only Select Employees With the Gender</td><td>If an employee does not have selected gender the employee will be included in both categories</td><td></td><td>MITC RS2 &gt; Employees &gt; HR Info</td></tr><tr><td>Only Select Employees With Pay Cycle</td><td>Restrict search to employees who have any of the Pay Cycles selected</td><td></td><td>MITC RS2 &gt; Employees &gt; Employee</td></tr><tr><td>Only Select Employees with Division</td><td>Restrict search to employees who have any of the Divisions selected</td><td></td><td>MITC RS2 &gt; Timekeeping &gt; Time and Attendance &gt; Employee PINs &gt; Timekeeping Options</td></tr><tr><td>Only Select Employees with Classification A</td><td>Restrict search to employees who have any of the Classification A options selected</td><td>Full Time<br>Part Time<br>Temporary<br>Management</td><td>MITC RS2 &gt; Employees &gt; Employee</td></tr><tr><td>Only Select Employees with a specific Language</td><td>Restrict search to employee who have any of the Languages selected</td><td>English<br>Spanish<br>Russian<br>French</td><td>MITC RS2 &gt; Employees &gt; HR Info</td></tr></tbody></table><h4>Save Availability Criteria Settings</h4><h3><strong>[ACSave]</strong></h3><ul><li>Use <strong>[Save1]</strong> to save changes to saved criteria</li><li>Use <strong>[8]</strong> to create new saved criteria record</li><li>Use <strong>[delete2]</strong> to delete saved criteria record</li><li>Use \"Make Public\" to enable all other managers to view Saved Availability Criteria profile<ul><li>Global Availability Criteria can only be edited by creator</li></ul></li></ul><h4>Locked Criteria</h4><ul><li>Only available for Scheduling Admins</li><li>Used to lock criteria to always be applied or never be used</li></ul><p><strong>Example: Lock and Use Checked</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "lockanduse.jpg",
+   "alt": "lockanduse",
+   "width": 695,
+   "height": 140,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Other schedulers will not see the locked criteria<ul><li>Scheduler will always have the criteria be automatically applied (only  be able to select their own employees)</li></ul></li></ul><p><strong>Lock Checked Only</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "onlylock.jpg",
+   "alt": "onlylock",
+   "width": 695,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Other schedulers will not see the locked criteria and will not be able to apply it</li></ul><p><strong>Neither Lock or Use Checked</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "neitherchecked.jpg",
+   "alt": "neitherchecked",
+   "width": 698,
+   "height": 138,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Other schedulers will see the criteria and will be able to choose to apply it</li></ul><p><strong>NOTE: Examples apply to all other availability criteria</strong></p>"
+  }
+ ]
+}

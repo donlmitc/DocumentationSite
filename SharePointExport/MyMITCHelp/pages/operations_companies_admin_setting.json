@@ -1,0 +1,19 @@
+{
+ "slug": "operations_companies_admin_setting",
+ "title": "Operations",
+ "source": "operations_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_operations.jpg",
+   "alt": "CA_Operations",
+   "width": 466,
+   "height": 143,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show Work Orders on the web: </strong>If checked, work orders display on myMITC for Work Order Admins</li><li><strong>Work Orders Managers View: </strong>If  checked, Managers can view Work Orders menu</li><li><strong>Work Orders Employee View: </strong>If checked, Employees can view Work Orders menu</li><li><strong>Show Equipment Tracking on the web: </strong>If checked, Equipment Tracking displays on myMITC</li><li><strong>Equipment Tracking Managers View: </strong>If checked, Managers can view Work Orders menu</li><li><strong>Equipment Tracking Employee View: </strong>If checked, Employees can view Work Orders menu</li></ul>"
+  }
+ ]
+}

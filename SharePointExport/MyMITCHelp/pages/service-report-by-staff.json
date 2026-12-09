@@ -1,0 +1,139 @@
+{
+ "slug": "service-report-by-staff",
+ "title": "Service Report by Staff",
+ "source": "service-report-by-staff.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to track service hours by job (client) for Individual Service Documentation (ISD)</li><li>Sorted by staff</li><li>Includes:<ul><li>Approval Option (if turned on in Admin Setting)<ul><li>If the record is outside the approval window True displays for approved and False displays for unapproved</li></ul></li><li>Staff</li><li>Date</li><li>Job (Location)</li><li>Start \\ Stop</li><li>Duration</li><li>Total hours</li></ul></li></ul><h3>Admin Settings</h3><h3><strong>[servicereportbystaffadminsetting]</strong></h3><ul><li><strong>Staff Approval (Timecards Only): </strong>If checked, users may approve timecards within the approval window<ul><li>Related Companies Admin Settings</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "compadmintc.jpg",
+   "alt": "compadmintc",
+   "width": 479,
+   "height": 261,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Manager Time Card Edit Days: </strong>Number of days Activity Documentation Admins have to approve timecards</li><li><strong>Admin Time Card Edit Days: </strong>Number of days Activity Documentation Managers have to approve timecards</li><li>Select <strong>[SDIcon]</strong>  to view and edit Service Documentation responses</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sdresponse.jpg",
+   "alt": "SDResponse",
+   "width": 303,
+   "height": 713,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Running the Report</h3><p>1. Enter date range and select filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "servicereportstafffilter.jpg",
+   "alt": "ServiceReportStaffFilter",
+   "width": 1000,
+   "height": 273,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li>Select Report Filters</li><li><strong>Select Staff: </strong>Check individual staff members to view records for select staff only<ul><li>Include or exclude staff<ul><li>Single click to include staff</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 86,
+   "height": 13,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude staff</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 94,
+   "height": 10,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Locations: </strong>Check individual jobs to view records for select jobs only<ul><li>Include or exclude locations<ul><li>Single click to include locations</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 73,
+   "height": 12,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude locations</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 69,
+   "height": 11,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected</li><li><strong>Select Approval:</strong> Check approval status to view records for select status only<ul><li>Works with Admin setting</li><li>Include or exclude records of approval status<ul><li>Single click to include status</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "approvestatus.jpg",
+   "alt": "approvestatus",
+   "width": 90,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude status</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeapprovestatusfilter.jpg",
+   "alt": "excludeapprovestatusfilter",
+   "width": 90,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all records of any approval status if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "servicereportstaffreport.jpg",
+   "alt": "ServiceReportStaffReport",
+   "width": 516,
+   "height": 645,
+   "caption": ""
+  }
+ ]
+}

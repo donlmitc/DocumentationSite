@@ -1,0 +1,47 @@
+{
+ "slug": "timecards-by-employee",
+ "title": "Timecards by Employee",
+ "source": "timecards-by-employee.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review and approve timecards for individual employees</li><li><strong>Note: </strong>This is a legacy report. Using the Timecard Report sorted by Emp ID is recommended instead.</li><li>Includes:<ul><li>Employee total hours</li><li>Employee scheduled hours</li><li>Employee variance (Total hours - Scheduled hours)</li><li>Approval check box</li><li>Job</li><li>Work date</li><li>Scheduled start time</li><li>Scheduled end time</li><li>Scheduled hours</li><li>Actual start time (military time)</li><li>Actual end time (military time)</li><li>Start am \\ pm</li><li>End am \\ pm</li><li>Actual hours</li><li>Total</li><li>Variance (Total scheduled hours - Total hours)</li><li>Pay Type</li><li>Work code</li><li>Department</li><li>Comment</li><li>Absent code</li></ul></li></ul><h3>Running the Report</h3><ul><li>Select date range and filters</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcbyempfilter.jpg",
+   "alt": "TCbyEmpFilter",
+   "width": 593,
+   "height": 119,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to move date range forward or backwards by pay cycle<ul><li><strong>Employee: </strong>Select employee</li><li><strong>Employee Sort: </strong>Option to sort employees by:<ul><li>ID</li><li>Last name</li><li>First name</li></ul></li><li><strong>Employee Filter:</strong> Enter Employee code to select an employee</li></ul></li><li>Select \"Go\" to display report</li></ul><p><strong>[GoSmall]</strong></p><ul><li>Displays report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcbyempreport.jpg",
+   "alt": "TCbyEmpReport",
+   "width": 1000,
+   "height": 215,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Edit any text box field if within editing period<ul><li>Job</li><li>Work date</li><li>Actual Start time</li><li>Actual End time</li><li>Pay Type</li><li>Work code</li><li>Department</li><li>Comment</li><li>Absent code</li></ul></li><li><strong>Delete:</strong> Delete selected timecard</li><li><strong>AP: </strong>Check box in column to mark timecard approved</li><li><strong>Approve All: </strong>Use to approve all timecards at once</li><li><strong>Append:</strong> Use to add a new timecard</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tcbyempappend.jpg",
+   "alt": "TCbyEmpAppend",
+   "width": 307,
+   "height": 287,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Save: </strong>Use to save edited records</li></ul>"
+  }
+ ]
+}

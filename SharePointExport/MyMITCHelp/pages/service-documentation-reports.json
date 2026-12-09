@@ -1,0 +1,19 @@
+{
+ "slug": "service-documentation-reports",
+ "title": "Service Documentation Reports",
+ "source": "service-documentation-reports.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_e0faca84.png",
+   "alt": "service doc reports menu",
+   "width": 736,
+   "height": 371,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/exception-report.aspx\">Exception Report</a></li><li><a href=\"{{PAGEBASE}}/individual-summary-report-isd.aspx\">Individual Summary Report</a></li><li><a href=\"{{PAGEBASE}}/documentation-record-summary.aspx\">Documentation Record - Individual Summary</a></li><li><a href=\"{{PAGEBASE}}/documentation-record-detail.aspx\">Documentation Record - Individual Detail</a></li><li><a href=\"{{PAGEBASE}}/inspection-report.aspx\"> Inspection Report</a></li><li><a href=\"{{PAGEBASE}}/service-report-by-staff.aspx\">Service Report by Staff</a></li><li><a href=\"{{PAGEBASE}}/service-report-by-location-isd.aspx\">Service Report by Location </a></li><li><a href=\"{{PAGEBASE}}/activities-variance-report.aspx\">Activities Variance Report</a></li><li><a href=\"{{PAGEBASE}}/activity-average-response-staff.aspx\">Activity Average Response and Trend Report by Staff </a></li><li><a href=\"{{PAGEBASE}}/activity-average-reseponse-location-isd.aspx\">Activity Average Response and Trend Report by Client</a></li></ul>"
+  }
+ ]
+}

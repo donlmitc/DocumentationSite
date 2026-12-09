@@ -1,0 +1,503 @@
+{
+ "slug": "training_admin_access",
+ "title": "Training Admin Access",
+ "source": "training_admin_access.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_ce1759b7.png",
+   "alt": "Training Admin Access Training Admin",
+   "width": 606,
+   "height": 214,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Accessible to:<ul><li>Training Admin (View and edit all trainings)</li><li>Training Instructor (View and edit only trainings assigned to instructor)</li></ul></li><li>Use to:<ul><li>Create new training classes</li><li>Approve training requests</li><li>Enroll employees manually</li><li>View upcoming training classes</li><li>View and print training class employee roster</li><li>View expiring \\ expired trainings</li><li>View global training calendar</li></ul></li></ul><h2>Training</h2>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_574dcc86.png",
+   "alt": "Training Admin Access Training 2",
+   "width": 444,
+   "height": 260,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_df10cc65.png",
+   "alt": "My Training Access add training 1",
+   "width": 476,
+   "height": 387,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Training to add, edit or view classes for that training code</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_addtrainingclass.jpg",
+   "alt": "TCE_AddTrainingClass",
+   "width": 368,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "addnewclass.jpg",
+   "alt": "AddNewClass",
+   "width": 139,
+   "height": 42,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to add a new class</p>"
+  },
+  {
+   "type": "image",
+   "file": "addnewtraining.jpg",
+   "alt": "AddNewTraining",
+   "width": 313,
+   "height": 694,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Class Date:</strong> Date of the class</li><li>Select <strong>[mag4]</strong> to add an Instructor to a class</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "traininginstructor.jpg",
+   "alt": "TrainingInstructor",
+   "width": 209,
+   "height": 267,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Instructor will be able to view &amp; edit classes assigned to them<ul><li>Must have \"Instructor\" checked in Staff Admin profile</li><li>Optionally add an instructor's name manually into field<ul><li>If Instructor name is typed manually into Instructor field rather than selected from Instructor menu, class will not be linked to the instructor in their Training Admin screen</li></ul></li></ul></li><li><strong>Number of Days Valid:</strong> Used to calculate the expiration date in Training History<ul><li>Automatically populates from corresponding Training in MITC RS2 &gt;  Human Resources &gt;  HR Manager &gt;  Files &gt;  Training</li><li>Leave blank if no expiration date</li></ul></li><li><strong>Cost: </strong>Enter cost of class if applicable</li><li><strong>Supplies:</strong> Enter supplies needed if applicable</li><li><strong>Synopsis: </strong>Enter class description</li><li><strong>Min Size: </strong>Minimum number of employees</li><li><strong>Max Size:</strong> Maximum number of employees<ul><li>Employees will not be allowed to enroll if the number of employees already enrolled in the class is equal to the Max Size</li></ul></li><li><strong>Publication Date:</strong> Date the class will start to appear on the Employee Training Calendar</li><li><strong>Close Registration:</strong> Closes registration __ days before the first day of class<ul><li>Enrollment will not be allowed in a class if current date is equal to or sooner than the Close Registration: NN Days before class number<ul><li>Example: Employee can’t enroll on 8 \\ 01 for a class on 08 \\ 02 if registration closes 3 days before the class starts</li><li>Note: Training Admin can continue to enroll employees after registration is closed</li></ul></li></ul></li><li>Use \"Save\" to save training class</li></ul><h3>View and Edit Training Class Details</h3><h3><strong>[TrainingClassDetail]</strong></h3><h4>Edit Class</h4><ul><li>Select \"Edit Class\" to edit training class details<ul><li>Classes older than current date cannot be edited</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingclassmoreinfo.jpg",
+   "alt": "TrainingClassMoreInfo",
+   "width": 315,
+   "height": 694,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Enrollment Closed: </strong>If checked, employees can no longer enroll in course<ul><li><strong>Class Canceled: </strong>If checked, class is marked as canceled<ul><li>Class no longer displays on Training Calendar</li></ul></li><li>Select \"Back\" to return to previous screen</li></ul></li></ul><h4>Copy Class</h4><ul><li>Select \"Copy Class\" to copy training class to create a new class<ul><li>Copies information but not attendees</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "addnewtraining.jpg",
+   "alt": "AddNewTraining",
+   "width": 313,
+   "height": 694,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Enrolled</h4><ul><li>Select \"Enrolled\" to see list of enrolled employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingenrollmentlist.jpg",
+   "alt": "TrainingEnrollmentList",
+   "width": 225,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employees who have enrolled in the class and are approved to attend are in green<ul><li>Employees who have enrolled in the class, but were rejected to attend are in red with a <strong>[rejectedsymbol]</strong></li><li>Once training is complete, includes employee's status<ul><li>Example: \"Passed\" or \"Rejected\"</li></ul></li><li>Pending enrollment requests are yellow with a <strong>[pendingsymbol2]</strong></li></ul></li><li>Select Employee to edit employee's status<ul><li>Before class scheduled to occur</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_37d3d5c0.png",
+   "alt": "Training Admin Access App 2",
+   "width": 286,
+   "height": 419,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Update status to \"Rejected\"<ul><li>Update paid status<ul><li>Enter comment (optional)</li></ul></li><li>After class scheduled to occur</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_updatestatusafter.jpg",
+   "alt": "TCE_UpdateStatusAfter",
+   "width": 236,
+   "height": 287,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Update completion status<ul><li>Enter comment (optional)</li></ul></li></ul><h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Employees Awaiting Approval</h4><ul><li>Lists employees with pending Training Class Enrollment requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingempappr.jpg",
+   "alt": "TrainingEmpAppr",
+   "width": 294,
+   "height": 96,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Approve\" or \"Reject\" to update employee's status</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_7c436833.png",
+   "alt": "Training admin Access Training 3",
+   "width": 936,
+   "height": 317,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Today's Classes</h2><ul><li>Use to view today's training classes</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_5533ebaf.png",
+   "alt": "Training Admin Access Today's classes",
+   "width": 522,
+   "height": 163,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Class to view more information and employee requests awaiting approval</li></ul><p>oSelect number under Registered or Approved to view list of employees<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "tce_tc.jpg",
+   "alt": "TCE_TC",
+   "width": 298,
+   "height": 388,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "tce_emplistdiversity.jpg",
+   "alt": "TCE_EmpListDiversity",
+   "width": 170,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Approved Enrollment employees display in green<ul><li>Pending Enrollment employees display in yellow with a <strong>[pendingsymbol2]</strong></li><li>Rejected Enrollment employees display in red with a <strong>[rejectedsymbol]</strong></li><li>Select employee to update status</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_848737a1.png",
+   "alt": "Training Admin Access app2",
+   "width": 283,
+   "height": 414,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Upcoming Classes</h2><ul><li>Use to view upcoming training classes</li><li>Displays trainings scheduled within 30 days</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_3aa32559.png",
+   "alt": "Training Admin Access Upcoming Classes",
+   "width": 592,
+   "height": 193,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>View number of employees registered vs. number of employees approved</li><li>Select class to view more details</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_9f55c0a1.png",
+   "alt": "Training Admin Aprrove 1",
+   "width": 527,
+   "height": 391,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Enrolled view list of employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "upcommingenrolled.jpg",
+   "alt": "upcommingenrolled",
+   "width": 221,
+   "height": 208,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Approved Enrollment employees display in green<ul><li>Pending Enrollment employees display in yellow with a <strong>[pendingsymbol2]</strong></li><li>Rejected Enrollment employees display in red with a <strong>[rejectedsymbol]</strong></li><li>Select employee to update status</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_847fd975.png",
+   "alt": "Training admin access app3",
+   "width": 283,
+   "height": 414,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Registrant's Awaiting Approval</h2>"
+  },
+  {
+   "type": "image",
+   "file": "training_awaitingapproval.jpg",
+   "alt": "Training_AwaitingApproval",
+   "width": 350,
+   "height": 122,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists classes with registrants awaiting approval</li><li>Select class to view class profile</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_55be8317.png",
+   "alt": "Training Admin Access Approve 1",
+   "width": 581,
+   "height": 431,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select number under awaiting approval to view list of employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_emplistdiversity.jpg",
+   "alt": "TCE_EmpListDiversity",
+   "width": 170,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employee to update status</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_a8a04718.png",
+   "alt": "Training Admin Access update status",
+   "width": 268,
+   "height": 393,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Expiring/Expired Training</h2>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b27b4e87.png",
+   "alt": "Training Admin Access Expiring training",
+   "width": 679,
+   "height": 525,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Trainings</h3><ul><li>Lists classes with expiring \\ expired training</li></ul><h3><strong>[TrainExTrain2]</strong></h3><ul><li>Green = low percentage of employees with expired \\ expiring training</li><li>Red= high percentage of employees with expired \\ expiring training</li><li>Blue = 0 employees with expired \\ expiring training</li></ul><h3>Home Job Required Trainings </h3><ul><li>If there is no training history record for a Home Job Required Training, it will show as Load Home Job Required Training</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "loadhomejobreq1_zoom56.png",
+   "alt": "Loadhomejobreq1",
+   "width": 406,
+   "height": 65,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If there is a training history record for a Home Job Required Training, it will show up as a regular training</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "loadjobreq2_zoom57.png",
+   "alt": "loadjobreq2",
+   "width": 413,
+   "height": 78,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Employees Trainings </h3><ul><li>Employees that require Home Job Required Training are listed first using myProfile sorts, then employees that require additional trainings start a new list below</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tec_ex1_zoom80.png",
+   "alt": "TEC_EX1",
+   "width": 613,
+   "height": 746,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists trainings with upcoming or past expiration dates<ul><li>Colors indicate training expired within number of days based on Company Admin settings</li></ul></li><li>If upcoming training class scheduled, option to Enroll Now<ul><li>Select \"Enroll Now\"</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "_zoom66.png",
+   "alt": "",
+   "width": 475,
+   "height": 89,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select class date</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "enrollnow1_zoom67.png",
+   "alt": "Enrollnow1",
+   "width": 205,
+   "height": 95,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Enroll\" to confirm enrollment</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "enrollnow3_zoom58.png",
+   "alt": "Enrollnow3",
+   "width": 351,
+   "height": 276,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Class added to employee's \"Enrolled in Class\" list</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_e2_zoom71.png",
+   "alt": "TCE_E2",
+   "width": 515,
+   "height": 99,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"Load Home Job Required Training\" to load job requirements from MITC RS2 &gt;Jobs\\Job Requirements</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "loadhomejobreq1_zoom69.png",
+   "alt": "Loadhomejobreq1",
+   "width": 498,
+   "height": 79,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Set up Job Requirements myMITC RS2 &gt;  Manager Dashboard &gt;  Admin &gt;  <a href=\"{{PAGEBASE}}/administrative_settings.aspx\">Jobs</a><ul><li>Also may be set up in MITC RS2 &gt;  Jobs &gt;  Job Requirments</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobrequirementmymitc.jpg",
+   "alt": "JobRequirementmyMITC",
+   "width": 505,
+   "height": 521,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Training Calendar</h2>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_857f6e8c.png",
+   "alt": "Training Admin Access Training cal 1png",
+   "width": 930,
+   "height": 616,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Shows both canceled and active classes<ul><li>Red = past course</li><li>Yellow = today's course</li><li>Green = upcoming course</li><li><strong>[Minus]</strong>= canceled course</li></ul></li><li>Displays:<ul><li>Name of training</li><li>Time of training</li><li>Percentage of enrollment based on max class size and employees already enrolled</li></ul></li><li>Select training to edit or copy class or approve registration requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_e91966fd.png",
+   "alt": "Training Admin Access Class Dates 1",
+   "width": 316,
+   "height": 343,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Note:</strong> Training Admin calendar doesn’t allow user enrollment<ul><li>Training Admins should use training calendar under MyTraining<ul><li>User may still view if they are already enrolled in the class</li></ul></li></ul></li></ul>"
+  }
+ ]
+}

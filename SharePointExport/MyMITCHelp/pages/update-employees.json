@@ -1,0 +1,123 @@
+{
+ "slug": "update-employees",
+ "title": "Update Employees",
+ "source": "update-employees.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to update employee information from MITC to myMITC</li><li>Select \"Update Employees\"<ul><li>Service Monitor displays indicating the different update steps being processed<ul><li>Select \"Cancel\" to cancel the update process</li><li>Select the <strong>[redxclose]</strong> to close the service monitor after the process has finished</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "updateesm1.png",
+   "alt": "UpdateESM1",
+   "width": 79,
+   "height": 74,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm2.png",
+   "alt": "UpdateESM2",
+   "width": 107,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm3.png",
+   "alt": "UpdateESM3",
+   "width": 317,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm4.png",
+   "alt": "UpdateESM4",
+   "width": 195,
+   "height": 91,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm5.png",
+   "alt": "UpdateESM5",
+   "width": 151,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm6.png",
+   "alt": "UpdateESM6",
+   "width": 153,
+   "height": 91,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm7.png",
+   "alt": "UpdateESM7",
+   "width": 84,
+   "height": 92,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm8.png",
+   "alt": "UpdateESM8",
+   "width": 82,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm9.png",
+   "alt": "UpdateESM9",
+   "width": 81,
+   "height": 87,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm10.png",
+   "alt": "UpdateESM10",
+   "width": 81,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm11.png",
+   "alt": "UpdateESM11",
+   "width": 81,
+   "height": 87,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm12.png",
+   "alt": "UpdateESM12",
+   "width": 323,
+   "height": 89,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm13.png",
+   "alt": "UpdateESM13",
+   "width": 220,
+   "height": 219,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "updateesm14.png",
+   "alt": "UpdateESM14",
+   "width": 219,
+   "height": 214,
+   "caption": ""
+  }
+ ]
+}

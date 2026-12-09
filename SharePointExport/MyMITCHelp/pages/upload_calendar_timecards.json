@@ -1,0 +1,123 @@
+{
+ "slug": "upload_calendar_timecards",
+ "title": "Upload Calendar Timecards",
+ "source": "upload_calendar_timecards.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "uploadcalendartc_menu.jpg",
+   "alt": "UploadCalendarTC_Menu",
+   "width": 190,
+   "height": 112,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>MITC Desktop Application Set-Up</h2><ul><li>Correct Pay Cycle dates must be entered in MITC</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "paycycle.jpg",
+   "alt": "Located in Payroll Preparation",
+   "width": 408,
+   "height": 329,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Located in Payroll Preparation</p><h2>MyMITC Mobile Set-Up</h2><h3>Related Pay Types Admin Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "pta.jpg",
+   "alt": "PTA",
+   "width": 458,
+   "height": 741,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select MITC Pay Type</li></ul><p><strong>Can request on calendar: </strong>If checked, employees can request PTO with pay type on calendar</p><p><strong>Exclude from Upload Calendar Time Cards: </strong>If checked, records with selected pay type excluded from Upload Calendar timecards procedure</p><h3>Related Expense Admin Settings</h3><h3><strong>[UploadCalendarTC_Expense]</strong></h3><ul><li>If \"Create Timecard\" is checked, then expense type is included in Upload Calendar Timecard procedure</li></ul><h2>Running Upload Calendar Timecards Procedure</h2><ul><li>Use to convert approved calendar requests to timecard database</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "uct_cal.jpg",
+   "alt": "UCT_Cal",
+   "width": 595,
+   "height": 187,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes:<ul><li>Approved PTO requests<ul><li>Excludes Pay types with \"Exclude from Upload Calendar Timecards\" checked</li></ul></li><li>Approved expense requests (Amounts uploaded to Expenses).<a href=\"{{PAGEBASE}}/upload_calendar_timecards.aspx\"> See additional details for uploaded expense requests timecards. </a></li><li>Approved billing expense requests (Amounts uploaded to Billing Expenses)</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "uploadcaltc_proc.jpg",
+   "alt": "UploadCalTC_Proc",
+   "width": 525,
+   "height": 216,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>1. Select Company</p><p>2. Select Pay Cycle</p><p>3. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "uploadcalendartc_summary.jpg",
+   "alt": "UploadCalendarTC_summary",
+   "width": 527,
+   "height": 272,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists number of records uploaded for each employee</li><li>View timecards in MITC or on MyMITC reports</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "uct_edittc.jpg",
+   "alt": "MITC Edit Timecards",
+   "width": 680,
+   "height": 436,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>MITC Edit Timecards</p>"
+  },
+  {
+   "type": "image",
+   "file": "mitceditbilling.jpg",
+   "alt": "MITC Edit Billing",
+   "width": 675,
+   "height": 434,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>MITC Edit Billing</p>"
+  },
+  {
+   "type": "image",
+   "file": "uct_tcreport.jpg",
+   "alt": "MyMITC Mobile Timecard Report",
+   "width": 936,
+   "height": 301,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>MyMITC Mobile Timecard Report</p><h4>Expense Requests Made for Current Pay Period</h4><ul><li>Requests in Comments: Expense Request Date is included in the Comment of the uploaded timecard</li><li>Work Date of timecard: Work Date of the timecard matches Expense Request date</li></ul><h4> </h4><h4>Expense Requests Made for Previous Pay Periods </h4><ul><li>Requests in Comments: Expense Request Date is included in the Comment of the uploaded timecard<ul><li>(Example) Expense Request was uploaded during pay period where 09\\01\\2024 is the pay period start date but the request was made for date 08\\21\\2024</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_9e67389f.png",
+   "alt": "Upload Calander timecards Exspense request 1",
+   "width": 1000,
+   "height": 80,
+   "caption": ""
+  }
+ ]
+}

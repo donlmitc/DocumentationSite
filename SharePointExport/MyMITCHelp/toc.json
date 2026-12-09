@@ -1,0 +1,1414 @@
+[
+ {
+  "title": "Introduction",
+  "file": "introduction.htm",
+  "children": [],
+  "slug": "introduction"
+ },
+ {
+  "title": "Administrative Settings",
+  "file": "administrative_settings.htm",
+  "children": [
+   {
+    "title": "Organization Chart",
+    "file": "organization-chart.htm",
+    "children": [],
+    "slug": "organization-chart"
+   },
+   {
+    "title": "Jobs",
+    "file": "jobs3.htm",
+    "children": [],
+    "slug": "jobs3"
+   },
+   {
+    "title": "Edit Job Activity Validation",
+    "file": "edit-job-activity-validation2.htm",
+    "children": [],
+    "slug": "edit-job-activity-validation2"
+   },
+   {
+    "title": "Jobs Map",
+    "file": "jobs-map2.htm",
+    "children": [],
+    "slug": "jobs-map2"
+   },
+   {
+    "title": "Physical Locations",
+    "file": "physical-locations2.htm",
+    "children": [],
+    "slug": "physical-locations2"
+   },
+   {
+    "title": "View Requests",
+    "file": "view-requests.htm",
+    "children": [],
+    "slug": "view-requests"
+   },
+   {
+    "title": "Staff Admin",
+    "file": "staff-admin.htm",
+    "children": [],
+    "slug": "staff-admin"
+   },
+   {
+    "title": "Update Employees",
+    "file": "update-employees.htm",
+    "children": [],
+    "slug": "update-employees"
+   },
+   {
+    "title": "Calendar Admin",
+    "file": "calendar-admin.htm",
+    "children": [],
+    "slug": "calendar-admin"
+   },
+   {
+    "title": "Web News Admin",
+    "file": "web-news-admin.htm",
+    "children": [],
+    "slug": "web-news-admin"
+   },
+   {
+    "title": "Messaging Admin",
+    "file": "messaging-admin.htm",
+    "children": [],
+    "slug": "messaging-admin"
+   },
+   {
+    "title": "Web Alert Admin",
+    "file": "web-alert-admin.htm",
+    "children": [],
+    "slug": "web-alert-admin"
+   },
+   {
+    "title": "Permission Group Admin",
+    "file": "permission-group-admin.htm",
+    "children": [],
+    "slug": "permission-group-admin"
+   },
+   {
+    "title": "List Admin",
+    "file": "list-admin.htm",
+    "children": [],
+    "slug": "list-admin"
+   },
+   {
+    "title": "Expense Admin",
+    "file": "expense-admin.htm",
+    "children": [],
+    "slug": "expense-admin"
+   },
+   {
+    "title": "Remove Duplicate Attendance Records",
+    "file": "remove-duplicate-attendance-re.htm",
+    "children": [],
+    "slug": "remove-duplicate-attendance-re"
+   },
+   {
+    "title": "Upload Calendar Timecards",
+    "file": "upload_calendar_timecards.htm",
+    "children": [],
+    "slug": "upload_calendar_timecards"
+   },
+   {
+    "title": "Generate Salary Timecards",
+    "file": "generate-salary-timecards.htm",
+    "children": [],
+    "slug": "generate-salary-timecards"
+   },
+   {
+    "title": "Integrations",
+    "file": "integrations.htm",
+    "children": [],
+    "slug": "integrations"
+   },
+   {
+    "title": "Companies Admin",
+    "file": "companies-admin.htm",
+    "children": [],
+    "slug": "companies-admin"
+   },
+   {
+    "title": "Application Settings",
+    "file": "application-settings.htm",
+    "children": [],
+    "slug": "application-settings"
+   },
+   {
+    "title": "FVV Fob Admin",
+    "file": "fvv-fob-admin.htm",
+    "children": [],
+    "slug": "fvv-fob-admin"
+   },
+   {
+    "title": "Access Levels",
+    "file": "access-levels.htm",
+    "children": [],
+    "slug": "access-levels"
+   },
+   {
+    "title": "Staff Admin",
+    "file": "staff_admin.htm",
+    "children": [
+     {
+      "title": "Assign Manager Permissions",
+      "file": "assign_manager_permissions.htm",
+      "children": [],
+      "slug": "assign_manager_permissions"
+     },
+     {
+      "title": "Terminated Employees",
+      "file": "terminated_employees.htm",
+      "children": [],
+      "slug": "terminated_employees"
+     }
+    ],
+    "slug": "staff_admin"
+   },
+   {
+    "title": "Companies Admin",
+    "file": "companies_admin.htm",
+    "children": [
+     {
+      "title": "Pay Cycles Admin",
+      "file": "pay_cycles_companies_admin_setting.htm",
+      "children": [],
+      "slug": "pay_cycles_companies_admin_setting"
+     },
+     {
+      "title": "Pay Types Admin",
+      "file": "pay_types_companies_admin_setting.htm",
+      "children": [],
+      "slug": "pay_types_companies_admin_setting"
+     },
+     {
+      "title": "Dashboard Admin",
+      "file": "dashboard-admin.htm",
+      "children": [],
+      "slug": "dashboard-admin"
+     },
+     {
+      "title": "Application",
+      "file": "application_companies_admin_settings.htm",
+      "children": [],
+      "slug": "application_companies_admin_settings"
+     },
+     {
+      "title": "Addresses",
+      "file": "addresses_companies_admin_setting.htm",
+      "children": [],
+      "slug": "addresses_companies_admin_setting"
+     },
+     {
+      "title": "Attendance Records",
+      "file": "attendance_records_companies_admin_setting.htm",
+      "children": [],
+      "slug": "attendance_records_companies_admin_setting"
+     },
+     {
+      "title": "Client Profiles",
+      "file": "client_profiles_companies_admin_setting.htm",
+      "children": [],
+      "slug": "client_profiles_companies_admin_setting"
+     },
+     {
+      "title": "Consumer View",
+      "file": "consumer_view_companies_admin_setting.htm",
+      "children": [],
+      "slug": "consumer_view_companies_admin_setting"
+     },
+     {
+      "title": "Estimated Pay",
+      "file": "estimated_pay_companies_admin_setting.htm",
+      "children": [],
+      "slug": "estimated_pay_companies_admin_setting"
+     },
+     {
+      "title": "Mileage\\Expenses",
+      "file": "mileage_expenses_companies_admin_setting.htm",
+      "children": [],
+      "slug": "mileage_expenses_companies_admin_setting"
+     },
+     {
+      "title": "Operations",
+      "file": "operations_companies_admin_setting.htm",
+      "children": [],
+      "slug": "operations_companies_admin_setting"
+     },
+     {
+      "title": "PTO",
+      "file": "pto_companies_admin_setting.htm",
+      "children": [],
+      "slug": "pto_companies_admin_setting"
+     },
+     {
+      "title": "Schedules",
+      "file": "schedules_companies_admin_setting.htm",
+      "children": [],
+      "slug": "schedules_companies_admin_setting"
+     },
+     {
+      "title": "Service Documentation",
+      "file": "service_documentation_companies_admin_setting.htm",
+      "children": [],
+      "slug": "service_documentation_companies_admin_setting"
+     },
+     {
+      "title": "Task Scheduler",
+      "file": "task_scheduler_companies_admin_setting.htm",
+      "children": [],
+      "slug": "task_scheduler_companies_admin_setting"
+     },
+     {
+      "title": "Timecards",
+      "file": "timecards_companies_admin_setting.htm",
+      "children": [],
+      "slug": "timecards_companies_admin_setting"
+     },
+     {
+      "title": "Training",
+      "file": "training_companies_admin_setting.htm",
+      "children": [],
+      "slug": "training_companies_admin_setting"
+     },
+     {
+      "title": "myCommunications",
+      "file": "mycommunications_companies_admin_setting.htm",
+      "children": [],
+      "slug": "mycommunications_companies_admin_setting"
+     },
+     {
+      "title": "Misc. Settings",
+      "file": "misc__settings_companies_admin_setting.htm",
+      "children": [],
+      "slug": "misc__settings_companies_admin_setting"
+     }
+    ],
+    "slug": "companies_admin"
+   },
+   {
+    "title": "Application Settings",
+    "file": "application_settings.htm",
+    "children": [
+     {
+      "title": "Page Links & Buttons",
+      "file": "page-links-and-buttons.htm",
+      "children": [],
+      "slug": "page-links-and-buttons"
+     }
+    ],
+    "slug": "application_settings"
+   },
+   {
+    "title": "Jobs",
+    "file": "jobs.htm",
+    "children": [],
+    "slug": "jobs"
+   },
+   {
+    "title": "Security",
+    "file": "security.htm",
+    "children": [],
+    "slug": "security"
+   },
+   {
+    "title": "Auto Add Employees",
+    "file": "auto_add_employees.htm",
+    "children": [],
+    "slug": "auto_add_employees"
+   }
+  ],
+  "slug": "administrative_settings"
+ },
+ {
+  "title": "Global Documents",
+  "file": "global_documents.htm",
+  "children": [],
+  "slug": "global_documents"
+ },
+ {
+  "title": "User Information",
+  "file": "user_information.htm",
+  "children": [
+   {
+    "title": "Password Rules",
+    "file": "password-rules.htm",
+    "children": [],
+    "slug": "password-rules"
+   }
+  ],
+  "slug": "user_information"
+ },
+ {
+  "title": "Web Clock",
+  "file": "web_clock.htm",
+  "children": [
+   {
+    "title": "Web Clock with Surveys",
+    "file": "web-clock-with-surveys.htm",
+    "children": [],
+    "slug": "web-clock-with-surveys"
+   },
+   {
+    "title": "Web Clock Validations & Restrictions",
+    "file": "web_clock_restrictions.htm",
+    "children": [
+     {
+      "title": "Group Service Documentation Warnings & Restrictions",
+      "file": "group-service-documentation-wa.htm",
+      "children": [],
+      "slug": "group-service-documentation-wa"
+     },
+     {
+      "title": "MO ISD Requirement",
+      "file": "mo-isd-requirement.htm",
+      "children": [],
+      "slug": "mo-isd-requirement"
+     }
+    ],
+    "slug": "web_clock_restrictions"
+   },
+   {
+    "title": "Service Documentation",
+    "file": "service_documentation.htm",
+    "children": [],
+    "slug": "service_documentation"
+   }
+  ],
+  "slug": "web_clock"
+ },
+ {
+  "title": "Timesheet",
+  "file": "timesheet.htm",
+  "children": [
+   {
+    "title": "Web Timesheets",
+    "file": "web_timesheets.htm",
+    "children": [],
+    "slug": "web_timesheets"
+   },
+   {
+    "title": "Service Documentation",
+    "file": "service-documentation.htm",
+    "children": [],
+    "slug": "service-documentation"
+   }
+  ],
+  "slug": "timesheet"
+ },
+ {
+  "title": "myCheckIn",
+  "file": "mycheckin.htm",
+  "children": [],
+  "slug": "mycheckin"
+ },
+ {
+  "title": "myBenefits",
+  "file": "mybenefits.htm",
+  "children": [],
+  "slug": "mybenefits"
+ },
+ {
+  "title": "myTraining",
+  "file": "my_training.htm",
+  "children": [
+   {
+    "title": "Auto Update Training",
+    "file": "auto_update_training.htm",
+    "children": [],
+    "slug": "auto_update_training"
+   },
+   {
+    "title": "HR Manager",
+    "file": "hr_manager.htm",
+    "children": [],
+    "slug": "hr_manager"
+   },
+   {
+    "title": "Manager Access",
+    "file": "mytraining_manager.htm",
+    "children": [],
+    "slug": "mytraining_manager"
+   },
+   {
+    "title": "Training Admin Access",
+    "file": "training_admin_access.htm",
+    "children": [],
+    "slug": "training_admin_access"
+   },
+   {
+    "title": "Instructor Access",
+    "file": "instructor_access.htm",
+    "children": [],
+    "slug": "instructor_access"
+   },
+   {
+    "title": "Employee Access",
+    "file": "mytraining_employee_access.htm",
+    "children": [],
+    "slug": "mytraining_employee_access"
+   },
+   {
+    "title": "eNotify Training Alerts",
+    "file": "enotify_training_alerts.htm",
+    "children": [],
+    "slug": "enotify_training_alerts"
+   }
+  ],
+  "slug": "my_training"
+ },
+ {
+  "title": "myCalendar",
+  "file": "my_calendar.htm",
+  "children": [
+   {
+    "title": "Employee View",
+    "file": "employee_view_calendar.htm",
+    "children": [],
+    "slug": "employee_view_calendar"
+   },
+   {
+    "title": "Manager View of Employee Calendar",
+    "file": "manager_view_of_employee_calen.htm",
+    "children": [],
+    "slug": "manager_view_of_employee_calen"
+   }
+  ],
+  "slug": "my_calendar"
+ },
+ {
+  "title": "Phone List",
+  "file": "phone_list.htm",
+  "children": [],
+  "slug": "phone_list"
+ },
+ {
+  "title": "Manager Dashboard",
+  "file": "managers.htm",
+  "children": [
+   {
+    "title": "Time and Attendance Dashboard (Dashboard for Admins)",
+    "file": "dashboard-for-admins.htm",
+    "children": [],
+    "slug": "dashboard-for-admins"
+   },
+   {
+    "title": "Daily Dashboard",
+    "file": "new_daily_report.htm",
+    "children": [],
+    "slug": "new_daily_report"
+   },
+   {
+    "title": "Quick Attendance Check",
+    "file": "quick_attendance_check.htm",
+    "children": [],
+    "slug": "quick_attendance_check"
+   },
+   {
+    "title": "Time and Attendance",
+    "file": "time_and_attendance.htm",
+    "children": [
+     {
+      "title": "Attendance Log By Job",
+      "file": "attendance-log-by-job.htm",
+      "children": [],
+      "slug": "attendance-log-by-job"
+     },
+     {
+      "title": "Attendance Log by Employee",
+      "file": "attendance-log-by-employee.htm",
+      "children": [],
+      "slug": "attendance-log-by-employee"
+     },
+     {
+      "title": "Attendance Overlap Report",
+      "file": "attendance-overlap-report.htm",
+      "children": [],
+      "slug": "attendance-overlap-report"
+     },
+     {
+      "title": "Weekly Attendance",
+      "file": "weekly-attendance.htm",
+      "children": [],
+      "slug": "weekly-attendance"
+     },
+     {
+      "title": "Attendance and Schedule Management Form",
+      "file": "attendance-and-schedule-managementform.htm",
+      "children": [],
+      "slug": "attendance-and-schedule-managementform"
+     },
+     {
+      "title": "Attendance Map",
+      "file": "attendance-map.htm",
+      "children": [],
+      "slug": "attendance-map"
+     },
+     {
+      "title": "myCheckIn Report",
+      "file": "mycheckin-report.htm",
+      "children": [],
+      "slug": "mycheckin-report"
+     },
+     {
+      "title": "myCheckIn Schedule",
+      "file": "mycheckin-schedule.htm",
+      "children": [],
+      "slug": "mycheckin-schedule"
+     },
+     {
+      "title": "Attendance Request Report",
+      "file": "attendance-request-report.htm",
+      "children": [],
+      "slug": "attendance-request-report"
+     },
+     {
+      "title": "Attendance Edits Top Users",
+      "file": "attendance-edits-top-users.htm",
+      "children": [],
+      "slug": "attendance-edits-top-users"
+     },
+     {
+      "title": "Attendance Report by Job",
+      "file": "attendance-report.htm",
+      "children": [],
+      "slug": "attendance-report"
+     },
+     {
+      "title": "Attendance Report by Employee",
+      "file": "attendance-report-by-employee.htm",
+      "children": [],
+      "slug": "attendance-report-by-employee"
+     },
+     {
+      "title": "Budget Summary Report",
+      "file": "budget-summary-report.htm",
+      "children": [],
+      "slug": "budget-summary-report"
+     },
+     {
+      "title": "Budget Summary Report by Day",
+      "file": "budget-summary-report-by-day.htm",
+      "children": [],
+      "slug": "budget-summary-report-by-day"
+     },
+     {
+      "title": "Overtime Report",
+      "file": "overtime-report.htm",
+      "children": [],
+      "slug": "overtime-report"
+     },
+     {
+      "title": "Overtime Early Warning Report",
+      "file": "overtime-early-warning-report.htm",
+      "children": [],
+      "slug": "overtime-early-warning-report"
+     }
+    ],
+    "slug": "time_and_attendance"
+   },
+   {
+    "title": "Timecards",
+    "file": "timecards.htm",
+    "children": [
+     {
+      "title": "Timecard Report",
+      "file": "timecard-report.htm",
+      "children": [],
+      "slug": "timecard-report"
+     },
+     {
+      "title": "Timecard Overlap Report",
+      "file": "timecard-overlap-report.htm",
+      "children": [],
+      "slug": "timecard-overlap-report"
+     },
+     {
+      "title": "Timecards By Exception",
+      "file": "timecards-by-exception.htm",
+      "children": [],
+      "slug": "timecards-by-exception"
+     },
+     {
+      "title": "Timecards by Employee",
+      "file": "timecards-by-employee.htm",
+      "children": [],
+      "slug": "timecards-by-employee"
+     },
+     {
+      "title": "Timecards by Job",
+      "file": "timecards-by-job.htm",
+      "children": [],
+      "slug": "timecards-by-job"
+     },
+     {
+      "title": "Pay Type Report",
+      "file": "pay-type-report.htm",
+      "children": [],
+      "slug": "pay-type-report"
+     },
+     {
+      "title": "Paid Time Benefits",
+      "file": "paid-time-benefits.htm",
+      "children": [],
+      "slug": "paid-time-benefits"
+     },
+     {
+      "title": "PTO Request Report",
+      "file": "pto-request-report.htm",
+      "children": [],
+      "slug": "pto-request-report"
+     },
+     {
+      "title": "Budget Summary Report (Timecards)",
+      "file": "budget-summary-report-(timecar.htm",
+      "children": [],
+      "slug": "budget-summary-report--timecar"
+     }
+    ],
+    "slug": "timecards"
+   },
+   {
+    "title": "Client Timesheets",
+    "file": "client_timesheets.htm",
+    "children": [],
+    "slug": "client_timesheets"
+   },
+   {
+    "title": "Staff and Client Schedules",
+    "file": "staff_and_client_schedules.htm",
+    "children": [
+     {
+      "title": "Scheduling Manager Dashboard",
+      "file": "scheduling-manager-dashboard.htm",
+      "children": [],
+      "slug": "scheduling-manager-dashboard"
+     },
+     {
+      "title": "Job Schedules",
+      "file": "job-schedules-.htm",
+      "children": [],
+      "slug": "job-schedules"
+     },
+     {
+      "title": "Call Offs",
+      "file": "call-offs.htm",
+      "children": [],
+      "slug": "call-offs"
+     },
+     {
+      "title": "Fill Open Shifts",
+      "file": "fill-open-shifts.htm",
+      "children": [],
+      "slug": "fill-open-shifts"
+     },
+     {
+      "title": "Visual Schedules",
+      "file": "visual-schedules.htm",
+      "children": [],
+      "slug": "visual-schedules"
+     },
+     {
+      "title": "Job Calendars",
+      "file": "job-calendars.htm",
+      "children": [],
+      "slug": "job-calendars"
+     },
+     {
+      "title": "Scheduling Reports",
+      "file": "sched_reports.htm",
+      "children": [],
+      "slug": "sched_reports"
+     },
+     {
+      "title": "Edit Saved Schedules",
+      "file": "edit-saved-schedules.htm",
+      "children": [],
+      "slug": "edit-saved-schedules"
+     },
+     {
+      "title": "Saved Schedules Open Shifts",
+      "file": "saved-schedules-open-shifts2.htm",
+      "children": [],
+      "slug": "saved-schedules-open-shifts2"
+     },
+     {
+      "title": "Roll Schedules Forward",
+      "file": "roll-schedules-forward.htm",
+      "children": [],
+      "slug": "roll-schedules-forward"
+     },
+     {
+      "title": "Set Current Scheduling Period",
+      "file": "set-current-scheduling-period.htm",
+      "children": [],
+      "slug": "set-current-scheduling-period"
+     },
+     {
+      "title": "Edit Client Availability Schedule",
+      "file": "edit-client-availability-sched.htm",
+      "children": [],
+      "slug": "edit-client-availability-sched"
+     },
+     {
+      "title": "Saved Schedule - Available Employees by Job/Client",
+      "file": "saved-schedule---available-emp.htm",
+      "children": [],
+      "slug": "saved-schedule---available-emp"
+     },
+     {
+      "title": "Saved Schedule - Available Jobs/Client by Employee",
+      "file": "saved-schedule---available-job.htm",
+      "children": [],
+      "slug": "saved-schedule---available-job"
+     },
+     {
+      "title": "Task Scheduler",
+      "file": "task-type-report.htm",
+      "children": [],
+      "slug": "task-type-report"
+     },
+     {
+      "title": "Availability Criteria",
+      "file": "availability_criteria.htm",
+      "children": [],
+      "slug": "availability_criteria"
+     },
+     {
+      "title": "Employee View",
+      "file": "sched_employee_view.htm",
+      "children": [],
+      "slug": "sched_employee_view"
+     }
+    ],
+    "slug": "staff_and_client_schedules"
+   },
+   {
+    "title": "Employees",
+    "file": "employees.htm",
+    "children": [],
+    "slug": "employees"
+   },
+   {
+    "title": "Expenses",
+    "file": "expenses.htm",
+    "children": [],
+    "slug": "expenses"
+   },
+   {
+    "title": "Admin",
+    "file": "admin.htm",
+    "children": [
+     {
+      "title": "Organization Chart",
+      "file": "admin2.htm",
+      "children": [],
+      "slug": "admin2"
+     },
+     {
+      "title": "Jobs",
+      "file": "jobs2.htm",
+      "children": [],
+      "slug": "jobs2"
+     },
+     {
+      "title": "Edit Job Activity Validation",
+      "file": "edit-job-activity-validation.htm",
+      "children": [],
+      "slug": "edit-job-activity-validation"
+     },
+     {
+      "title": "Jobs Map",
+      "file": "jobs-map.htm",
+      "children": [],
+      "slug": "jobs-map"
+     },
+     {
+      "title": "Physical Locations",
+      "file": "physical-locations.htm",
+      "children": [],
+      "slug": "physical-locations"
+     },
+     {
+      "title": "Subscribe to manager emails from MITC",
+      "file": "subscribe-to-manager-emails-fr.htm",
+      "children": [],
+      "slug": "subscribe-to-manager-emails-fr"
+     }
+    ],
+    "slug": "admin"
+   }
+  ],
+  "slug": "managers"
+ },
+ {
+  "title": "Operations",
+  "file": "operations.htm",
+  "children": [
+   {
+    "title": "Work Orders",
+    "file": "work_orders.htm",
+    "children": [
+     {
+      "title": "Todays Work Orders",
+      "file": "todays-work-orders.htm",
+      "children": [],
+      "slug": "todays-work-orders"
+     },
+     {
+      "title": "Work Orders By Scheduled Date",
+      "file": "work-orders-by-scheduled-date.htm",
+      "children": [],
+      "slug": "work-orders-by-scheduled-date"
+     },
+     {
+      "title": "Work Orders By Date Completed",
+      "file": "work-orders-by-date-completed.htm",
+      "children": [],
+      "slug": "work-orders-by-date-completed"
+     },
+     {
+      "title": "New Work Orders",
+      "file": "new-work-orders.htm",
+      "children": [],
+      "slug": "new-work-orders"
+     },
+     {
+      "title": "Projects",
+      "file": "projects.htm",
+      "children": [],
+      "slug": "projects"
+     },
+     {
+      "title": "Work Crews",
+      "file": "work-crews.htm",
+      "children": [],
+      "slug": "work-crews"
+     }
+    ],
+    "slug": "work_orders"
+   },
+   {
+    "title": "Equipment Tracking",
+    "file": "equipment_tracking.htm",
+    "children": [
+     {
+      "title": "Equipment",
+      "file": "equipment-tracking.htm",
+      "children": [],
+      "slug": "equipment-tracking"
+     },
+     {
+      "title": "Equipment Report",
+      "file": "equipment-report.htm",
+      "children": [],
+      "slug": "equipment-report"
+     },
+     {
+      "title": "Repair History",
+      "file": "repair-history.htm",
+      "children": [],
+      "slug": "repair-history"
+     },
+     {
+      "title": "Service History",
+      "file": "service-history.htm",
+      "children": [],
+      "slug": "service-history"
+     },
+     {
+      "title": "Inventory",
+      "file": "inventory.htm",
+      "children": [],
+      "slug": "inventory"
+     }
+    ],
+    "slug": "equipment_tracking"
+   }
+  ],
+  "slug": "operations"
+ },
+ {
+  "title": "Individual Service Documentation",
+  "file": "individual_service.htm",
+  "children": [
+   {
+    "title": "Dashboard for myMITC Admins (Documentaiton Users)",
+    "file": "dashboard-for-mymitc-admins-(d.htm",
+    "children": [],
+    "slug": "dashboard-for-mymitc-admins--d"
+   },
+   {
+    "title": "Manage Documentation Plans",
+    "file": "manage-documentation-plans.htm",
+    "children": [
+     {
+      "title": "Edit Documentation Plan",
+      "file": "edit-documentation-plan.htm",
+      "children": [],
+      "slug": "edit-documentation-plan"
+     },
+     {
+      "title": "Documentation Plans Report",
+      "file": "documentation-plans-report.htm",
+      "children": [],
+      "slug": "documentation-plans-report"
+     }
+    ],
+    "slug": "manage-documentation-plans"
+   },
+   {
+    "title": "Service Documentation Reports",
+    "file": "service-documentation-reports.htm",
+    "children": [
+     {
+      "title": "Exception Report",
+      "file": "exception-report.htm",
+      "children": [],
+      "slug": "exception-report"
+     },
+     {
+      "title": "Individual Summary Report",
+      "file": "individual-summary-report-isd.htm",
+      "children": [],
+      "slug": "individual-summary-report-isd"
+     },
+     {
+      "title": "Documentation Record - Individual Summary Report",
+      "file": "documentation-record-summary.htm",
+      "children": [],
+      "slug": "documentation-record-summary"
+     },
+     {
+      "title": "Documentation Record - Individual Detail",
+      "file": "documentation-record-detail.htm",
+      "children": [],
+      "slug": "documentation-record-detail"
+     },
+     {
+      "title": "Inspection Report",
+      "file": "inspection-report.htm",
+      "children": [],
+      "slug": "inspection-report"
+     },
+     {
+      "title": "Service Report by Staff",
+      "file": "service-report-by-staff.htm",
+      "children": [],
+      "slug": "service-report-by-staff"
+     },
+     {
+      "title": "Service Report by Location",
+      "file": "service-report-by-location-isd.htm",
+      "children": [],
+      "slug": "service-report-by-location-isd"
+     },
+     {
+      "title": "Activities Variance Report",
+      "file": "activities-variance-report.htm",
+      "children": [],
+      "slug": "activities-variance-report"
+     },
+     {
+      "title": "Activity Average Response and Trend Report by Staff",
+      "file": "activity-average-response-staff.htm",
+      "children": [],
+      "slug": "activity-average-response-staff"
+     },
+     {
+      "title": "Activity Average Response and Trend Report by Location",
+      "file": "activity-average-reseponse-location-isd.htm",
+      "children": [],
+      "slug": "activity-average-reseponse-location-isd"
+     }
+    ],
+    "slug": "service-documentation-reports"
+   },
+   {
+    "title": "Client Progress Reports",
+    "file": "client-progress-reports.htm",
+    "children": [
+     {
+      "title": "Activity Response Statistics Report",
+      "file": "activity-response-statistics-isd.htm",
+      "children": [],
+      "slug": "activity-response-statistics-isd"
+     }
+    ],
+    "slug": "client-progress-reports"
+   },
+   {
+    "title": "Client Information",
+    "file": "client-information.htm",
+    "children": [
+     {
+      "title": "Edit Client Notes",
+      "file": "edit-client-notes.htm",
+      "children": [],
+      "slug": "edit-client-notes"
+     },
+     {
+      "title": "Authorizations",
+      "file": "authorizations-isd.htm",
+      "children": [],
+      "slug": "authorizations-isd"
+     },
+     {
+      "title": "Utilization Report",
+      "file": "utilization-report.htm",
+      "children": [],
+      "slug": "utilization-report"
+     }
+    ],
+    "slug": "client-information"
+   },
+   {
+    "title": "EVV Reports",
+    "file": "evv-reports.htm",
+    "children": [
+     {
+      "title": "EVV Rejection Report",
+      "file": "evv-rejection-report-isd.htm",
+      "children": [],
+      "slug": "evv-rejection-report-isd"
+     }
+    ],
+    "slug": "evv-reports"
+   }
+  ],
+  "slug": "individual_service"
+ },
+ {
+  "title": "Client Billing (Billing Preparation)",
+  "file": "client-billing-(billing-prepar.htm",
+  "children": [],
+  "slug": "client-billing--billing-prepar"
+ },
+ {
+  "title": "Group Service Documentation",
+  "file": "group_service_documentation.htm",
+  "children": [
+   {
+    "title": "Dashboard for myMITC Admins (GSD Documentaiton Users)",
+    "file": "dashboard-for-mymitc-admins-(d_2.htm",
+    "children": [],
+    "slug": "dashboard-for-mymitc-admins--d_2"
+   },
+   {
+    "title": "Service Documentation Entry",
+    "file": "service-documentation-entry.htm",
+    "children": [
+     {
+      "title": "Service Entry by Client Group",
+      "file": "service-entry-by-client-group.htm",
+      "children": [],
+      "slug": "service-entry-by-client-group"
+     },
+     {
+      "title": "Service Entry by Client",
+      "file": "service-entry-by-client.htm",
+      "children": [],
+      "slug": "service-entry-by-client"
+     },
+     {
+      "title": "Edit Authorized Services",
+      "file": "edit-authorized-services.htm",
+      "children": [],
+      "slug": "edit-authorized-services"
+     },
+     {
+      "title": "Service Groups",
+      "file": "service-groups.htm",
+      "children": [],
+      "slug": "service-groups"
+     },
+     {
+      "title": "Client Groups",
+      "file": "client-groups.htm",
+      "children": [],
+      "slug": "client-groups"
+     }
+    ],
+    "slug": "service-documentation-entry"
+   },
+   {
+    "title": "Service Documentation Reports",
+    "file": "service-documentation-reports2.htm",
+    "children": [
+     {
+      "title": "Exception Report",
+      "file": "exception-report-gsd.htm",
+      "children": [],
+      "slug": "exception-report-gsd"
+     },
+     {
+      "title": "My Records",
+      "file": "my-records.htm",
+      "children": [],
+      "slug": "my-records"
+     },
+     {
+      "title": "Individual Summary Report",
+      "file": "individual-summary-report-gsd.htm",
+      "children": [],
+      "slug": "individual-summary-report-gsd"
+     },
+     {
+      "title": "Documentation Record - Individual Summary",
+      "file": "documentation-record-summary-gsd.htm",
+      "children": [],
+      "slug": "documentation-record-summary-gsd"
+     },
+     {
+      "title": "Documentation Record - Individual Detail",
+      "file": "documentation-record-detail-gsd.htm",
+      "children": [],
+      "slug": "documentation-record-detail-gsd"
+     },
+     {
+      "title": "Service Documentation Timecards",
+      "file": "service-documentation-timecards.htm",
+      "children": [],
+      "slug": "service-documentation-timecards"
+     },
+     {
+      "title": "Service Report by Location",
+      "file": "service-report-by-location-gsd.htm",
+      "children": [],
+      "slug": "service-report-by-location-gsd"
+     },
+     {
+      "title": "Serivce Report by Client",
+      "file": "serivce-report-by-client.htm",
+      "children": [],
+      "slug": "serivce-report-by-client"
+     },
+     {
+      "title": "Service Review Report",
+      "file": "service-review-report.htm",
+      "children": [],
+      "slug": "service-review-report"
+     },
+     {
+      "title": "Activity Response Statistics Report",
+      "file": "activity-response-statistics-gsd.htm",
+      "children": [],
+      "slug": "activity-response-statistics-gsd"
+     },
+     {
+      "title": "Activity Average and Response Trend Report by Client",
+      "file": "activity-average-and-responses-client.htm",
+      "children": [],
+      "slug": "activity-average-and-responses-client"
+     },
+     {
+      "title": "Activity Average and Response Trend Report by Location",
+      "file": "activity-average-and-response-location-gsd.htm",
+      "children": [],
+      "slug": "activity-average-and-response-location-gsd"
+     }
+    ],
+    "slug": "service-documentation-reports2"
+   },
+   {
+    "title": "Client Information",
+    "file": "client-information2.htm",
+    "children": [
+     {
+      "title": "Authorizations",
+      "file": "authorizations-gsd.htm",
+      "children": [],
+      "slug": "authorizations-gsd"
+     }
+    ],
+    "slug": "client-information2"
+   },
+   {
+    "title": "EVV Reports",
+    "file": "evv-reports2.htm",
+    "children": [
+     {
+      "title": "EVV Rejection Report",
+      "file": "evv-rejection-report-gsd.htm",
+      "children": [],
+      "slug": "evv-rejection-report-gsd"
+     }
+    ],
+    "slug": "evv-reports2"
+   },
+   {
+    "title": "Permission Group Admin Permissions",
+    "file": "permission-group-admin-permiss.htm",
+    "children": [],
+    "slug": "permission-group-admin-permiss"
+   }
+  ],
+  "slug": "group_service_documentation"
+ },
+ {
+  "title": "Client Billing (Group Billing)",
+  "file": "client-billing-(group-billing).htm",
+  "children": [],
+  "slug": "client-billing--group-billing"
+ },
+ {
+  "title": "Mileage and Expenses",
+  "file": "mileage_and_expenses.htm",
+  "children": [
+   {
+    "title": "Set Up",
+    "file": "set_up.htm",
+    "children": [],
+    "slug": "set_up"
+   },
+   {
+    "title": "Employee Reimbursement Request",
+    "file": "employee_reimbursement_request.htm",
+    "children": [],
+    "slug": "employee_reimbursement_request"
+   },
+   {
+    "title": "Manager Reimbursement Approval",
+    "file": "manager_reimbursement_approval.htm",
+    "children": [],
+    "slug": "manager_reimbursement_approval"
+   },
+   {
+    "title": "Upload Expense Timecards",
+    "file": "upload_expense_timecards.htm",
+    "children": [],
+    "slug": "upload_expense_timecards"
+   }
+  ],
+  "slug": "mileage_and_expenses"
+ },
+ {
+  "title": "Consumer View",
+  "file": "consumerview.htm",
+  "children": [
+   {
+    "title": "Attendance Log Report",
+    "file": "attendance-log-report.htm",
+    "children": [],
+    "slug": "attendance-log-report"
+   },
+   {
+    "title": "Check In Report",
+    "file": "check-in-report.htm",
+    "children": [],
+    "slug": "check-in-report"
+   },
+   {
+    "title": "Timecard Report",
+    "file": "timecard_report.htm",
+    "children": [],
+    "slug": "timecard_report"
+   },
+   {
+    "title": "Schedule Report",
+    "file": "schedules-consumer-view.htm",
+    "children": [],
+    "slug": "schedules-consumer-view"
+   },
+   {
+    "title": "Schedule Calendar",
+    "file": "schedule-calendar.htm",
+    "children": [],
+    "slug": "schedule-calendar"
+   },
+   {
+    "title": "Utilization Report",
+    "file": "utilization-report2.htm",
+    "children": [],
+    "slug": "utilization-report2"
+   },
+   {
+    "title": "Work Orders",
+    "file": "work-orders-consumer-view.htm",
+    "children": [],
+    "slug": "work-orders-consumer-view"
+   },
+   {
+    "title": "PTO Requests",
+    "file": "pto-requests-consumer-view.htm",
+    "children": [],
+    "slug": "pto-requests-consumer-view"
+   },
+   {
+    "title": "Expense Requests",
+    "file": "expense-requests-consumer-view.htm",
+    "children": [],
+    "slug": "expense-requests-consumer-view"
+   },
+   {
+    "title": "Daily Dashboard",
+    "file": "daily-report.htm",
+    "children": [],
+    "slug": "daily-report"
+   },
+   {
+    "title": "Service Report",
+    "file": "service-report.htm",
+    "children": [],
+    "slug": "service-report"
+   }
+  ],
+  "slug": "consumerview"
+ },
+ {
+  "title": "Employee Alerts",
+  "file": "employee_alerts.htm",
+  "children": [],
+  "slug": "employee_alerts"
+ },
+ {
+  "title": "Other topics",
+  "file": null,
+  "slug": null,
+  "children": [
+   {
+    "title": "Default Values",
+    "file": "default-values.htm",
+    "slug": "default-values",
+    "children": []
+   },
+   {
+    "title": "Edit Saved Schedules",
+    "file": "edit_saved_schedules.htm",
+    "slug": "edit_saved_schedules",
+    "children": []
+   },
+   {
+    "title": "Job Calendar",
+    "file": "job_calendar.htm",
+    "slug": "job_calendar",
+    "children": []
+   },
+   {
+    "title": "Job Schedules",
+    "file": "job_schedules.htm",
+    "slug": "job_schedules",
+    "children": []
+   },
+   {
+    "title": "Roll Schedules Forward",
+    "file": "roll_schedules_forward.htm",
+    "slug": "roll_schedules_forward",
+    "children": []
+   },
+   {
+    "title": "Task Scheduler",
+    "file": "task_scheduler.htm",
+    "slug": "task_scheduler",
+    "children": []
+   },
+   {
+    "title": "Visual Schedules",
+    "file": "visual_schedules.htm",
+    "slug": "visual_schedules",
+    "children": []
+   }
+  ]
+ }
+]

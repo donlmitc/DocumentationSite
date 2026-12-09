@@ -1,0 +1,19 @@
+{
+ "slug": "estimated_pay_companies_admin_setting",
+ "title": "Estimated Pay",
+ "source": "estimated_pay_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "estimtatedpaycompadmin.png",
+   "alt": "estimtatedpaycompadmin",
+   "width": 467,
+   "height": 132,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Estimated Pay on myTimesheet: </strong>If checked, enables estimated pay on myTimesheet for hourly employees</li><li><strong>myTimesheet Estimated Pay Text: </strong>Enter customizable description to display with myTimesheet estimated pay</li><li><strong>Estimated Pay on Web Clock:</strong> If checked, enables estimated pay on Web Clock</li><li><strong>Estimated Pay on Open Shifts: </strong>If checked, enables estimated pay on Open Shifts</li><li><strong>Estimated Pay Short Format:</strong> If checked, enables short format of estimated pay in $NNNN format, instead of $NNNN.NN format<ul><li>Must be used with Estimated Pay on myTimesheet, Web Clock, or Open Shifts</li></ul></li></ul><p><u>Estimated Pay Calculations Uses Adaptive Rounding:</u></p><ul><li>If estimated pay is between $10.01 and $99.99, then estimated pay rounds down to the nearest whole dollar<ul><li>Example: If pay totals to $83.88, then estimated pay round down to $83.00<ul><li>If estimated pay is between $100.00 and $1000.00, then estimated pay rounds down to the nearest multiple of 10<ul><li>Example: If pay totals to $122.75, then estimated pay round down to $120.00</li></ul></li><li>If estimated pay is greater than $1000.00, then estimated pay rounds down to the nearest multiple of 100<ul><li>Example: If pay totals to $2192.52, then estimated pay round down to $2100.00</li></ul></li></ul></li></ul></li></ul>"
+  }
+ ]
+}

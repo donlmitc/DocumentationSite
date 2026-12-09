@@ -1,0 +1,43 @@
+{
+ "slug": "integrations",
+ "title": "Integrations",
+ "source": "integrations.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to run custom integration procedures set up to run through myMITC</li><li>Only available for myMITC Admins</li><li>Integration files must be set up in the MITC RS2 &gt; Work &gt; Uploads directory and must be named corresponding to the specific integration<ul><li>For custom information on a specific integration contact MITC</li></ul></li><li>myMITC Updater (timer option) must process the integration at least once before the integration name displays in the Integration list</li><li>Select \"Integrations\"</li></ul><p>oSelect integration <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "integration.png",
+   "alt": "integration",
+   "width": 101,
+   "height": 90,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oService monitor displays <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "servicemn.png",
+   "alt": "servicemn",
+   "width": 83,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oOnce finished confirmation displays<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "integrationconfirm.png",
+   "alt": "integrationconfirm",
+   "width": 457,
+   "height": 139,
+   "caption": ""
+  }
+ ]
+}

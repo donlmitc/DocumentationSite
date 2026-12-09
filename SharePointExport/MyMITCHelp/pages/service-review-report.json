@@ -1,0 +1,31 @@
+{
+ "slug": "service-review-report",
+ "title": "Service Review Report",
+ "source": "service-review-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review services provided to a client through Group Service Documentation (ISD)</li><li>Sorts by date, staff, time</li><li>Includes:<ul><li>Date</li><li>Staff: User who entered the timecard</li><li>Change by: User who last edited the timecard</li><li>Start time</li><li>Stop time</li><li>Program</li><li>Department</li><li>Location</li><li>Service (Sales Type)</li></ul></li></ul><h3>Running the Report</h3><ol><li>Enter date and select client</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_date.jpg",
+   "alt": "GSD_Date",
+   "width": 495,
+   "height": 95,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select \"Go\"</li></ol><p><strong>[GoSmall]</strong></p><ol><li>Displays report</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_sr_report.jpg",
+   "alt": "GSD_SR_Report",
+   "width": 419,
+   "height": 340,
+   "caption": ""
+  }
+ ]
+}

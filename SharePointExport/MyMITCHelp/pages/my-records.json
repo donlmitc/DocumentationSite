@@ -1,0 +1,115 @@
+{
+ "slug": "my-records",
+ "title": "My Records",
+ "source": "my-records.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view records entered by user that have corresponding service documentation</li><li>Sorts by Employee code, date</li><li>Includes:<ul><li>Employee name</li><li>Employee code</li><li>Date</li><li>Location</li><li>Start &gt; Stop times</li><li>Duration</li></ul></li></ul><h3>Running the Report</h3><p>1. Enter date range and select filters</p><p><strong>Select Clients:</strong></p><ul><li>Include or exclude clients<ul><li>Single click to include clients</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectclient.png",
+   "alt": "selectclient",
+   "width": 117,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeclient.png",
+   "alt": "excludeclient",
+   "width": 117,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none</li></ul><p><strong>Select Locations:  </strong></p><ul><li>Include or exclude locations<ul><li>Single click to include locations</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includelocation.png",
+   "alt": "includelocation",
+   "width": 178,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude locations</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludelocation.png",
+   "alt": "excludelocation",
+   "width": 180,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_myrecordsfilter.jpg",
+   "alt": "GSD_MyRecordsFilter",
+   "width": 561,
+   "height": 215,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select Go</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_myrecordsreport.jpg",
+   "alt": "GSD_MyRecordsReport",
+   "width": 418,
+   "height": 327,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[SDIcon]</strong>to view and edit Service Documentation record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_responses.jpg",
+   "alt": "GSD_Responses",
+   "width": 602,
+   "height": 608,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[yellowh]</strong> when reviewing document entries to view a history of changes made to the record<ul><li>Users who may view audit history include: user who created the record, the user who last edited the record, and managers of users who created and/or last edited the record</li></ul></li><li>Audit History includes:<ul><li>Employee Code (who made the change)</li><li>Last Name (who made the change)</li><li>First Name (who made the change)</li><li>Date and Time change was made</li><li>Field that was changed</li><li>Old Value</li><li>New Value</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdaudit.jpg",
+   "alt": "GSDaudit",
+   "width": 721,
+   "height": 82,
+   "caption": ""
+  }
+ ]
+}

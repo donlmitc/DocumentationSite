@@ -1,0 +1,99 @@
+{
+ "slug": "new-work-orders",
+ "title": "New Work Orders",
+ "source": "new-work-orders.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>New Work Order</h3><ul><li>Use to create new work orders</li><li>Select Job and Project<ul><li><strong>Note: </strong>Projects set up in MITC RS2 &gt; Project Scheduler &gt; Projects</li><li>Auto-populates Project information into work order</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workorderheader.jpg",
+   "alt": "WorkOrderHeader",
+   "width": 509,
+   "height": 385,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "workordernotes.jpg",
+   "alt": "workordernotes",
+   "width": 504,
+   "height": 358,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use<strong>[Refresh]</strong>to refresh information</li><li>Use<strong>[Save1]</strong>to save</li><li>Use <strong>[workordercopy]</strong>  to copy the work order to create another with similar information</li></ul><h4>Scheduled Employees</h4><h4><strong>[WO_Schedule1]</strong></h4><ul><li>Select \"Schedule Work Crew Employees\" to create schedules for employees in work crew assigned to work order</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_schedule2.jpg",
+   "alt": "WO_Schedule2",
+   "width": 709,
+   "height": 170,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Delete]</strong> to delete schedule</li><li>Use <strong>[Edit]</strong> to edit schedule</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_editschedule.jpg",
+   "alt": "WO_EditSchedule",
+   "width": 233,
+   "height": 331,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Note: </strong>Users with limited scheduling access may not see all field values</p><h4>Project Tasks \\ Billing</h4><h4><strong>[ProjectTasks]</strong></h4><h4> </h4><ul><li>Use <strong>[8]</strong> to add a new task to work order<ul><li><strong>Note: </strong>Tasks must be created in MITC RS2 Project Scheduler &gt; Files &gt; Tasks</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "projecttasksnew.jpg",
+   "alt": "ProjectTasksNew",
+   "width": 354,
+   "height": 360,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Tasks<ul><li>Auto-populates task information from MITC</li><li>Edit fields as needed</li></ul></li><li>Use <strong>[Refresh]</strong>to refresh information</li><li>Use <strong>[Save1]</strong>to save task</li><li>Task listed on Work Order</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workorderwithtask.jpg",
+   "alt": "WorkOrderWithTask",
+   "width": 489,
+   "height": 153,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Attachments</h4><h4><strong>[WorkOrderAttachment]</strong></h4><ul><li>Select \"Browse\"</li><li>Select file</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workorderpdf.jpg",
+   "alt": "WorkOrderPDF",
+   "width": 200,
+   "height": 65,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter note (optional)</li><li>Select <strong>[Save1]</strong>to save attachment</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "workordersavedtask.jpg",
+   "alt": "WorkOrderSavedTask",
+   "width": 481,
+   "height": 102,
+   "caption": ""
+  }
+ ]
+}

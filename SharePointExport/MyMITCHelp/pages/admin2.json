@@ -1,0 +1,43 @@
+{
+ "slug": "admin2",
+ "title": "Organization Chart",
+ "source": "admin2.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view hierarchy of users access on myMITC</li><li>Select a manager</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartman.jpg",
+   "alt": "OrgChartMan",
+   "width": 375,
+   "height": 69,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists employees under their primary manager</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartall.jpg",
+   "alt": "OrgChartAll",
+   "width": 861,
+   "height": 533,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Yellow = myMITC managers<ul><li>Select manager to view his / her direct employees</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartsr.jpg",
+   "alt": "OrgChartSR",
+   "width": 387,
+   "height": 571,
+   "caption": ""
+  }
+ ]
+}

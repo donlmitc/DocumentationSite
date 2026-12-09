@@ -1,0 +1,27 @@
+{
+ "slug": "projects",
+ "title": "Projects",
+ "source": "projects.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Projects</h3><ul><li>Use to view a read only version of the Work Order</li><li>Select Job and Project</li><li>Includes:<ul><li>Job Project<ul><li>Project Tasks</li><li>Work Calendar</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "projectstop.jpg",
+   "alt": "ProjectsTop",
+   "width": 526,
+   "height": 544,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "projectsbottom.jpg",
+   "alt": "ProjectsBottom",
+   "width": 526,
+   "height": 260,
+   "caption": ""
+  }
+ ]
+}

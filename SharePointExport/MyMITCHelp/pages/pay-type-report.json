@@ -1,0 +1,43 @@
+{
+ "slug": "pay-type-report",
+ "title": "Pay Type Report",
+ "source": "pay-type-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to monitor hours by pay type for each job</li><li>Compare selected pay type hours to regular hours worked<ul><li>A timecard of Pay Type R, S, O, or L must exist within the reporting date range to compare hours to other pay types</li></ul></li><li>Includes:<ul><li>Job</li><li>Normal hours (Regular time + Sick + Overtime + Salary timecard hours)</li><li>Selected pay type hours</li><li>Hours %</li><li>Difference from average</li><li>Select <strong>[DownArrow]</strong> to view summary of  hours<ul><li>Employee</li><li>Regular hours (Employee)</li><li>Year</li><li>Month</li><li>Regular hours (Job)</li><li>Selected pay type hours</li><li>% Selected pay type</li></ul></li></ul></li></ul><h3>Running the Report</h3><ul><li>Select date range and pay type</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptr_filter.jpg",
+   "alt": "PTR_Filter",
+   "width": 603,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Go\" to display report</li></ul><p><strong>[GoSmall]</strong></p><ul><li>Displays report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptr_report.jpg",
+   "alt": "PTR_Report",
+   "width": 603,
+   "height": 624,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[DownArrow]</strong> to view summary of hours for selected job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptr_summary.jpg",
+   "alt": "PTR_Summary",
+   "width": 585,
+   "height": 216,
+   "caption": ""
+  }
+ ]
+}

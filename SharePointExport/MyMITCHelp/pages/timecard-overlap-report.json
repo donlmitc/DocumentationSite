@@ -1,0 +1,147 @@
+{
+ "slug": "timecard-overlap-report",
+ "title": "Timecard Overlap Report",
+ "source": "timecard-overlap-report.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "tcover1.png",
+   "alt": "tcOver1",
+   "width": 414,
+   "height": 206,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to find overlapping Timecards for the same employee</li><li>Ignores overlapping Timecards with Pay Types: O, V, P, H, S, and L</li><li>Ignores overlapping Timecards with different employees and same job</li></ul><p>Sort By:</p><ul><li>Date, Employee (default)</li><li>Employee, Date</li><li>Job, Date</li></ul><p>Includes:</p><ul><li>Employee</li><li>Job</li><li>Activity</li><li>Sales Type</li><li>Department</li><li>Date</li><li>Time In</li><li>Time Out</li><li>Overlap Warning</li></ul><h3>Admin Settings</h3><ul><li>Enter minimum timecard overlap amount in minutes and select the save button</li></ul><p>oIf set to 0 - all overlapping timecards will display when running report for selected date range<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "tcover2.png",
+   "alt": "tcOver2",
+   "width": 299,
+   "height": 106,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Running The Report:</h2><p>1.Select reporting date range, and sort order<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "tcover3.png",
+   "alt": "tcOver3",
+   "width": 318,
+   "height": 252,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Filter by Employee, Job, and Timecard Department<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "tcover4.png",
+   "alt": "tcOver4",
+   "width": 904,
+   "height": 249,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Department </strong><ul><li>Include or exclude departments<ul><li>Single click to include departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all departments if none selected</li></ul><p>3.Select \"GO\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 231,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to run report, and view data<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "tcover5.png",
+   "alt": "tcOver5",
+   "width": 1000,
+   "height": 191,
+   "caption": ""
+  }
+ ]
+}

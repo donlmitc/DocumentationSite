@@ -1,0 +1,51 @@
+{
+ "slug": "enotify_training_alerts",
+ "title": "eNotify Training Alerts",
+ "source": "enotify_training_alerts.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "t-afiles_enotifycontrolfile.jpg",
+   "alt": "T&AFiles_eNotifyControlFile",
+   "width": 227,
+   "height": 395,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>eNotify Control File</h2><ul><li>Must have HR Manager installed to use Training Alerts</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "enotifymenu.jpg",
+   "alt": "ENotifyMenu",
+   "width": 541,
+   "height": 356,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>TR1 Remind Enrolled Employee ___ Days Before Class</strong></p><ul><li>Enter number of days to send alert before training class</li><li>Example:  If set to send alert 5 days before class and class is on 9 \\10\\15, alert will be sent out on 9\\05\\15</li><li>Alert not active if \"0\" or empty</li></ul><p><strong>Also Remind Manager</strong></p><ul><li>Alert will be sent to manager in addition to employee</li><li>Only active if TR1 is active</li></ul><p><strong>Notify Employees and Manager if Class Canceled</strong></p><ul><li>If checked, sends alert to employees and managers if training class is canceled</li></ul><p><strong>Notify Manager when Employee Registers for Class; Confirm with Employee</strong></p><ul><li>If checked, sends alert to manager when an employee registers for training classes</li><li>Sends a confirmation alert to employee</li></ul><h2>HR Manager</h2><ul><li>\"Employee Notify\" checked after \"Remind Enrolled Employee\" alert sent out in Training Class Enrollment</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hr_employeenotify.jpg",
+   "alt": "HR_EmployeeNotify",
+   "width": 903,
+   "height": 579,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>\"Class Canceled Alert Gone Out\" checked after \"Notify Employee and Manager if Class Canceled\" alert sent out</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hr_classcanceledalert.jpg",
+   "alt": "HR_ClassCanceledAlert",
+   "width": 504,
+   "height": 525,
+   "caption": ""
+  }
+ ]
+}

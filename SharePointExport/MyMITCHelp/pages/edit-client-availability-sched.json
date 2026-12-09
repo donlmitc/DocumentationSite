@@ -1,0 +1,111 @@
+{
+ "slug": "edit-client-availability-sched",
+ "title": "Edit Client Availability Schedule",
+ "source": "edit-client-availability-sched.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "editclientavailabilityschedule.jpg",
+   "alt": "editclientavailabilityschedule",
+   "width": 728,
+   "height": 293,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to set up when a client is available to receive hours (Works with HCBS Scheduling)<ul><li>Can be used to show preferred hours or true availability (should be consistent between all clients)</li></ul></li><li>Set up before using <a href=\"{{PAGEBASE}}/saved-schedule---available-emp.aspx\">Saved Schedule - Available Employees by Job/Client</a> and/or <a href=\"{{PAGEBASE}}/saved-schedule---available-job.aspx\">Saved Schedule - Available Jobs \\ Clients by Employee</a></li><li>Includes:<ul><li>Job/Client Manager assigned in Jobs</li><li>Total Scheduled Hours in Client Availability</li><li>Weekly Budget from Jobs (when one job selected at a time)</li><li>Variance (Total Scheduled Hours - Weekly Budget Hours)</li><li>Jobs \\ Clients assigned</li><li>Day of the week</li><li>Shift Number</li><li>Time In</li><li>Time Out</li><li>Total Hours (Per shift)</li><li># of Employees (Use for information purposes)</li><li>Comment (Use for for informational purposes)</li></ul></li></ul><h3>Creating / Editing Client Availability Schedule</h3><p>1.Use Job/Client filter and select one Job/Client and select</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 176,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "clientavail1.jpg",
+   "alt": "clientavail1",
+   "width": 456,
+   "height": 106,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Select <strong>[plus3]</strong> to create a new schedule <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "clientavail2.jpg",
+   "alt": "clientavail2",
+   "width": 590,
+   "height": 134,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Job/Client and day from drop down selection, enter shift number, time in, time out</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "clientavail3.jpg",
+   "alt": "Record is red until it is saved",
+   "width": 672,
+   "height": 134,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Record is red until it is saved</p><ol><li>Select <strong>[save2]</strong> to save record</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "clientavail4.jpg",
+   "alt": "When record is saved it will turn green, hours will automatically calculate when saved",
+   "width": 671,
+   "height": 134,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>When record is saved it will turn green, hours will automatically calculate when saved</p><p>5.Repeat steps 2-4 to create records until the entire week of client availability schedules <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "clientavail5.jpg",
+   "alt": "clientavail5",
+   "width": 688,
+   "height": 247,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>To <u>create multiple records</u> at once select <strong>[plus3]</strong> multiple times and enter all the schedule information for each record before saving</li></ol><p>6.To <u>delete</u> a schedule select <strong>[delete2]</strong> <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "clientavail6.jpg",
+   "alt": "clientavail6",
+   "width": 691,
+   "height": 250,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[save2]</strong> to confirm the deletion</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "clientavail7.jpg",
+   "alt": "clientavail7",
+   "width": 690,
+   "height": 220,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>To <u>edit</u> an existing schedule select a different Job/Client, Day, Time In, and/or Time Out and select <strong>[save2]</strong> to confirm changes<ol><li>The record will turn red when a change is made, then turn green once the record is saved (Same as numbers 3 and 4)</li></ol></li></ol>"
+  }
+ ]
+}

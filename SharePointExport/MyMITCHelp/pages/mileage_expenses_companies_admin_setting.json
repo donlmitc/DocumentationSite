@@ -1,0 +1,19 @@
+{
+ "slug": "mileage_expenses_companies_admin_setting",
+ "title": "Mileage\\Expenses",
+ "source": "mileage_expenses_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_mileage.jpg",
+   "alt": "CA_Mileage",
+   "width": 469,
+   "height": 131,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Mileage:</strong> If checked, enables employees to request mileage reimbursements</li><li><strong>Expenses:</strong> If checked, enables employees to request expense reimbursements</li><li><strong>Request Days:</strong> Number of days in the past employees have to request mileage and/or expenses</li><li>Can enter Job on expense request: If checked, enables employees to select a Job for mileage and expense reimbursements<ul><li>If unchecked, employees Home Job is used by default</li></ul></li><li><strong>Can enter Sales Type on expense request:</strong> If checked, enables employees to select a Sales Type corresponding to active Authorizations ($ Annual Amount only)  for the selected Job<ul><li>Expense \\ Mileage Requests with Sales Types expenses are uploaded as Bill Expenses (instead of Expenses)</li></ul></li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "security",
+ "title": "Security",
+ "source": "security.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>Staff Admin History Report</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sa_mainp.jpg",
+   "alt": "SA_MainP",
+   "width": 706,
+   "height": 203,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"History\" to view selected user's myMITC usage history</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sa_history.jpg",
+   "alt": "SA_History",
+   "width": 434,
+   "height": 523,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes:<ul><li>IP Address<ul><li>Date and time</li><li>Page Count (Number of pages accessed)</li></ul></li><li>Use <strong>[Arrow]</strong>to view more details</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sa_histdetail.jpg",
+   "alt": "SA_HistDetail",
+   "width": 419,
+   "height": 300,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Note: </strong>Records remain for 30 days</li></ul><h2>Usage Report</h2><ul><li>Summary usage report</li><li>Accessible by administrators only</li></ul><h3>Logons</h3><ul><li>Use to track failed logins, successful logins, and logouts</li></ul><h3><strong>[UR_Logon]</strong></h3><h3> </h3><ul><li>Select option in key to exclude login type</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ur_logonkey.jpg",
+   "alt": "UR_LogonKey",
+   "width": 591,
+   "height": 333,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Mouse over data point for details</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ur_logondetail.jpg",
+   "alt": "UR_LogonDetail",
+   "width": 381,
+   "height": 230,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select data point \\ day for more data on each login type for selected date</li><li>Displays details for each data point type<ul><li>Failed Logins</li><li>Logins</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sec_logins.jpg",
+   "alt": "Sec_Logins",
+   "width": 894,
+   "height": 492,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Table breaks down logins by employee<ul><li>Select user to view user's history report</li><li>Logouts</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sec_logouts.jpg",
+   "alt": "Sec_LogOuts",
+   "width": 894,
+   "height": 465,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Table breaks down logouts by employee<ul><li>Select user to view user's history report</li></ul></li></ul><h3>Top 20 Users</h3><ul><li>Use to track number of times users successfully log in</li></ul><h3><strong>[UR_20]</strong></h3><h3> </h3><ul><li>Mouse over bar for more specific information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ur_20usersmore.jpg",
+   "alt": "UR_20UsersMore",
+   "width": 341,
+   "height": 396,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Top 20 Pages</h3><ul><li>Use to track most visited pages</li></ul><h3><strong>[UR_TopPages]</strong></h3><h3> </h3><ul><li>Mouse over bar for more specific information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ur_pageviewsmore.jpg",
+   "alt": "UR_PageViewsMore",
+   "width": 432,
+   "height": 376,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> Page Views by Hour</h3><ul><li>Use to track high and low usage times</li><li>Example: Avoid updates during high usage times</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ur_pageviewshour.jpg",
+   "alt": "UR_PageViewsHour",
+   "width": 1000,
+   "height": 418,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Mouse over bar to view specific data</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ur_pageviewsspec.jpg",
+   "alt": "UR_PageViewsSpec",
+   "width": 248,
+   "height": 386,
+   "caption": ""
+  }
+ ]
+}

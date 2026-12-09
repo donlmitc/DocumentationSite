@@ -1,0 +1,191 @@
+{
+ "slug": "service_documentation",
+ "title": "Service Documentation",
+ "source": "service_documentation.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to capture service documentation responses and notes</li></ul><h2>Set Up</h2>"
+  },
+  {
+   "type": "image",
+   "file": "sd_cfsettings.jpg",
+   "alt": "SD_CFSettings",
+   "width": 485,
+   "height": 607,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Service Documentation: </strong>If checked, enables service documentation</li><li><strong>Include these pay types on reports: </strong>Enter pay type codes for pay types to be included on service documentation reports</li><li><strong>Managers, Admins only: </strong>If checked, only employees marked as Service Documentation Managers \\ Admins can see Service Documentation</li><li><strong>Allow documentation before clock out: </strong>Allows employees to complete and save service documentation before clocking out<ul><li>Only use with Web Clock</li></ul></li><li><strong>Job Mode: </strong>If checked, enables Individual Service Documentation (ISD) (Employee mode disappears)</li><li><strong>Employee Label: </strong>Enter field name for employee label on service documentation reports<ul><li>Example: Client</li></ul></li><li><strong>Job Label: </strong>Enter field name for job label on service documentation reports</li><li><strong>Sales Type Label: </strong>Enter field name for sales type label on service documentation reports</li><li><strong>Program Label: </strong>Enter field name for program label on service documentation reports</li><li><strong>Department Label: </strong>Enter field name for department label on service documentation reports</li><li><strong>Activity Label: </strong>Enter field name for activity label on service documentation reports</li><li><strong>Capture Notes: </strong>If checked, enables users to enter notes when entering service documentation responses</li><li><strong>Allow Notes for Each Activity: </strong>If checked, users have option to enter a note for each activity</li><li><strong>Edit Days: </strong>Enter number of days records can be edited after end of pay cycle</li><li><strong>Allow Last Notes Copy for Each Activity:</strong> If checked, users have option to copy the note with <strong>[copynote]</strong> from the last activity response note<ul><li>Uses previous Employee clocking in/out, Job, Clock in/out Activity used to determine the last note to copy</li></ul></li><li><strong>Allow Activity Default Values:</strong> If checked, displays \"Add Defaults\" button when entering documentation prompts (See <a href=\"{{PAGEBASE}}/default-values.aspx\">Using Default Values</a> for additional information)<ul><li>Uses Activities corresponding Default Value from MITC RS2 &gt; Timekeeping &gt; Time and Attendance &gt; Activities</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "defaultactex_zoom75.png",
+   "alt": "defaultactex",
+   "width": 528,
+   "height": 448,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Allow attaching files to activities: </strong>If checked, enables ability to attach files to activities</li><li><strong>Approval Required for Documentation Plan:</strong> If checked, documentation plan must be approved to display documentation plan's documentation primary activity on clock-out on web clock and submitting attendance requests<ul><li><a href=\"{{PAGEBASE}}/edit-job-activity-validation.aspx\">Job Activity Validations</a> created for the Primary Activity (of the documentation plan) override this setting so they <em>should not</em> be created</li><li>Use with Individual Service Documentation (ISD) &gt;  <a href=\"{{PAGEBASE}}/individual_service.aspx\">Edit Documentation</a> Plan only with \"Enable Activity Selection\" enabled</li><li>Use with <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/MessagingAdmin/documentation-plan-approved-pl.html\">Documentation Plan: Approved Plan Edited</a> message in <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/MessagingAdmin/\">Messaging Admin</a></li><li>Enables documentation Plan Status in Service Documentation Plans section of Client Profiles</li><li>Enables documentation Plan Status in Staff Action Plans section of Staff Action Plans</li></ul></li><li><strong>Calculate and Display Activity Mileage:</strong> Custom solution. Contact MITC for details.</li><li><strong>Display Documentation Goals:</strong> If checked, enables functional outcomes and goals in Edit Documentation Plan for <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ProgressNotes/\">Progress Notes</a><ul><li>If functional outcomes and goals are attached to Documentation Plans they will display when the user clocks out with <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ProgressNotes/web-clock-service-documentatio.html\">web clock</a></li></ul></li><li><strong>Enable DP on Documentation:</strong> Customized solution. Contact MITC for details.</li></ul><h2>Completing Service Documentation on Clock-Out</h2><ul><li>Access service documentation prompts on Web Clock screen when clocking out</li><li>Complete responses before or after clocking out</li><li>Responses automatically saved when \"clock-out\" selected</li><li>Activity information included from Activities and ISD Documentation Plans:<ul><li>ISD Documentation Plans Functional outcomes display above the documentation prompts</li><li>Activity Description displays from either of two locations:<ul><li>MITC RS2 &gt; Timekeeping &gt; Time and Attendance &gt; Activities &gt; Description</li><li>Edit Documentation Plans &gt; Activities &gt; Client Goal Description<ul><li>The Job/Client Goal Description overrides the MITC RS2 Activity Description</li></ul></li></ul></li><li>Additional Activity comments \\ notes are included from <em>both</em> MITC RS2 Activity Comments and Edit Documentation Plan Agency Goal Outcome:<ul><li>MITC RS2 &gt; Timekeeping &gt; Time and Attendance &gt; Activity &gt; Comment display below Activity description</li><li>Edit Documentation Plans &gt; Activities &gt; Agency Goal Outcome display below both the Activity description and the Activity Comment</li></ul></li></ul></li></ul><p><em>Note: For additional examples see <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ProgressNotes/web-clock-service-documentatio.html\">Progress Notes</a></em></p>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentationresponses.jpg",
+   "alt": "ServiceDocumentationResponses",
+   "width": 337,
+   "height": 650,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"S\" on timesheet to access service documentation responses after clock-out</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sd_ts.jpg",
+   "alt": "SD_TS",
+   "width": 188,
+   "height": 82,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "sd_ts1.jpg",
+   "alt": "SD_TS1",
+   "width": 420,
+   "height": 254,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"S\" on attendance request page to complete or edit responses</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sd_ts2.jpg",
+   "alt": "SD_TS2",
+   "width": 420,
+   "height": 670,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Viewing Audit Information </strong></p><p>Records with a <strong>[yellowh]</strong> have been edited and the audit history may be viewed by the user who created the record, the user who last edited the record, and managers of users who created and/or last edited the record</p><p><u>Example:</u></p>"
+  },
+  {
+   "type": "image",
+   "file": "isdhistoryexample.jpg",
+   "alt": "isdhistoryexample",
+   "width": 368,
+   "height": 264,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select the <strong>[yellowh]</strong> to view the audit history</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isdaudith.jpg",
+   "alt": "isdaudith",
+   "width": 602,
+   "height": 91,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Includes:<ul><li>Date and Time of change<ul><li>Change By Employee Name and Code</li><li>Field that was changed</li><li>Changed from</li><li>Changed to</li></ul></li></ul></li></ul><h2>Save Service Documentation During Shift</h2><ul><li>Uses Companies Admin setting, \"Max hours between In and Out\" to more accurately pair service documentation record with the correct clock-out record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savesd_ca.jpg",
+   "alt": "SaveSD_CA",
+   "width": 475,
+   "height": 481,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Uses Companies Admin setting, \"Allow documentation before clock out\" to turn on \"Activity Documentation\" in User Menu</li><li>This allows employees to save activity documentation before clocking out.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "allowdocumentation.jpg",
+   "alt": "allowdocumentation",
+   "width": 451,
+   "height": 533,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Activity Documentation\" from User Menu<ul><li>Option only appears when clocked into a job that requires Service Documentation responses</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savesd.jpg",
+   "alt": "SaveSD",
+   "width": 219,
+   "height": 343,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Complete responses and select \"Save\"</li><li>Activity information included from Activities and ISD Documentation Plans:<ul><li>ISD Documentation Plans Functional outcomes display above the documentation prompts</li><li>Activity Description displays from either of two locations:<ul><li>MITC RS2 &gt; Timekeeping &gt; Time and Attendance &gt; Activities &gt; Description</li><li>Edit Documentation Plans &gt; Activities &gt; Client Goal Description<ul><li>The Job/Client Goal Description overrides the MITC RS2 Activity Description</li></ul></li></ul></li><li>Additional Activity comments \\ notes are included from <em>both</em> MITC RS2 Activity Comments and Edit Documentation Plan Agency Goal Outcome:<ul><li>MITC RS2 &gt; Timekeeping &gt; Time and Attendance &gt; Activity &gt; Comment display below Activity description</li><li>Edit Documentation Plans &gt; Activities &gt; Agency Goal Outcome display below both the Activity description and the Activity Comment</li></ul></li></ul></li></ul><p><em>Note: For additional examples see <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ProgressNotes/web-clock-service-documentatio.html\">Progress Notes</a></em></p>"
+  },
+  {
+   "type": "image",
+   "file": "servicedocumentationresponses.jpg",
+   "alt": "ServiceDocumentationResponses",
+   "width": 337,
+   "height": 650,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Saved responses turn green</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savesdaft.jpg",
+   "alt": "SaveSDAft",
+   "width": 303,
+   "height": 237,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Automatically connected to clock-out record<ul><li><strong>Note:</strong> Clock-out must occur within Max Time between In and Out window</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedsd_ts.jpg",
+   "alt": "SavedSD_TS",
+   "width": 192,
+   "height": 85,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "savedsd_ts1.jpg",
+   "alt": "SavedSD_TS1",
+   "width": 418,
+   "height": 399,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>What if an employee forgets to clock-out?</h2><ul><li>If requested clock-out is within the Max Time between In and Out time from clock-in, it detects saved service documentation record(s)</li><li>Prompts user to add saved service documentation to clock-out record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedsd_attreq.jpg",
+   "alt": "SavedSD_AttReq",
+   "width": 508,
+   "height": 352,
+   "caption": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "addresses_companies_admin_setting",
+ "title": "Addresses",
+ "source": "addresses_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_address.jpg",
+   "alt": "CA_Address",
+   "width": 480,
+   "height": 61,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show Address: </strong>If checked, employee addresses display on myMITC</li><li><strong>Edit Address: </strong>If checked, addresses, phone numbers, and email can be edited on myMITC under myProfile</li></ul>"
+  }
+ ]
+}

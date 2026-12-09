@@ -1,0 +1,19 @@
+{
+ "slug": "companies_admin",
+ "title": "Companies Admin",
+ "source": "companies_admin.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_e4e05d6e.png",
+   "alt": "Compkaines Admin menu 1",
+   "width": 528,
+   "height": 595,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/pay_cycles_companies_admin_setting.aspx\">Pay Cycles Admin</a></li><li><a href=\"{{PAGEBASE}}/pay_types_companies_admin_setting.aspx\">Pay Types Admin</a></li><li><a href=\"{{PAGEBASE}}/dashboard-admin.aspx\">Dashboard Admin</a></li><li><a href=\"{{PAGEBASE}}/addresses_companies_admin_setting.aspx\">Addresses </a></li><li><a href=\"{{PAGEBASE}}/application_companies_admin_settings.aspx\">Application</a></li><li><a href=\"{{PAGEBASE}}/attendance_records_companies_admin_setting.aspx\">Attendance Records</a></li><li><a href=\"{{PAGEBASE}}/client_profiles_companies_admin_setting.aspx\">Client Profiles</a></li><li><a href=\"{{PAGEBASE}}/consumer_view_companies_admin_setting.aspx\">Consumer View</a></li><li><a href=\"{{PAGEBASE}}/estimated_pay_companies_admin_setting.aspx\">Estimated Pay</a></li><li><a href=\"{{PAGEBASE}}/mileage_expenses_companies_admin_setting.aspx\">Mileage\\Expenses</a></li><li><a href=\"{{PAGEBASE}}/operations_companies_admin_setting.aspx\">Operations </a></li><li><a href=\"{{PAGEBASE}}/pto_companies_admin_setting.aspx\">PTO</a></li><li><a href=\"{{PAGEBASE}}/schedules_companies_admin_setting.aspx\">Schedules </a></li><li><a href=\"{{PAGEBASE}}/service_documentation_companies_admin_setting.aspx\">Service Documentation </a></li><li><a href=\"{{PAGEBASE}}/task_scheduler_companies_admin_setting.aspx\">Task Scheduler </a></li><li><a href=\"{{PAGEBASE}}/timecards_companies_admin_setting.aspx\">Timecards</a></li><li><a href=\"{{PAGEBASE}}/training_companies_admin_setting.aspx\">Training</a></li><li><a href=\"{{PAGEBASE}}/mycommunications_companies_admin_setting.aspx\">myCommunications</a></li><li><a href=\"{{PAGEBASE}}/misc__settings_companies_admin_setting.aspx\">Misc. Settings</a></li></ul><h3> </h3><h3> </h3><h3> </h3><h3> </h3>"
+  }
+ ]
+}

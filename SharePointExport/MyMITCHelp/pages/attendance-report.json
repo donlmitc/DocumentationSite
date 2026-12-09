@@ -1,0 +1,67 @@
+{
+ "slug": "attendance-report",
+ "title": "Attendance Report by Job",
+ "source": "attendance-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view attendance records</li><li>Sorts by Job PIN \\ Employee code</li><li>Links to Employee's Timecards</li><li>Includes:<ul><li>Job PIN</li><li>Job Caller-ID Name (From Job PINs)</li><li>Employee code</li><li>Employee name</li><li>in/out times</li><li>Hours</li><li>Total hours</li></ul></li></ul><h3>Running the Report</h3><ol><li>Enter dates</li></ol><ul><li>Use &lt; &gt; to move date range forward or backward by a pay cycle<ol><li>Select Job Pins to include</li></ol></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ar_filter.jpg",
+   "alt": "AR_Filter",
+   "width": 444,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select Job PINs: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li></ul><p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "ar_report1.jpg",
+   "alt": "AR_Report1",
+   "width": 413,
+   "height": 450,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Employee name to view employee's timesheet</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ar_empts.jpg",
+   "alt": "AR_EmpTS",
+   "width": 628,
+   "height": 346,
+   "caption": ""
+  }
+ ]
+}

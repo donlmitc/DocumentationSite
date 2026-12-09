@@ -1,0 +1,19 @@
+{
+ "slug": "staff-admin",
+ "title": "Staff Admin",
+ "source": "staff-admin.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "staffadminmenu.png",
+   "alt": "Staffadminmenu",
+   "width": 687,
+   "height": 308,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/staff_admin.aspx\">Staff Admin</a>: use to set user access and permissions</li><li>Option to have employees \"auto-added\" to myMITC when added to MITC<ul><li>If <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Companies Admin Misc</a> setting \"Auto add to web\" is checked when employees are updated to myMITC, automatically checks \"MyMITC Access\" in <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Staff Admin profile</a></li></ul></li><li>Separate permissions for Client Profiles and Staff Action Plans with Permission Group Admin</li></ul>"
+  }
+ ]
+}

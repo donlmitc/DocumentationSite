@@ -1,0 +1,43 @@
+{
+ "slug": "client-billing--billing-prepar",
+ "title": "Client Billing (Billing Preparation)",
+ "source": "client-billing-(billing-prepar.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gsdclientbilling.png",
+   "alt": "gsdclientbilling",
+   "width": 833,
+   "height": 337,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view EVV and Dashboard reports without full documentation access installed</li><li>Accessible to users who:<ul><li>Only have EVV /  Billing without Documentation</li><li>Only have Client Profiles without EVV/ Billing or Documentation</li><li>Only have Documentation without EVV/Billing or Documentation</li></ul></li></ul><p>Related Staff Admin Settings</p>"
+  },
+  {
+   "type": "image",
+   "file": "sa_documentation.jpg",
+   "alt": "SA_Documentation",
+   "width": 564,
+   "height": 211,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Client Billing Admin: </strong>If checked, user has access to view and edit activity documentation for all jobs</li><li><strong>Client Billing Manager: </strong>If checked, user has access to view and edit activity documentation for assigned jobs</li><li><strong>Client Profile Admin:</strong> If checked, user has Client Profile Admin permissions for Client Profiles</li></ul><p><em>See <a href=\"{{PAGEBASE}}/staff_admin.aspx\">Staff Admin</a> Activity Documentation Permissions for additional information </em></p><p>Client Billing</p>"
+  },
+  {
+   "type": "image",
+   "file": "clbillmenu.png",
+   "alt": "clbillmenu",
+   "width": 777,
+   "height": 337,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ClientProfiles/\"> Client Profiles </a></li><li><a href=\"{{PAGEBASE}}/authorizations-isd.aspx\">Authorizations </a></li><li><a href=\"{{PAGEBASE}}/utilization-report.aspx\">Utilization Report</a></li><li><a href=\"{{PAGEBASE}}/evv-rejection-report-isd.aspx\">EVV Rejection Report</a></li><li>Note: Link names are changed to reflect which apps are installed<ul><li>If Billing Prep and Group Billing are installed, user has access to<ul><li>Individual Service Authorizations</li><li>Utilization Report</li><li>Group Service Authorizations</li><li>EVV Rejection Report</li></ul></li><li>If only Billing Prep is installed, user has access to<ul><li>Individual Service Authorizations</li><li>Utilization Report</li><li>EVV Rejection Report</li></ul></li><li>If neither Billing prep or Group Billing is installed, user has access to<ul><li>Client Profiles</li><li>Client Staff Action Plan</li></ul></li></ul></li></ul>"
+  }
+ ]
+}

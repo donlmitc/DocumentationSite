@@ -1,0 +1,139 @@
+{
+ "slug": "saved-schedules-open-shifts2",
+ "title": "Saved Schedules Open Shifts",
+ "source": "saved-schedules-open-shifts2.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Used to determine which Schedules need to be filled by a new hire<ul><li>Located in Manager Dashboard &gt; Staff and Client Schedule &gt; Saved Schedule Open Shifts</li></ul></li><li>Reports all open shifts (employee code empty) in <a href=\"https://mitcsoftware.com//documentation/MyMITCMobile/edit_saved_schedules.htm\">Saved &gt; Master schedules</a></li><li>Reports all shifts with Terminated Employees or employees with a termination date in the future</li><li>Report should abide by myProfile sort settings</li><li>Includes:<ul><li>Master Schedule Header Band<ul><li>Master Schedule Name</li><li>Master Schedule Last Changed On</li></ul></li><li>Report Body:<ul><li>Job Location</li><li>Job Code</li><li>Day – short abbreviation</li><li>Date</li><li>Start Time</li><li>End Time</li><li>Hours</li><li>Sales Type Description</li><li>Sales Type</li><li>Comments</li><li>Shift Status – reason why the shift is included in the report<ul><li>“Open Shift”</li><li>“Scheduled Employee EMP NAME has a future termination date of  /  /  “</li><li>“Scheduled Employee EMP NAME is Terminated”</li></ul></li></ul></li><li>Colors the row the same color as the schedule</li></ul></li><li>Assign Locations &gt; Jobs to Regions to use Region Filter: Locations &gt; Jobs &gt; General &gt; Region</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedulesregion_zoom57.png",
+   "alt": "SavedSchedulesregion",
+   "width": 530,
+   "height": 343,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Staff Admin Settings</p><ul><li>Available to Scheduling and Staff Managers and Admin</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "saveschedulesadmin1_zoom60.png",
+   "alt": "Saveschedulesadmin1",
+   "width": 311,
+   "height": 165,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Running the Report</p>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedulesfilter1_zoom67.png",
+   "alt": "SavedSchedulesfilter1",
+   "width": 968,
+   "height": 198,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Master Schedule</strong><ul><li>Include or exclude Master Schedule<ul><li>Single click to include Master Schedule</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedschdulesicon1_zoom91.png",
+   "alt": "Savedschdulesicon1",
+   "width": 165,
+   "height": 25,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Master Schedule</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedules2_zoom87.png",
+   "alt": "Savedschedules2",
+   "width": 161,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Master Schedules if none selected</li><li><strong>Select Job</strong><ul><li>Include or exclude Job's<ul><li>Single click to include Job's</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedules3_zoom89.png",
+   "alt": "savedschedules3",
+   "width": 151,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Job's</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedulesfilter4_zoom88.png",
+   "alt": "Savedschedulesfilter4",
+   "width": 147,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Job's if none selected</li><li>Select Region<ul><li>Include or exclude Region<ul><li>Single click to include Region</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedscheduleicon5_zoom87.png",
+   "alt": "Savedscheduleicon5",
+   "width": 168,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Region</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "savedscheduleicon6_zoom86.png",
+   "alt": "Savedscheduleicon6",
+   "width": 168,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Regions if none selected</li><li>Additional Filters:<ul><li>Show Only Open Shifts - Show's only Open shifts</li></ul></li></ul><p>2. Select \"GO\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "evvrejectiongo1_zoom74.png",
+   "alt": "EVVRejectiongo1",
+   "width": 178,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays Master Schedule</p>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedulesmaster1_zoom64.png",
+   "alt": "SavedSchedulesmaster1",
+   "width": 936,
+   "height": 333,
+   "caption": ""
+  }
+ ]
+}

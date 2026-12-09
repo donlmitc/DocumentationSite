@@ -1,0 +1,115 @@
+{
+ "slug": "work-orders-by-scheduled-date",
+ "title": "Work Orders By Scheduled Date",
+ "source": "work-orders-by-scheduled-date.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Work Orders by Scheduled Date</h3><ul><li>Use to view work orders scheduled within selected date range</li><li>Sort by:<ul><li>Job</li><li>Project</li><li>Date</li><li>Date descending</li><li>Work Crew</li></ul></li><li>Includes:<ul><li>Work Order Number</li><li>Description</li><li>Job</li><li>Job location</li><li>Project code</li><li>Project description</li><li>Date scheduled</li><li>Status</li><li>Date completed</li><li>Elapsed days</li><li>Work crew code</li><li>Work crew description</li></ul></li></ul><h3>Running the Report</h3><ol><li>Select date range, sort order and filters</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "workorderreportfilter.jpg",
+   "alt": "WorkOrderReportFilter",
+   "width": 824,
+   "height": 246,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select Jobs: </strong>Check individual jobs to view work orders for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Project: </strong>Check individual projects to view work orders for select projects only<ul><li>Single click to include projects</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectprojecton.jpg",
+   "alt": "SelectProjectOn",
+   "width": 158,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude projects</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectprojectoff.jpg",
+   "alt": "SelectProjectOff",
+   "width": 158,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all projects if none selected</li><li><strong>Select Work Crew: </strong>Check individual work crews to view work orders for select work crews only<ul><li>Single click to include work crews</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectworkcrewon.jpg",
+   "alt": "SelectWorkCrewOn",
+   "width": 158,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude work crews</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectworkcrewoff.jpg",
+   "alt": "SelectWorkCrewOff",
+   "width": 158,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all work crews if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "wobyscheduleddate.jpg",
+   "alt": "WObyScheduledDate",
+   "width": 1000,
+   "height": 234,
+   "caption": ""
+  }
+ ]
+}

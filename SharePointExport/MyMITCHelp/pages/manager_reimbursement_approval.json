@@ -1,0 +1,103 @@
+{
+ "slug": "manager_reimbursement_approval",
+ "title": "Manager Reimbursement Approval",
+ "source": "manager_reimbursement_approval.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "md_er.jpg",
+   "alt": "MD_ER",
+   "width": 286,
+   "height": 376,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Expense Requests\" to view all requests for mileage and expense reimbursement<ul><li>If expenses disabled, label states, \"Mileage Requests\"</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "me_manappr.jpg",
+   "alt": "Companies Admin \"Can enter Sales Type on Expense Requests\" disabled",
+   "width": 431,
+   "height": 337,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Companies Admin \"Can enter Sales Type on Expense Requests\" disabled</p>"
+  },
+  {
+   "type": "image",
+   "file": "expenserequests2.png",
+   "alt": "Companies Admin \"Can enter Sales Type on Expense Requests\" enabled",
+   "width": 417,
+   "height": 258,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Companies Admin \"Can enter Sales Type on Expense Requests\" enabled</p><ul><li>Select Month to view and approve requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "me_manappr.jpg",
+   "alt": "ME_ManAppr",
+   "width": 431,
+   "height": 337,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Check box next to request and select \"Approve\" or \"Reject\"</li><li>The employee note defaults to the manager note upon approval unless the manager edits their note beforehand</li></ul><h2>Colors and Symbols</h2><ul><li><strong>[RejectSymbol]</strong>= rejected request</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "me_rejected.jpg",
+   "alt": "ME_Rejected",
+   "width": 495,
+   "height": 103,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>[NoGPS_Symbol]</strong>=  warning</li><li>Select <strong>[Note]</strong> to view note</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "me_note.jpg",
+   "alt": "ME_Note",
+   "width": 326,
+   "height": 158,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Expenses (Non-mileage):<ul><li>Black = Expense is within acceptable range</li><li>Red = Amount exceeds limit</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expenses_warning.jpg",
+   "alt": "Expenses_Warning",
+   "width": 333,
+   "height": 175,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>[NoGPS_Symbol]</strong>=  expense amount exceeds limit</li><li>Mileage:<ul><li>Green = Mileage matches reference mileage</li><li>Red = Reference mileage is not available<ul><li>Manager should use other means to verify accuracy</li></ul></li><li>Yellow = Mileage exceeds reference mileage (Manager will be warned if the milegae requested is 5 miles over the reference mileage)</li></ul></li></ul><p>- Reference mileage is the displacement between the two GPS coordinates plus 17% of that distance</p><ul><li>Reference mileage displays on record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mileage_requests.jpg",
+   "alt": "Mileage_Requests",
+   "width": 483,
+   "height": 196,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>[NoGPS_Symbol]</strong>= no reference mileage or other entries with same locations available for verification<ul><li>Manager should use other means to verify accuracy</li></ul></li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "individual-summary-report-gsd",
+ "title": "Individual Summary Report",
+ "source": "individual-summary-report-gsd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to track group services, service providers and documentation responses</li><li>Uses timecards</li><li>Optionally Includes:<ul><li>Agency Name</li><li>Location (Job's Address)</li><li>Individuals name</li><li>Service (Sales Type Code and description)</li><li>Medicaid ID (MITC RS2 &gt;  Timekeeping &gt;  Group Billing &gt;  Data Files &gt;  Employees Additional Information)</li><li>Service for Calendar Month &gt; Year</li><li>Day of Month</li><li>Goals (Activities)</li><li>Service Start Time</li><li>Service Stop time</li><li>Total Duration per \"Session\"</li><li>Units (Summarized from Timecards)</li><li>Service Provider Name (Employee who entered the timecard)<ul><li>Employee PIN</li><li>Title or Employee PIN Other Code</li></ul></li><li>Totals<ul><li>Services</li><li>Duration (Hours)</li><li>Units (summarized from Timecards)</li></ul></li><li>Comments (GSD Summary Note)</li></ul></li></ul><h3>Administrative Settings</h3><h3><strong>[ISR_Settings]</strong></h3><h3> </h3><ul><li><strong>Report Title: </strong>Optional method to rename the title of the report</li><li><strong>Hide Section B Title: </strong>If checked, hides section B title</li><li><strong>Section B Title: </strong>Enter title to replace default Section B title (Goals)</li><li><strong>Show Total Hours: </strong>If checked, displays total hours and units in red and report totals</li><li><strong>Show Comments: </strong>If checked, includes activity documentation comments</li><li><strong>Show \"No\" entries: </strong>If checked, includes \"No\" entries in section B<ul><li>If unchecked, only displays \"Yes\" entries</li></ul></li><li><strong>Show \"0\" entries: </strong>If checked, included \"0\" entries in section B<ul><li>If unchecked, \"0\" entries excluded</li></ul></li><li><strong>Do Not Show Agency Name: </strong>If checked, hides agency name</li><li><strong>Do Not Show Medicaid ID: </strong>If checked, hides Medicaid ID</li><li><strong>Show Service Provider at Top:</strong> If checked, moves service provider section to the top of report</li><li><strong>Show Times Before Detail: </strong>If checked, moves service start and stop times to top of report</li><li><strong>Split Records at Midnight: </strong>If checked, split records at midnight</li><li><strong>Show Other Code instead of Title: </strong>If checked, replaces title with value in Employee PIN other code field in MITC RS2 &gt;Time and Attendance\\Employee PINs<ul><li><strong>Other Code Label: </strong>Use to create custom label for other code if \"Show Other Code instead of Title\" checked</li></ul></li></ul><h3>Running the Report</h3><p>1. Select date range and client</p>"
+  },
+  {
+   "type": "image",
+   "file": "isr_filter2.jpg",
+   "alt": "ISR_Filter2",
+   "width": 383,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select Clients: </strong>Check individual clients to view records for select clients only<ul><li>Include or exclude clients<ul><li>Single click to include clients</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectclient.png",
+   "alt": "selectclient",
+   "width": 117,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeclient.png",
+   "alt": "excludeclient",
+   "width": 117,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none selected</li></ul><p>2. Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "gsdindividualsummary1.jpg",
+   "alt": "gsdindividualsummary1",
+   "width": 1000,
+   "height": 686,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "gsdindividualsummary2.jpg",
+   "alt": "Location, Medicaid, and Comments Enabled",
+   "width": 1000,
+   "height": 352,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Location, Medicaid, and Comments Enabled</p>"
+  },
+  {
+   "type": "image",
+   "file": "gsdindividualsummary.jpg",
+   "alt": "Location, Medicaid, and Comments Disabled",
+   "width": 1000,
+   "height": 708,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Location, Medicaid, and Comments Disabled</p>"
+  }
+ ]
+}

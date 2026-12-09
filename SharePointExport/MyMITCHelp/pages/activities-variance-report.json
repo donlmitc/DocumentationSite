@@ -1,0 +1,43 @@
+{
+ "slug": "activities-variance-report",
+ "title": "Activities Variance Report",
+ "source": "activities-variance-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to compare Activity Totals to budgeted activities  (works best with numeric responses) for Individual Service Documentation (ISD)</li><li>Sorts by Client \\ Job</li><li>Includes:<ul><li>Week date range</li><li>Location (Job)</li><li>Total Hours</li><li>Activity</li><li>Activity response type</li><li>Total</li><li>Budget</li><li>Variance</li></ul></li></ul><h3>Running the Report</h3><ol><li>Select date range and filter</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "avr_filter.jpg",
+   "alt": "AVR_Filter",
+   "width": 436,
+   "height": 247,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "isd_actvariancereport.jpg",
+   "alt": "ISD_ActVarianceReport",
+   "width": 743,
+   "height": 100,
+   "caption": ""
+  }
+ ]
+}

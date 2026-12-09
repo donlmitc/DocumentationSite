@@ -1,0 +1,79 @@
+{
+ "slug": "work-orders-consumer-view",
+ "title": "Work Orders",
+ "source": "work-orders-consumer-view.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "consview_wo.jpg",
+   "alt": "ConsView_WO",
+   "width": 521,
+   "height": 220,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If enabled users can access:<ul><li>New Request: Used to submit a work order request</li><li>Pending Requests: Use to view pending requests</li><li>Work Orders: View status and work history for job customers have permission to view</li></ul></li></ul><h3>New Request</h3><ul><li>Enable clients to submit Work Orders Requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_clientrequest.jpg",
+   "alt": "WO_ClientRequest",
+   "width": 333,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select project</li><li>Enter request description</li><li>Select save</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_savedclientrequest.jpg",
+   "alt": "WO_SavedClientRequest",
+   "width": 335,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Creates a pending work ticket</li></ul><h3>Pending Requests</h3><ul><li>Enables clients to view pending work orders (work orders that have not been approved)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "pendingwo.jpg",
+   "alt": "PendingWO",
+   "width": 590,
+   "height": 301,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select work order number to view and/or edit request</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_request.jpg",
+   "alt": "WO_Request",
+   "width": 331,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Work Orders</h3><ul><li>Enables clients to view status of current work orders and track work order history</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wo_clientwo.jpg",
+   "alt": "WO_ClientWO",
+   "width": 534,
+   "height": 297,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select work order number to view detailed information</li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "slug": "auto_update_training",
+ "title": "Auto Update Training",
+ "source": "auto_update_training.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_trainingah.jpg",
+   "alt": "CA_TrainingAH",
+   "width": 474,
+   "height": 183,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enable ‘Auto History’ to have classes with status= Passed update to Training History<ul><li>If Status= Passed,  training record will be added to training history in MITC</li><li>If status is changed to anything other than Passed, the class isn’t added</li><li>If status of employee’s class record in MyMitc is changed to something other than Passed, the training history record will be deleted</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "autoupdateth_menu.jpg",
+   "alt": "AutoUpdateTH_Menu",
+   "width": 256,
+   "height": 221,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use MITC desktop application\\HR Manager\\Training History to view records</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "autoupdateth.jpg",
+   "alt": "AutoUpdateTH",
+   "width": 909,
+   "height": 239,
+   "caption": ""
+  }
+ ]
+}

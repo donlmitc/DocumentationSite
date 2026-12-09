@@ -1,0 +1,659 @@
+{
+ "slug": "web_clock",
+ "title": "Web Clock",
+ "source": "web_clock.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "webclock2.jpg",
+   "alt": "webclock2",
+   "width": 400,
+   "height": 431,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Related Companies Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "compadminattendance.jpg",
+   "alt": "compadminattendance",
+   "width": 472,
+   "height": 481,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employee Job Validation Required to Clock In/Out: </strong>If checked, employees must have <a href=\"{{PAGEBASE}}/employees.aspx\">Employee Job Validations</a> to clock-in/out or submit attendance requests for corresponding jobs<ul><li>If checked, and an employee has no Employee Job Validations employee will not be able to clock-in or submit attendance requests</li></ul></li><li><strong>Show Rounded Attendance Records: </strong>If checked, an additional \"Show Rounded Attendance Records\" button will appear on employees' timesheets to view rounded time</li><li>Will display rounded call records for two Payroll rounding methods only regarding or disregarding seconds depending on the settings in the Payroll Prep Control File #1 No rounding and #3 7 \\ 8 formula</li><li><strong>Use Activity Employee Tables for Clock in/out:</strong> If checked, users activity selection will be limited to differentials set up in the Activity Employee Pay Rates and Activity Employee Pay Rates tables<ul><li>Works in addition to Employee Job Validations and Job Activity Validations (If set up)</li></ul></li><li><strong>Clock in/out on web:</strong> If checked, Web Clock is activated</li><li><strong>Activity Tracking:</strong> If checked, option to select activity code</li><li><strong>Clock in/out auto log off:</strong> Enter IP addresses for devices using web clock<ul><li>Automatically logs off user for devices using IP addresses entered</li></ul></li><li><strong>Clock in/out no default:</strong> If unchecked, defaults to last job used to clock in/out<ul><li>If checked, user selects job or enters job PIN as usual</li></ul></li><li><strong>Capture Location:</strong> If checked, uses web browser to capture GPS information for web clock and attendance requests</li><li><strong>Max hours between In and Out:</strong> Enter the maximum hours allowed between a clock-in or out<ul><li>If there is no clock-out within this time system, then it switches default to clock-in</li><li>Used by myMITC reports to determine missing punches</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "estimtatedpaycompadmin.png",
+   "alt": "estimtatedpaycompadmin",
+   "width": 467,
+   "height": 132,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Estimated Pay on Web Clock:</strong> If checked, enables estimated pay on Web Clock<ul><li>Estimated Pay displays on the Weekly progress indicator and Today progress indicator</li><li>Uses adaptive rounding:<ul><li>If estimated pay is between $10.01 and $99.99, then estimated pay rounds down to the nearest whole dollar<ul><li>Example: If pay totals to $83.88, then estimated pay round down to $83.00</li></ul></li><li>If estimated pay is between $100.00 and $1000.00, then estimated pay rounds down to the nearest multiple of 10<ul><li>Example: If pay totals to $122.75, then estimated pay round down to $120.00</li></ul></li><li>If estimated pay is greater than $1000.00, then estimated pay rounds down to the nearest multiple of 100<ul><li>Example: If pay totals to $2192.52, then estimated pay round down to $2100.00</li></ul></li></ul></li></ul></li><li><strong>Estimated Pay Short Format:</strong> If checked, enables short format of estimated pay in $NNNN format, instead of $NNNN.NN format<ul><li>Must be used with Estimated Pay on myTimesheet, Web Clock, or Open Shifts</li></ul></li></ul><h2>Related Staff Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "wc_staff.jpg",
+   "alt": "WC_Staff",
+   "width": 474,
+   "height": 168,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Disable Clock in/out:</strong> If unchecked, allows employee to use web clock<ul><li>If checked, disables web clock for selected employee</li></ul></li></ul><h2>Related Web Alert Admin</h2><ul><li>Use to display alerts to employees when they clock in and/or out with Web Clock<ul><li>Optionally require user to confirm they have received specific messages by entering their employee PIN before they can clock-in/out</li></ul></li><li>Multiple alerts may be created for the same job and/or job and activity combination<ul><li>Alerts will prompt in Start Date, create date and time order</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webalertadmin.png",
+   "alt": "webalertadmin",
+   "width": 858,
+   "height": 502,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "webalertonwebclock.jpg",
+   "alt": "Web Alert on Web Clock",
+   "width": 450,
+   "height": 443,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Web Alert on Web Clock</p><h2>Web Clock Settings (Admins Only)</h2><ul><li>Changes to settings auto-updates corresponding Companies Admin settings</li><li>Some settings also apply to VOIP Telephone Timekeeping; see each setting for details</li><li>See <a href=\"{{PAGEBASE}}/web-clock-with-surveys.aspx\">Web Clock with Employee Surveys documentation</a> for Admin Employee Satisfaction Survey Setting details</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webclockadminsettings4.jpg",
+   "alt": "webclockadminsettings4",
+   "width": 638,
+   "height": 910,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Company: </strong>Select company</li><li><strong>Do not allow clock in/out if there are missing attendance records: </strong>If checked, prevents employees from clocking in/out if there are missing attendance records within the current pay period<ul><li>Displays \"Missing attendance records,\" and prompts users to submit a service request before clocking in/out<ul><li>Uses \"Max Hours Between In and Out\" company admin setting to determine missing attendance</li><li>Compatible with related Application Setting: <a href=\"{{PAGEBASE}}/application_settings.aspx\">wcgptimeout</a></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "missingattendancerecordsmessage.jpg",
+   "alt": "MissingAttendanceRecordsMessage",
+   "width": 562,
+   "height": 102,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Resets each pay period<ul><li>Uses time the employee logged in as clock in time<ul><li>Example:  User logs in at 08:00 AM and takes 3 minutes to submit an attendance request, when they clock in at 8:03, the clock-in time will be recorded as 8:00 AM instead of 08:03 AM.</li></ul></li></ul></li><li><strong>Clock in/out Disable Job Default:</strong> If unchecked, defaults to last job used to clock in/out<ul><li>If checked, user selects job or enters job PIN as usual</li></ul></li></ul><p>oIf no Job is selected then message displays under Job PIN dropdown \"Check Job Pin\" and the Clock In button is gray not allowing the user to clock-in<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "checkjobpin.jpg",
+   "alt": "checkjobpin",
+   "width": 471,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Clock in/out Disable Activity Default:</strong> If unchecked, defaults to last activity used to clock in/out<ul><li>If unchecked, user selects activity code as usual if job set to prompt for activity code</li></ul></li><li><strong>Clock in/out Disable Change Job: </strong>If checked disables ability to change to a new Job Pin &gt; Activity<ul><li>If unchecked, Change Job Pin &gt; Activity option displays</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webclock_changejob.jpg",
+   "alt": "WebClock_ChangeJob",
+   "width": 342,
+   "height": 183,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Weekly Hours Graph uses Day of Week Start instead of Day of Pay Period Start:</strong> If checked, weekly progress indicator uses Week Start in Time and Attendance Control File, instead of the Pay Period Start Date<ul><li>Use with Semi-Monthly pay cycles</li></ul></li><li><strong>No drop down for Job PIN:</strong> If checked, users manually enter Job PIN<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wc_enterjp.jpg",
+   "alt": "WC_EnterJP",
+   "width": 375,
+   "height": 265,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If no Job PIN is entered, then message displays under Job PIN enter box \"Check Job Pin\" and the Clock In button is gray not allowing the user to clock-in</li></ul><p>oIf unchecked, users select Job PIN from drop down menu <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "wc_jp.jpg",
+   "alt": "WC_JP",
+   "width": 376,
+   "height": 243,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show Upcoming Schedules: </strong>If checked, displays the next 24 hours of schedules, schedule note, and tasks assigned to the schedules</li></ul><p>oWorks with Companies Admin Setting &gt;  <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Task Scheduler</a> &gt;  Employees Can Link Attendance Records with Tasks must be set to Yes <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "schedulesandtaskswebclock.jpg",
+   "alt": "schedulesandtaskswebclock",
+   "width": 383,
+   "height": 507,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect <strong>[iforinformation]</strong> to view additional information about the schedule<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "schedaddinfo.jpg",
+   "alt": "schedaddinfo",
+   "width": 185,
+   "height": 225,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select on Job Description to be directed the Job's Job Calendar<ul><li>Select the <strong>[playbutton1]</strong> button next to the task to clock into the specific task</li></ul></li><li><strong>Task Alert: </strong>If checked, when an employee clocks in without clocking into a specific task (selects CLOCK IN button) notification displays the upcoming scheduled tasks<ul><li>Works with Companies Admin Setting &gt;  <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Task Scheduler</a> &gt;  Employees Can Link Attendance Records with Tasks must be set to Yes</li><li>Works with Show Upcoming Schedules Web Clock Admin Setting</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "taskpopup.jpg",
+   "alt": "taskpopup",
+   "width": 390,
+   "height": 261,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Activity Documentation Responses Required on Clock Out: </strong>If checked, employees cannot clock-out until all documentation responses for Individual Service Documentation (ISD) are completed &gt; answered (when checked, also applies to VOIP)<ul><li>Work with Companies Admin Setting &gt;  <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Service Documentation</a> set to Yes and must be in Job Mode</li><li>If this setting is checked and Companies Admin Service Documentation setting \"Allow Notes for Each Activity\" is set to \"Yes\" the \"Activities Documentation Notes Required on Clock Out\" setting will display once the user re-enters the Web Clock Admin settings</li><li>If a prompt remains unanswered \"Documentation response required warning\" will display and clock out button will remain gray</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wcdocreq.jpg",
+   "alt": "wcdocreq",
+   "width": 376,
+   "height": 193,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Activity Documentation Notes Required on Clock Out: </strong>If checked, employees cannot clock-out until all individual notes per activity &gt; prompt are entered<ul><li>Work with Companies Admin Setting &gt; <a href=\"{{PAGEBASE}}/companies_admin.aspx\"> Service Documentation</a> set to Yes and must be in Job Mode</li><li>Companies Admin Service Documentation setting \"Allow Notes for Each Activity\" must be set to \"Yes\" and Web Clock Admin Setting \"Activity Documentation Responses Required on Clock Out\" must be checked</li></ul></li></ul><p>oIf an individual notes remains unanswered \"Documentation responses warning\" will display and clock out button will remain gray <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "wcdocreq.jpg",
+   "alt": "wcdocreq",
+   "width": 376,
+   "height": 193,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Required Activity Documentation Notes can be bypassed if the Activity is set to Disable Activity Note in MITC RS2 &gt; Timekeeping &gt; Time &amp; Attendance &gt; Activity Codes (Compatible with ISD &amp; GSD)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_7f1e7dee.png",
+   "alt": "disable note activity",
+   "width": 631,
+   "height": 561,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Activity Responses will display as normal but will not prompt for additional note entry<ul><li><strong>Note:</strong> Compatible with Documentation Notes Required setting</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_cae5e6fc.png",
+   "alt": "disabled note",
+   "width": 920,
+   "height": 148,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Activity Documentation At least One Yes Response Required on Clock Out: </strong>If checked, when a documentation plan has at least one Yes/No response question employees cannot clock-out until at least one documentation responses is answered Yes (when checked, also applies to VOIP)<ul><li>Work with Companies Admin Setting &gt;  <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Service Documentation</a> set to Yes and must be in Job Mode</li><li>Web Clock Admin Setting \"Activity Documentation Responses Required on Clock Out\" must be checked</li><li>If none of the Yes/No responses are answered Yes \"At least one Yes response required\" will display and clock out button will remain gray</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "atleastoneyes.jpg",
+   "alt": "atleastoneyes",
+   "width": 380,
+   "height": 195,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Check GSD: </strong> Use to enable <a href=\"{{PAGEBASE}}/group-service-documentation-wa.aspx\">Group Service Documentation (ISD) Warnings and Restrictions</a></li><li><strong>Activity Required: </strong>If checked, employees cannot clock-in without selecting an activity code (when checked, also applies to VOIP)</li><li>Companies Admin Setting &gt;  <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Attendance</a> &gt;  Activity Tracking must be set to \"Yes\"</li><li>Prompt for Activity must be set to \"On Clock-In\" in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Job PINS &gt;  Call Control for selected Jobs</li></ul><p>oUntil an activity code is selected \"Activity Required\" message will show<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "actvityrequired.jpg",
+   "alt": "actvityrequired",
+   "width": 349,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Warn Employees of Unfinished Units on Clock Out:</strong> warns employees how many minutes they are away from completing their current unit</li><li>Works with Enter Minutes for Billing Unit Warning in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  Telephone Timekeeping Main Options &gt;  VOIP Options &gt;  Enter Minutes for Billing Unit Warning</li><li>Must be turned on by Job in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Job PINs &gt;  Call Control (Tab) &gt;  Prompt Employee With Billing Unit Warning On Clock-Out</li><li>This is based on the current time, not rounded time</li></ul><p>oExample: Employee needs three more minutes to complete nine units<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "unitwarningwebclock.jpg",
+   "alt": "unitwarningwebclock",
+   "width": 184,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oClicking on the warning symbol provides full description<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "unitwarningwebclockfulldesc.jpg",
+   "alt": "unitwarningwebclockfulldesc",
+   "width": 324,
+   "height": 100,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>When selecting clock out pop-up warns user the amount of minutes required to finish the unit (must have pop-up blocker disabled)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "unitchrome.png",
+   "alt": "Chrome Browser",
+   "width": 446,
+   "height": 130,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Chrome Browser</p>"
+  },
+  {
+   "type": "image",
+   "file": "unitfirefox.png",
+   "alt": "Firefox Browser",
+   "width": 415,
+   "height": 139,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Firefox Browser</p>"
+  },
+  {
+   "type": "image",
+   "file": "unitedge.png",
+   "alt": "Edge Browser",
+   "width": 449,
+   "height": 125,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Edge Browser</p>"
+  },
+  {
+   "type": "image",
+   "file": "unitsafari.png",
+   "alt": "Safari Browser (on iPhone)",
+   "width": 273,
+   "height": 103,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Safari Browser (on iPhone)</p><ul><li>Select \"OK\" to to continue clocking out or \"Cancel\" to stop clock out<br></li><li><strong>Only Show Unit Warning on Jobs with Authorization in Billing Prep: </strong>Same as previous setting, but only applied to jobs with authorizations in Billing Preparation</li><li>Works with Enter Minutes for Billing Unit Warning in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  Telephone Timekeeping Main Options &gt;  VOIP Options &gt;  Enter Minutes for Billing Unit Warning</li><li><strong>GPS Required to Clock in/out: </strong>Employees will only be able to clock-in/out as long as the location is captured</li><li>Must have Capture Location turned in Companies Admin &gt;  Attendance Records</li><li>myMITC website must have a SSL certificate<ul><li><a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a> set-up is recommended for accurate reporting</li><li>If the location is not captured, the clock-in/out button will remain gray and user will not be able to clock-in/out<ul><li>When the user allows his / her location to be captured, the clock-in/out button will turn green</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gpsrequiredwebclock_zoom50.png",
+   "alt": "Example of Chrome browser asking for location permissions",
+   "width": 466,
+   "height": 256,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Example of Chrome browser asking for location permissions</p><ul><li><strong>Nearby Jobs Only: </strong>If checked, employees can only clock in and out of jobs if GPS location and precision tracking is within the feet set in the Physical Location<ul><li>Applies to both CLOCK IN and CLOCK OUT, including CHANGE JOB feature</li><li>Jobs that are not nearby do not show in the drop down selection</li></ul></li></ul><p>oWhen entering a Job PIN (instead of selection from a drop down)  If an employee attempts to clock in/out a job that is greater than the feet set within the Physical Location then a notification will open stating \"Unauthorized location\" and the employee will not be able to clock-in/out<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "nearbyunauthorizedlocaiton.jpg",
+   "alt": "nearbyunauthorizedlocaiton",
+   "width": 357,
+   "height": 103,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oDuring Change Job: If an employee attempts to clock in/out of a job that is greater than the feet set within the Physical Location then a notification will open stating \"Unauthorized location\" and the employee will not be able to clock-in/out<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "nearbyunauthorizedlocaiton.jpg",
+   "alt": "nearbyunauthorizedlocaiton",
+   "width": 357,
+   "height": 103,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Must have <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a> set-up</li><li>Must have Capture Location turned in Companies Admin &gt;  Attendance Records</li><li>myMITC website must have a SSL certificate<ul><li><strong>Note: </strong>GPS coordinates for a stationary computer can vary from actual location<ul><li>When using Capture Location  &gt;  Geofencing each device used has a range of precision<ul><li>Smart phones have the highest accuracy &gt;  precision</li><li>If user is clocking in or out from a stationary computer, enter the device's detected GPS coordinates from <a href=\"https://www.google.com/maps/\">Google Maps</a> in addition to actual location</li></ul></li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "googlemapsgps.jpg",
+   "alt": "If geolocation enabled, auto-adds current GPS coordinates to URL",
+   "width": 377,
+   "height": 48,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>If geolocation enabled, auto-adds current GPS coordinates to URL</p><ul><li><strong>Capture Clock in/out Image: </strong>when checked captures pictures for jobs assigned Web Clock Photos settings in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Job PINs &gt;  Time Data Terminals  &gt;  myMITC (tab) &gt;  Web Clock Photos &gt;  Clock-In Method and Clock-Out Method</li><li>Photos are required depending on the Job PIN settings in MITC RS2</li><li>Must have SSL certificate for pictures</li><li>Cannot use Google Chrome to take photos on mobile devices</li><li>If a photo is required a photo required message &gt; restriction will display until the image is captured and the user will not be able to clock-in or clock-out</li><li><u> Examples: See Job PIN settings for RS2 for details </u></li></ul><p><strong>MITC RS2 Job PIN Setting</strong></p><p><strong>Required Message &gt; Restriction </strong></p><p>On Clock-in/out Required will prompt the '\"Me\" Photo required\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "onclockrequired.jpg",
+   "alt": "onclockrequired",
+   "width": 466,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>On Clock-in/out Required and Additional Photo on Clock-In will prompt the '\"Me\" Photo required\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "onclockrequired.jpg",
+   "alt": "onclockrequired",
+   "width": 466,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>On Clock-in/out Required and Additional Photo on Clock-in/out Required will prompt the \"'Me\" Photo Required\" then the \"Photo Required\" once the \"Me\" photo is taken</p>"
+  },
+  {
+   "type": "image",
+   "file": "onclockrequired.jpg",
+   "alt": "onclockrequired",
+   "width": 466,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "additionalphotorequired.jpg",
+   "alt": "additionalphotorequired",
+   "width": 467,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>In additional image label: </strong>enter in label for clock-in image</li><li><strong>Out additional image label: </strong>enter in label for clock out image</li><li><strong>Clock in/out auto log off IPs:</strong> Enter IP addresses for devices using web clock<ul><li>Automatically logs off users upon clock in or out when using computers or devices with the listed IP addresses</li></ul></li><li><strong>Employee Satisfaction Survey: </strong>See <a href=\"{{PAGEBASE}}/web-clock-with-surveys.aspx\">Web Clock with Employee Surveys documentation</a> for Admin Employee Satisfaction Survey Setting details</li></ul><h2>Clocking In and Out</h2>"
+  },
+  {
+   "type": "image",
+   "file": "webclock2.jpg",
+   "alt": "webclock2",
+   "width": 400,
+   "height": 431,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Auto selects clock-in or clock-out based on previous record</li><li><strong>Time</strong>: Displays current time on server where myMITC is installed and updates while the user remains on the page</li><li><strong>Week: </strong>Shows the total worked hours of the current week considering Payroll Rounding rules: #1 No Rounding, #3 7 &gt; 8 Formula, or #25 7 &gt; 8 Rounding only for PY Hours, with seconds rounding, 100th of a minute precision for summing total hours, and timecard splits; i.e. Day of Clock-in, Day of Clock-out, and Split timecard (Split at midnight) and missed punch and/or pending request warning</li><li>The progress indicator uses the employee's weekly standard hours in his / her employee file if the employee's total weekly scheduled hours are less than 90% of the employee's weekly standard hours in his / her employee file</li><li>The progress indicator uses the employee's total weekly scheduled hours if they total 90% or greater than the employee's weekly standard hours in his / her employee file</li></ul><p>- If the employee has total call hours greater than his / her weekly standard hours &gt;  weekly schedule hours the progress indicator maxes out and turns red<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "cappedweek.jpg",
+   "alt": "cappedweek",
+   "width": 229,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>The missed punch warning <strong>[missedpunchwarning]</strong> shows when the employee has a missed clock-in and/or clock-out punch on his / her myTimesheet</li><li>The pending request warning <strong>[pendingrequestwarning]</strong> shows when the employee has a pending attendance request on his / her myTimesheet</li></ul><p>oEstimated pay displays if enabled in <a href=\"{{PAGEBASE}}/web_clock.aspx\">companies admin settings</a></p>"
+  },
+  {
+   "type": "image",
+   "file": "estimatedpayweekprogress.png",
+   "alt": "estimatedpayweekprogress",
+   "width": 189,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>For hourly employees<ul><li>Determines estimated pay by using employee's Usual Rate x Total attendance hours currently worked for the week, then rounds using adaptive rounding</li></ul></li><li>If estimated pay is between $10.01 and $99.99, then estimated pay rounds down to the nearest whole dollar<ul><li>Example: If pay totals to $83.88, then estimated pay round down to $83.00</li></ul></li><li>If estimated pay is between $100.00 and $1000.00, then estimated pay rounds down to the nearest multiple of 10<ul><li>Example: If pay totals to $122.75, then estimated pay round down to $120.00</li></ul></li><li>If estimated pay is greater than $1000.00, then estimated pay rounds down to the nearest multiple of 100<ul><li>Example: If pay totals to $2192.52, then estimated pay round down to $2100.00</li></ul></li><li><strong>Today</strong>: Displays total time employee has been clocked in during current day including progress indicator; shows the total worked hours of the day considering Payroll Rounding rules: #1 No Rounding, #3 7 &gt; 8 Formula, or #25 7 &gt; 8 Rounding only for PY Hours, with seconds rounding, 100th of a minute precision</li><li>The progress indicator uses the daily standard hours if the scheduled hours is less than 50% of the employee's daily standard hours</li></ul><p>- If there are no schedules for the employee the progress indicator will automatically use the employee's daily standard hours</p><ul><li>The progress indicator uses scheduled hours, when the scheduled hours is 50% or greater than the employee's daily standard hours</li></ul><p>- If the employee has total call hours greater then his / her daily standard hours &gt;  daily scheduled hours the progress indicator maxes out and turns red<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "cappedtoday.jpg",
+   "alt": "cappedtoday",
+   "width": 236,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oEstimated pay displays if enabled in <a href=\"{{PAGEBASE}}/web_clock.aspx\">companies admin settings</a></p>"
+  },
+  {
+   "type": "image",
+   "file": "estimatedpaytodayprogress.png",
+   "alt": "estimatedpaytodayprogress",
+   "width": 185,
+   "height": 27,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>For hourly employees<ul><li>Determines estimated pay by using employee's Usual Rate x Total attendance hours currently worked for the day, then rounds using adaptive rounding</li></ul></li><li>If estimated pay is between $10.01 and $99.99, then estimated pay rounds down to the nearest whole dollar<ul><li>Example: If pay totals to $83.88, then estimated pay round down to $83.00</li></ul></li><li>If estimated pay is between $100.00 and $1000.00, then estimated pay rounds down to the nearest multiple of 10<ul><li>Example: If pay totals to $122.75, then estimated pay round down to $120.00</li></ul></li><li>If estimated pay is greater than $1000.00, then estimated pay rounds down to the nearest multiple of 100<ul><li>Example: If pay totals to $2192.52, then estimated pay round down to $2100.00</li></ul></li><li><strong>Shift: </strong>Displays the total hours and minutes for the current attendance record and unit progress if turned on <a href=\"{{PAGEBASE}}/web_clock.aspx\">web clock admin settings</a>; shows the total worked hours of the current shift considering Payroll Rounding rules: #1 No Rounding, #3 7 &gt; 8 Formula, or #25 7 &gt; 8 Rounding only for PY Hours, with seconds rounding, 100th of a minute precision</li><li>If the employee is not clocked in the shift total will be 0</li><li>The progress indicator uses schedules</li></ul><p>- If a current attendance record overlaps a schedule the progress indicator maxes out at the end of the schedules (not when the attendance hours match the scheduled hours)<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "cappedshift.jpg",
+   "alt": "cappedshift",
+   "width": 234,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>The Units warning is based on the current time, not rounded time</li></ul><p>- Example: Employee needs three more minutes to complete nine units</p>"
+  },
+  {
+   "type": "image",
+   "file": "unitwarningwebclock.jpg",
+   "alt": "unitwarningwebclock",
+   "width": 246,
+   "height": 40,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>- Clicking on the warning symbol provides full description</p>"
+  },
+  {
+   "type": "image",
+   "file": "unitwarningwebclockfulldesc.jpg",
+   "alt": "unitwarningwebclockfulldesc",
+   "width": 377,
+   "height": 117,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oEstimated pay displays if enabled in <a href=\"{{PAGEBASE}}/web_clock.aspx\">companies admin settings</a></p>"
+  },
+  {
+   "type": "image",
+   "file": "estimatedpayshiftprogress.png",
+   "alt": "estimatedpayshiftprogress",
+   "width": 181,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>For hourly employees<ul><li>Determines estimated pay by using employee's Usual Rate x Total attendance hours currently worked for the shift, then rounds using adaptive rounding</li></ul></li><li>If estimated pay is between $10.01 and $99.99, then estimated pay rounds down to the nearest whole dollar<ul><li>Example: If pay totals to $83.88, then estimated pay round down to $83.00</li></ul></li><li>If estimated pay is between $100.00 and $1000.00, then estimated pay rounds down to the nearest multiple of 10<ul><li>Example: If pay totals to $122.75, then estimated pay round down to $120.00</li></ul></li><li>If estimated pay is greater than $1000.00, then estimated pay rounds down to the nearest multiple of 100<ul><li>Example: If pay totals to $2192.52, then estimated pay round down to $2100.00</li></ul></li><li><strong>Job Pin</strong>: Select Job Pin</li></ul><p>oIf no Job PIN is entered, then message displays under Job PIN \"Check Job Pin\" and the Clock In button is gray not allowing the user to clock-in<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "checkjobpin.jpg",
+   "alt": "checkjobpin",
+   "width": 471,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Activity</strong>: Select Activity code<ul><li>Activity drop down displays on clock-in or out based on Activity tracking settings in MITC desktop application</li><li>Activity Documentation prompts display on clock-out if enabled in MITC desktop application</li></ul></li><li>If<strong> <a href=\"{{PAGEBASE}}/web_clock.aspx\">Web Alerts</a></strong> are set up for the Job and/or Activity combination Web Alert displays</li></ul><p>oIf Confirmation is <u>not</u> required, user selects OK to continue clocking in/out<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "webalertnoconfirm.jpg",
+   "alt": "webalertnoconfirm",
+   "width": 443,
+   "height": 371,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If Confirmation is required, user must enter their Employee PIN before selecting OK to be permitted to clock in/out<ul><li>If user attempts to select OK without entering a Employee PIN or an incorrect PIN,</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "invalidpin.jpg",
+   "alt": "invalidPIN",
+   "width": 84,
+   "height": 30,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>displays</p><ul><li>If user attempts to <strong>[closeout]</strong> or</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cancel.jpg",
+   "alt": "cancel",
+   "width": 65,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>the alert, each time the user attempts to clock in the alert will continue prompting until the Employee PIN is correctly entered and OK is selected <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "webalertonwebclock.jpg",
+   "alt": "WebAlertonWebClock",
+   "width": 450,
+   "height": 443,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Photos: </strong>Click on the empty gray figure slot to turn on the camera then click on the empty gray figure slot a second time to capture the photo using your camera enabled device</li><li>The photos show on the Daily Report, Attendance Log by Job, and Attendance Log by Employee</li><li>Select \"Clock-In\" or \"Clock-Out\"</li><li><strong>Clocking In with Tasks: </strong></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schedulesandtaskswebclock.jpg",
+   "alt": "schedulesandtaskswebclock",
+   "width": 383,
+   "height": 507,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect <strong>[iforinformation]</strong> to view additional information about the schedule<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "schedaddinfo.jpg",
+   "alt": "schedaddinfo",
+   "width": 185,
+   "height": 225,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select on Job Description to be directed the Job's Job Calendar<ul><li>Select the <strong>[playbutton1]</strong> button next to the task to clock into the specific task</li></ul></li><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_task.jpg",
+   "alt": "MyTS_Task",
+   "width": 53,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view and mark tasks completed</p><ul><li><strong>Remember me when Clocking in/out</strong>: If checked AND user bookmarks page, user can return to web clock only without logging into myMITC<ul><li>Upcoming Schedules &gt;  <a href=\"{{PAGEBASE}}/web_clock.aspx\">Clocking in with tasks</a> are automatically disabled using this feature</li><li><a href=\"{{PAGEBASE}}/web_clock.aspx\">Web Alert Admin alerts</a> are automatically disabled using this feature</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "wc_bookmark2.jpg",
+   "alt": "WC_Bookmark2",
+   "width": 401,
+   "height": 308,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>See <a href=\"{{PAGEBASE}}/web-clock-with-surveys.aspx\">Web Clock with Employee Surveys documentation</a> for capturing Employee Satisfaction Surveys through Web Clock</li></ul><h2>Change Job Pin/Activity</h2>"
+  },
+  {
+   "type": "image",
+   "file": "changejob2.jpg",
+   "alt": "changejob2",
+   "width": 504,
+   "height": 534,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to clock into a different job and automatically clock-out of previous job</li><li><strong>Current Job PIN:</strong> Displays Job PIN the user is currently clocked into</li><li><strong>New Job Pin:</strong> Select new Job PIN</li><li><strong>Current Activity:</strong> Activity user is currently clocked into</li><li><strong>Clock Out Activity:</strong> Select clock-out activity for current job clocked into</li><li><strong>Clock In Activity:</strong> Select clock-in activity for new job</li><li>If a photo is captured during change job pin &gt; activity the photo will be attached to both the clock-out (Current job PIN) and the clock-in (New Job PIN)</li><li>See <a href=\"{{PAGEBASE}}/web-clock-with-surveys.aspx\">Web Clock with Employee Surveys documentation</a> for capturing Employee Satisfaction Surveys through Web Clock</li></ul><h2>Overlap Warning</h2>"
+  },
+  {
+   "type": "image",
+   "file": "warningoverlap.png",
+   "alt": "warningoverlap",
+   "width": 468,
+   "height": 217,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Note:</strong> Additional RS2 setup required</p><ul><li>Use to warn of potential shift overlaps created during Employee Clock-in<ul><li>Employee PIN can be used to override the warning and create an overlap</li></ul></li></ul>"
+  }
+ ]
+}

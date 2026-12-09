@@ -1,0 +1,19 @@
+{
+ "slug": "permission-group-admin",
+ "title": "Permission Group Admin",
+ "source": "permission-group-admin.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to assign viewing permissions to Client Profile and Staff Action Plan users<ul><li>Only available to Client Profile Admins and myMITC Admins</li></ul></li></ul><p>oSee <a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ClientProfiles/permission-group-admin.html\">Permission Group Admin</a><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "permissiongroupadmin.jpg",
+   "alt": "permissiongroupadmin",
+   "width": 642,
+   "height": 636,
+   "caption": ""
+  }
+ ]
+}

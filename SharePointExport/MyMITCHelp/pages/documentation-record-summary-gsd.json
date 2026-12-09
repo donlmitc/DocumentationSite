@@ -1,0 +1,203 @@
+{
+ "slug": "documentation-record-summary-gsd",
+ "title": "Documentation Record - Individual Summary",
+ "source": "documentation-record-summary-gsd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Provides a summary of hours worked with a client</li><li>Must have service documentation responses for timecards to display</li><li>Data from timecards</li><li>Sorts by Client code</li><li>Includes:<ul><li>Agency Name</li><li>Dates</li><li>Client</li><li>Location</li><li>Medicaid #</li><li>TABS Program Code</li><li>TABS ID #</li><li>HCBS Waiver Enrolled status</li><li>Date</li><li>Start time<ul><li>Start source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-out</p><p><em>Note: Must be enabled in Administrative Settings \"GPS Valid\"</em></p><ul><li>End time<ul><li>End source when using Geofencing (uses <a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a>):</li></ul></li></ul><p><strong>[globeb]</strong> = Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking-out</p><p><em>Note: Must be enabled in Administrative Settings \"GPS Valid\"</em></p><ul><li>Employee PIN (Manager who created record)<ul><li>Employee (Manager who created record)</li><li>Employee title (Manager who created record)</li><li>Service delivery time (hours)</li><li>Billing units</li></ul></li></ul><h3> Administrative Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "individualsummarysettings.jpg",
+   "alt": "individualsummarysettings",
+   "width": 279,
+   "height": 655,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to rename fields</li><li>Uncheck the show check box to remove a field</li></ul><h4>Create and Save Custom Version of Report</h4><ul><li>Access Administrative settings</li><li>Select <strong>[plus3]</strong> to create and save a new version of the report</li><li>Enter report link name and other settings</li><li>Link displays on Service Documentation page</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_customreport1.jpg",
+   "alt": "GSD_CustomReport1",
+   "width": 288,
+   "height": 313,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select link to view report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_indsumreport1.jpg",
+   "alt": "GSD_IndSumReport1",
+   "width": 762,
+   "height": 357,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h3>Running the Report</h3><p>1. Enter date range and select filters</p><ul><li>Sort by:<ul><li>Client</li><li>Location</li></ul></li><li>Filter by:</li></ul><p><strong>Select Clients:</strong></p><ul><li>Include or exclude clients<ul><li>Single click to include clients</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectclient.png",
+   "alt": "selectclient",
+   "width": 117,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeclient.png",
+   "alt": "excludeclient",
+   "width": 117,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none selected</li></ul><p><strong>Select Locations:  </strong></p><ul><li>Include or exclude locations<ul><li>Single click to include locations</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includelocation.png",
+   "alt": "includelocation",
+   "width": 178,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude locations</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludelocation.png",
+   "alt": "excludelocation",
+   "width": 180,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected</li></ul><p><strong>Select Services: </strong></p><ul><li>Include or exclude services<ul><li>Single click to include services</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeservice.png",
+   "alt": "includeservice",
+   "width": 89,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude services</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeservice.png",
+   "alt": "excludeservice",
+   "width": 84,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all services if none selected</li></ul><p><strong>Select Created By: (User who created the record)</strong></p><ul><li>Include or exclude created by<ul><li>Single click to include created by</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includecreatedby.png",
+   "alt": "includecreatedby",
+   "width": 79,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude created by</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludecreatedby.png",
+   "alt": "excludecreatedby",
+   "width": 78,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all created by if none selected</li></ul><p><em>Note: Only displays if \"Employee\" is checked to display in Admin settings </em></p>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_idrfilter.jpg",
+   "alt": "GSD_IDRFilter",
+   "width": 900,
+   "height": 213,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select Go</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_indsumreport.jpg",
+   "alt": "GSD_IndSumReport",
+   "width": 777,
+   "height": 534,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[SDIcon]</strong> to view and edit service entry</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_entry.jpg",
+   "alt": "GSD_Entry",
+   "width": 338,
+   "height": 233,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[globe]</strong>, <strong>[globeo]</strong>, <strong>[glober]</strong> to view additional map information on GPS for the timecard record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gpsmapex.png",
+   "alt": "gpsmapex",
+   "width": 251,
+   "height": 245,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Radius from corresponding Physical Location<ul><li>Address from corresponding Physical Location<ul><li>Radius and Address will not display for <strong>[glober]</strong> records, because the GPS captured is invalid (does not match any Physical Locations)</li></ul></li></ul></li></ul>"
+  }
+ ]
+}

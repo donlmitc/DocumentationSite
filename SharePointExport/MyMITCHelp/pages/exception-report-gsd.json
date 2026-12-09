@@ -1,0 +1,151 @@
+{
+ "slug": "exception-report-gsd",
+ "title": "Exception Report",
+ "source": "exception-report-gsd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view timecard records with missing Group Service Documentation (ISD) activity responses</li><li>Includes:<ul><li>Date</li><li>Job PIN</li><li>Clock-out time</li><li>Missing Activity Service Documentation</li></ul></li><li>Excludes timecards creates created in MITC RS2 &gt; Timekeeping &gt; Group Billing &gt; Transactions &gt; Recaptured Units and Hours procedures; timecards with tk_batch='REC'</li><li>Excludes activities with a past end date in Group Billing Activities/Edit Authorized Services</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "groupbillingactivities.jpg",
+   "alt": "groupbillingactivities",
+   "width": 672,
+   "height": 541,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "editauthorizedservenddateex.jpg",
+   "alt": "editauthorizedservenddateex",
+   "width": 691,
+   "height": 466,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Running the Report</h3><p>1. Enter date range and select filters</p><ul><li><strong>Select Clients</strong><ul><li>Include or exclude clients<ul><li>Single click to include clients</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all clients if none selected</li><li><strong>Select Locations</strong><ul><li>Include or exclude locations<ul><li>Single click to include locations</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob2.jpg",
+   "alt": "Includejob2",
+   "width": 154,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude locations</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob2.jpg",
+   "alt": "ExcludeJob2",
+   "width": 149,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected</li><li><strong>Select Department </strong><ul><li>Include or exclude departments<ul><li>Single click to include departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all departments if none selected</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdexceptionreportfilter.jpg",
+   "alt": "gsdexceptionreportfilter",
+   "width": 727,
+   "height": 213,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Select Go</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_exceptionreport.jpg",
+   "alt": "GSD_ExceptionReport",
+   "width": 759,
+   "height": 201,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[SDIcon]</strong>to view and edit Service Documentation record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_exceptionresponses.jpg",
+   "alt": "GSD_ExceptionResponses",
+   "width": 436,
+   "height": 708,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select the <strong>[bluepencil]</strong> to edit the documentation responses needed</li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "pto_companies_admin_setting",
+ "title": "PTO",
+ "source": "pto_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_9afab436.jpg",
+   "alt": "PTO Companies Admin",
+   "width": 465,
+   "height": 174,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Show accruals: </strong>See <a href=\"{{PAGEBASE}}/mybenefits.aspx\">myBenefits</a></li><li><strong>Show Calendar:</strong> If checked, employees can view calendar</li><li><strong>Employee can request PTO:</strong> If checked, employees can submit PTO requests</li><li><strong>PTO request Daily Standard Hours multiplier: </strong>Enter multiplier to determine default hours for PTO requests using employee's daily standard hours<ul><li>Example:<ul><li>Daily Standard Hours = 8</li><li>Daily Standard Hours Multiplier = 1</li><li>Default hours for PTO requests = 8 * 1= 8</li></ul></li></ul></li><li><strong>Can enter Job on PTO request: </strong>If checked, employees have option to select a job on PTO requests<ul><li>If disabled, request defaults to employee's home job</li></ul></li><li><strong>Can enter Work Code on PTO request:</strong> If checked, employees have option to enter a work code on PTO requests</li><li><strong>Can enter Time on PTO Requests: </strong>If checked, employees have option to enter start and end times on PTO requests</li><li><strong>Requested Hours Hold Days:</strong> See <a href=\"{{PAGEBASE}}/mybenefits.aspx\">myBenefits</a></li></ul>"
+  }
+ ]
+}

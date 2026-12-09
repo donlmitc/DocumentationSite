@@ -1,0 +1,19 @@
+{
+ "slug": "service-documentation-reports2",
+ "title": "Service Documentation Reports",
+ "source": "service-documentation-reports2.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gsdservdocreports.png",
+   "alt": "gsdservdocreports",
+   "width": 701,
+   "height": 404,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/exception-report-gsd.aspx\">Exception Report</a></li><li><a href=\"{{PAGEBASE}}/my-records.aspx\">My Records</a></li><li><a href=\"{{PAGEBASE}}/individual-summary-report-gsd.aspx\">Individual Summary Report </a></li><li><a href=\"{{PAGEBASE}}/documentation-record-summary-gsd.aspx\">Documentation Record - Individual Summary</a></li><li><a href=\"{{PAGEBASE}}/documentation-record-detail-gsd.aspx\">Documentation Record - Individual Detail </a></li><li><a href=\"{{PAGEBASE}}/service-documentation-timecards.aspx\">Service Documentation Timecards </a></li><li><a href=\"{{PAGEBASE}}/service-report-by-location-gsd.aspx\">Service Report by Location</a></li><li><a href=\"{{PAGEBASE}}/serivce-report-by-client.aspx\">Service Report by Client </a></li><li><a href=\"{{PAGEBASE}}/service-review-report.aspx\">Service Review Report</a></li><li><a href=\"{{PAGEBASE}}/activity-response-statistics-gsd.aspx\">Activity Response Statistics Report</a></li><li><a href=\"{{PAGEBASE}}/activity-average-and-responses-client.aspx\">Activity Average Response Trend Report by Client </a></li><li><a href=\"{{PAGEBASE}}/activity-average-and-response-location-gsd.aspx\">Activity Average Response Trend Report by Location </a></li></ul>"
+  }
+ ]
+}

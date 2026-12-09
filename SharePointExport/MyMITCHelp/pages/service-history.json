@@ -1,0 +1,67 @@
+{
+ "slug": "service-history",
+ "title": "Service History",
+ "source": "service-history.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Service History</h3><ul><li>Use to track service history for all equipment</li><li>Includes:<ul><li>Service Date</li><li>Description</li><li>Hours</li><li>Mileage</li><li>Cost</li><li>Note</li></ul></li><li>Option to export report to Excel</li></ul><h4>Running the Report</h4><p>1. Enter date, select sort order and apply filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "repairhistoryfilter.jpg",
+   "alt": "RepairHistoryFilter",
+   "width": 439,
+   "height": 248,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>•Enter dates</h4><h4>oUse &lt;&gt; to move forward and backwards by entered time period</h4><h4>•Select sort order</h4><h4>oEquipment ID</h4><h4>oJob</h4><h4>oDate (ascending order)</h4><h4>oDate (descending order)</h4><h4>oUnapproved</h4><h4>•Select Jobs</h4><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "servicehistoryreport.jpg",
+   "alt": "ServiceHistoryReport",
+   "width": 485,
+   "height": 96,
+   "caption": ""
+  }
+ ]
+}

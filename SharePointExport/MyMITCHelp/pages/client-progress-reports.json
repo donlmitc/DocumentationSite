@@ -1,0 +1,19 @@
+{
+ "slug": "client-progress-reports",
+ "title": "Client Progress Reports",
+ "source": "client-progress-reports.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_6f77cc2b.png",
+   "alt": "client prog reports menu",
+   "width": 733,
+   "height": 193,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/activity-response-statistics-isd.aspx\">Activity Response Statistics</a></li><li><a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/ProgressNotes/reports.html\">Progress Reports </a></li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "slug": "overtime-report",
+ "title": "Overtime Report",
+ "source": "overtime-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to determine which employees are in Overtime and provide a 15 minute Override if necessary to allow employees to clock-in if a <a href=\"{{PAGEBASE}}/web_clock_restrictions.aspx\">Overtime Web Clock Restriction</a> is preventing them from clocking into a necessary shift</li><li>Same report as <a href=\"{{PAGEBASE}}/managers.aspx\">Overtime Manager Dashboard Notification</a></li><li>Hours Worked are continuously being calculated (every 15 mins) for each employee considering their current clock-in</li></ul><h3>Set Up</h3><ul><li>Use with \"Clock-In Alerts and Restrictions\" Setting in Payroll Preparation &gt;  <a href=\"https://mitcsoftware.com/documentation/PayrollPreparation/control_file.htm\">Control File &gt; </a> Timekeeping or  <a href=\"https://mitcsoftware.com/documentation/BillingPreparation/control_file.htm\">Billing Preparation Control File</a> and Overtime Restrictions set up in <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/control-file.htm\">Time and Attendance Control File</a> &gt;  Overtime Restrictions</li><li>Hours rounding calculation are determined by the <a href=\"https://mitcsoftware.com/documentation/PayrollPreparation/payroll_rounding.htm\">Payroll Rounding</a> method selected in MITC RS2 &gt; Timekeeping &gt; Payroll Preparation &gt; Files &gt; Control File &gt; T&amp;A Import (tab) to ensure consistency between overtime restriction and future timecards that will be created</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "t-aimporttab.jpg",
+   "alt": "t&aimporttab",
+   "width": 680,
+   "height": 472,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Payroll Rounding Methods supported: 1, 2, 3, 4 , 6, 10, 11, 13, 15, 16, 17, 19, 21<ul><li>If other Payroll Rounding Method is set then no rounding is applied to Overtime hours accumulation</li><li>Disregard seconds for Rounding settings also supported</li></ul></li></ul><h3> </h3><h3>Included</h3><p><strong>Includes (Same Overtime Threshold for all employees)</strong></p><ul><li>Employee Name</li><li>Employee Code</li><li>Home Job</li><li>Home Department</li><li>Hours Worked (the week)</li><li>15 Minute Override Option</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereport1.png",
+   "alt": "overtimereport1",
+   "width": 523,
+   "height": 638,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If employees have worked over the Overtime Threshold hours set in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  Overtime, Schedule, and Authorization Restrictions then the \"Override\" option displays indicating they cannot clock-in due to the overtime restriction</li></ul><p><strong>Includes (Personal Overtime Maximum unique for each employee) </strong></p><ul><li>Employee Name</li><li>Employee Code</li><li>Home Job</li><li>Home Department</li><li>Hours Worked (the week)</li><li>OT Personal Maximum</li><li>OT Personal Max Expires (Expiration date)</li><li>15 Minute Override Option</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereport2.png",
+   "alt": "overtimereport2",
+   "width": 676,
+   "height": 652,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If employees have worked over the Overtime Threshold hours set in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Employee Pins &gt;  Hours Worked &gt;  Personal OT Maximum then the \"Override\" option displays indicating they cannot clock-in due to the overtime restriction</li></ul><h3> </h3><p><strong>If Hours Worked are not as expected </strong></p><ul><li>Check employee's timesheet by selecting the employee's Hours Worked. User is redirect to employee's timesheet.<ul><li>View if there are missing records indicated by a <strong>[Warning]</strong> for the day<ul><li>Missing records can cause employee's appearing short of hours worked, because a clock-in/out is missing</li></ul></li><li>View if an attendance request recently has been entered &gt; approved with a yellow <strong>[yellowh]</strong></li></ul></li><li>If multiple employees records hours are not as expected check the Attendance Log by Employee and/or the Daily Report to search for missing records indicated with a red box</li><li>Determine if unapproved attendance requests are being calculated towards employee hours worked. Unapproved attendance requests account towards hours worked if \"Include Unapproved Attendance Edit Requests in Hours Worked\" is checked in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  Overtime, Schedule, and Authorization Restrictions</li><li>Check if the myMITC Updater is currently running</li></ul><h3>Running the Report</h3><ol><li>Select report filters (optional)</li></ol><h3><strong>[overtimereportfilter]</strong></h3><ul><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Home Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Over Only</strong>: select only to view employees who currently over the overtime threshold<ul><li>Depending on <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/control-file.htm\">Time and Attendance Control File</a> Overtime Restriction &gt; Options settings the overtime threshold will be a general threshold for all employees or a personal maximum threshold (unique to each employee) in employee's Employee PIN &gt;  Hours Worked</li></ul><ol><li>Select sort</li></ol></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportsort.png",
+   "alt": "overtimereportsort",
+   "width": 212,
+   "height": 152,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 173,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Report displays (what is included depends on Overtime Restriction settings: General Overtime Threshold or Personal Maximum)<ol><li>Examples above</li><li>Select or enter different employee links to view additional or edit employee information</li></ol></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportonerecord.png",
+   "alt": "Overtime Personal Maximum Example",
+   "width": 670,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Overtime Personal Maximum Example</p><ol><li>Select employee's name to view Employee Information and <strong>[redxclose]</strong> to close</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportemployeeinfo.png",
+   "alt": "overtimereportemployeeinfo",
+   "width": 457,
+   "height": 229,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select employee's Home Job to view Job Information and <strong>[redxclose]</strong> to close</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportjob.png",
+   "alt": "overtimereportjob",
+   "width": 443,
+   "height": 293,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select employee's Hours Worked to view employee's mytimesheet <strong>[redxclose]</strong> to close</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereporttimesheet.png",
+   "alt": "overtimereporttimesheet",
+   "width": 1000,
+   "height": 192,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Edit OT Personal Maximum (if included in the report)</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportpersmax.png",
+   "alt": "overtimereportpersmax",
+   "width": 61,
+   "height": 40,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Edit OT Personal Max Expires (if included in the report)</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportexpire.png",
+   "alt": "overtimereportexpire",
+   "width": 115,
+   "height": 42,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Override to allow employee to clock-in if being restricted due to an Overtime Web Clock Restriction</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportoverride.png",
+   "alt": "overtimereportoverride",
+   "width": 82,
+   "height": 27,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Cancel Override to cancel the 15 min Override</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereportcanceloverride.png",
+   "alt": "overtimereportcanceloverride",
+   "width": 129,
+   "height": 28,
+   "caption": ""
+  }
+ ]
+}

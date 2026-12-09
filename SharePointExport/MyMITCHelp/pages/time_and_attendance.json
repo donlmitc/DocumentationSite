@@ -1,0 +1,19 @@
+{
+ "slug": "time_and_attendance",
+ "title": "Time and Attendance",
+ "source": "time_and_attendance.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "timeandattendance.jpg",
+   "alt": "timeandattendance",
+   "width": 750,
+   "height": 459,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Source ID Recorded on Reports </strong></p><ul><li>Accepted Source ID from Phone: Displays phone number</li><li>Blocked Source ID from Phone: Displays (999)999-9999 or (000)000-0000 depending on how phone company displays blocked caller-id</li><li>Web edit: Displays (888)888-8888</li><li>Web Clock Displays ::1 or IP Address</li><li>Records created through FVV: (Fvv)-Fvv-Fvv</li><li>Additional Source ID information when using Geofencing:</li></ul><p><strong>[globeb]</strong>= Location services are disabled or declined</p><p><strong>[glober]</strong>=  GPS coordinates are not assigned to any locations</p><p><strong>[globeo]</strong>= GPS coordinates are assigned to a Job other than the job the employee selected</p><p><strong>[globe]</strong>= GPS coordinates captured are assigned to the Job selected when clocking</p><ul><li><a href=\"{{PAGEBASE}}/attendance-log-by-job.aspx\">Attendance Log by Job</a></li><li><a href=\"{{PAGEBASE}}/attendance-log-by-employee.aspx\">Attendance Log by Employee</a></li><li><a href=\"{{PAGEBASE}}/attendance-overlap-report.aspx\">Attendance Overlap Report</a></li><li><a href=\"{{PAGEBASE}}/weekly-attendance.aspx\">Weekly Attendance</a></li><li><a href=\"{{PAGEBASE}}/attendance-and-schedule-managementform.aspx\">Attendance and Schedule Management Form</a></li><li><a href=\"{{PAGEBASE}}/attendance-map.aspx\">Attendance Map</a></li><li><a href=\"{{PAGEBASE}}/mycheckin-report.aspx\">myCheckIn Report</a></li><li><a href=\"{{PAGEBASE}}/mycheckin-schedule.aspx\">myCheckIn Schedule </a></li><li><a href=\"{{PAGEBASE}}/attendance-request-report.aspx\">Attendance Request Report </a></li><li><a href=\"{{PAGEBASE}}/attendance-edits-top-users.aspx\">Attendance Edits Top Users </a></li><li><a href=\"{{PAGEBASE}}/attendance-report.aspx\">Attendance Report by Job</a></li><li><a href=\"{{PAGEBASE}}/attendance-report-by-employee.aspx\">Attendance Report by Employee</a></li><li><a href=\"{{PAGEBASE}}/budget-summary-report.aspx\">Budget Summary Report </a></li><li><a href=\"{{PAGEBASE}}/budget-summary-report-by-day.aspx\">Budget Summary Report by Day</a></li><li><a href=\"{{PAGEBASE}}/overtime-report.aspx\">Overtime Report</a></li><li><a href=\"{{PAGEBASE}}/overtime-early-warning-report.aspx\">Overtime Early Warning Report </a></li></ul>"
+  }
+ ]
+}

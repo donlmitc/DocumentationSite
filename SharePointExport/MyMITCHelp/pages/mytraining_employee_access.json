@@ -1,0 +1,155 @@
+{
+ "slug": "mytraining_employee_access",
+ "title": "Employee Access",
+ "source": "mytraining_employee_access.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Employees access training information through My Training</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_96a71a9b.png",
+   "alt": "MyTraining Employee Acess TCEMP",
+   "width": 600,
+   "height": 431,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists completed trainings<ul><li>Green = Training requirements fulfilled</li><li>Orange = Training will expire soon (Use setting in <a href=\"{{PAGEBASE}}/administrative_settings.aspx\">Companies Admin</a>)</li><li>Red = Training is close to expiring or is already expired (Use setting in <a href=\"{{PAGEBASE}}/administrative_settings.aspx\">Companies Admin</a>)</li></ul></li><li>Hover mouse over note to view Manager Comment<ul><li>Note only displays for passed trainings</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_note.jpg",
+   "alt": "TCE_Note",
+   "width": 79,
+   "height": 65,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "pendingenrolled.jpg",
+   "alt": "pendingenrolled",
+   "width": 84,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>displays for pending enrollment approvals</p><ul><li></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "enrollnow1.jpg",
+   "alt": "EnrollNow1",
+   "width": 104,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>appears under expiring training if class is available</p>"
+  },
+  {
+   "type": "image",
+   "file": "enrollnow.jpg",
+   "alt": "enrollnow",
+   "width": 256,
+   "height": 140,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select class date <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "enroll3.jpg",
+   "alt": "enroll3",
+   "width": 280,
+   "height": 297,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Enroll\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "enroll4.jpg",
+   "alt": "enroll4",
+   "width": 301,
+   "height": 162,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[delete2]</strong> to cancel enrollment request</li><li>Lists Enrolled Classes</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_d6e02062.png",
+   "alt": "MyTraining Employee Acess Emp Training",
+   "width": 820,
+   "height": 438,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enrolled and approved classes are green<ul><li>Classes pending approval are orange</li></ul></li><li>Select Training Calendar to view and enroll in available classes</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_23afe78c.png",
+   "alt": "MyTraining employee Access emp cal2png",
+   "width": 893,
+   "height": 565,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Classes only display on or after Publication Date</li><li>Color coding<ul><li>Red = class not available for enrollment-either full or already occurred</li><li>Green = class available for enrollment</li><li>Orange = class past the available enrollment date, but space is still available<ul><li>Not applicable for enrollment from the calendar, but employee can contact a manager to see if they can manually override</li></ul></li></ul></li><li>Canceled classes do not display</li><li>Select class to get more information and/or enroll</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empenroll.jpg",
+   "alt": "EmpEnroll",
+   "width": 243,
+   "height": 225,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Enroll to enroll in class</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_359f506e.png",
+   "alt": "Emp Calander",
+   "width": 777,
+   "height": 517,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "empenrolled.jpg",
+   "alt": "EmpEnrolled",
+   "width": 318,
+   "height": 242,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Notifies employee if already registered for same training class on a different date</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empenroll1.jpg",
+   "alt": "EmpEnroll1",
+   "width": 448,
+   "height": 243,
+   "caption": ""
+  }
+ ]
+}

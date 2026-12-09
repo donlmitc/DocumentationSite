@@ -1,0 +1,19 @@
+{
+ "slug": "client_profiles_companies_admin_setting",
+ "title": "Client Profiles",
+ "source": "client_profiles_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "clientprofilescompadmin.jpg",
+   "alt": "clientprofilescompadmin",
+   "width": 467,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Display Client Profiles:</strong> If checked, enables Client Profiles<ul><li>Client Profiles must be installed separately before it can be enabled</li></ul></li></ul>"
+  }
+ ]
+}

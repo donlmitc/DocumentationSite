@@ -1,0 +1,323 @@
+{
+ "slug": "timesheet",
+ "title": "Timesheet",
+ "source": "timesheet.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "myts.jpg",
+   "alt": "myTS",
+   "width": 738,
+   "height": 826,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to review timesheet and/or submit attendance requests</li><li>Includes:<ul><li>Number of hours clocked-in for each day:<ul><li>If displaying attendance records, each is rounded to the nearest minute and then summarized</li><li>If displaying timecards, payroll hours of the timecard is displayed</li></ul></li><li>Service Documentation (S)<ul><li>If S is yellow, then documentation responses are editable (still within editing period for the pay cycle and timecards have not been created)</li><li>If S is black, then documentation responses are no longer editable (timecards have been created)</li></ul></li><li>Total Hours (Weekly total): Sums each days hours and minutes</li><li>Job Totals (If multiple Job PINs used): Uses start and stop times of attendance records or timecards</li><li>Activity Totals (If Activity Codes used): Uses start and stop times of attendance records or timecards</li><li>Pay Period Total Hours: Sums each days hours and minutes including PTO hours</li><li>Pay Period Job Totals (if multiple Job PINs used):  Uses start and stop times of attendance records or timecards (excludes PTO Hours)</li><li>Pay Period Activity Totals (if multiple Activity Codes used): Uses start and stop times of attendance records or timecards (excludes PTO Hours)</li><li>Number of pending tasks</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_task.jpg",
+   "alt": "MyTS_Task",
+   "width": 53,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select icon to view and mark tasks completed</li><li>Displays current pay cycle by default<ul><li>Use &lt; &gt; to move to next or previous pay cycle</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_date.jpg",
+   "alt": "MyTS_Date",
+   "width": 189,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Timesheet  color coded<ul><li>Green = Satisfactory record</li><li>Yellow = Pending request waiting for approval</li><li>Red = Record has a problem<ul><li>Example: Missing clock-in/out</li></ul></li><li>Purple = Current shift OR overnight shift</li><li>Blue = Approved calendar request<ul><li>Example: PTO request</li><li>Displays: Pay Type, number of hours</li></ul></li></ul></li><li>Overnight shifts split at midnight<ul><li>&lt; indicates shift carried over from previous day</li><li>&gt; indicates shift carries over to next day</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_overnightshift.jpg",
+   "alt": "MyTS_OvernightShift",
+   "width": 513,
+   "height": 80,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Companies Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "compadminattendance.jpg",
+   "alt": "compadminattendance",
+   "width": 472,
+   "height": 481,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employee Edit: </strong> If checked, employees able to submit attendance requests<ul><li>If not checked, employees unable to submit attendance requests<ul><li>Managers may submit attendance requests for their employees</li></ul></li></ul></li><li><strong>Show time cards on timesheet after calls are imported:</strong> If checked, myTimesheet displays timecards on employee's timesheet after the Time and Attendance Import is run</li><li><strong>Do not show call records on timesheet: </strong>If checked, allows users to submit attendance requests in the future</li><li><strong>Show Rounded Attendance Records: </strong>If checked, an additional \"Show Rounded Attendance Records\" button will appear on employees' timesheets to view rounded time</li><li><strong>Employee Job Validation Required to Clock in/out:</strong> If checked, employee must have Employee / Job Validations to enter attendance requests, Enter Time on Timesheet in/out, and Enter Time on Timesheet Hours</li><li><strong>Activity Tracking: </strong>If checked, enables option to select activity code and must be turned on to use FVV</li><li><strong>Employee attendance record approval: </strong>If checked, employees can approve their attendance through their myTimesheet (<a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/employee-attendance-check.html\">Employee Attendance Check</a> documentation)<ul><li>Managers receive Manager Dashboard notifications pertaining to employees that have not approved their attendance records</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "estimtatedpaycompadmin.png",
+   "alt": "estimtatedpaycompadmin",
+   "width": 467,
+   "height": 132,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Estimated Pay on myTimesheet: </strong>If checked, enables estimated pay on myTimesheet for hourly employees</li><li><strong>myTimesheet Estimated Pay Text: </strong>Enter customizable description to display with myTimesheet estimated pay</li><li><strong>Estimated Pay Short Format:</strong> If checked, enables short format of estimated pay in $NNNN format, instead of $NNNN.NN format<ul><li>Must be used with Estimated Pay on myTimesheet, Web Clock, or Open Shifts</li></ul></li></ul><p><u>Estimated Pay Calculations Uses Adaptive Rounding:</u></p><ul><li>If estimated pay is between $10.01 and $99.99, then estimated pay rounds down to the nearest whole dollar<ul><li>Example: If pay totals to $83.88, then estimated pay round down to $83.00<ul><li>If estimated pay is between $100.00 and $1000.00, then estimated pay rounds down to the nearest multiple of 10<ul><li>Example: If pay totals to $122.75, then estimated pay round down to $120.00</li></ul></li><li>If estimated pay is greater than $1000.00, then estimated pay rounds down to the nearest multiple of 100<ul><li>Example: If pay totals to $2192.52, then estimated pay round down to $2100.00</li></ul></li></ul></li></ul></li></ul><h2>Related Staff Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "staffadminuserinfo_zoom75.png",
+   "alt": "staffadminuserinfo",
+   "width": 421,
+   "height": 360,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If \"Disable Timesheet\" checked, access to timesheet disabled for user</li><li>If \"Disable Edit\" checked, user cannot submit attendance requests</li><li>If \"No Approval for attendance requests\" checked, enables employee's attendance requests to be automatically approved</li><li>Enter time on Timesheet: If checked, enables employee to manually enter time on time sheet<ul><li>If \"in/out\" selected enables employee to manually enter attendance records on myTimesheet</li><li>If \"Hours\" selected enables employee to manually enter timecard records on myTimesheet<ul><li>Timecards entered will be labeled with an \"EE\" tooltip</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "eetooltip.jpg",
+   "alt": "EEtooltip",
+   "width": 261,
+   "height": 163,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "webtimesheet.jpg",
+   "alt": "WebTimesheet",
+   "width": 631,
+   "height": 344,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Related FVV Fob Admin Settings</h2><ul><li>Use to set up \\ enter Fob information into myMITC to be used when entering <a href=\"{{PAGEBASE}}/timesheet.aspx\">attendance requests</a><ul><li>Fobs are used when entering attendance requests when internet service is not available and/or the user cannot be at the Job/Client location to clock-in/out</li></ul></li><li>Companies Admin &gt;  Attendance Records &gt;  \"Activity Tracking\" setting must be set to Yes to use FVV</li><li>Must have EVVFVV.dll file installed to display</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "fvvfobadmin1.png",
+   "alt": "fvvfobadmin1",
+   "width": 748,
+   "height": 286,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Includes: </strong></p><ul><li>Active setting &gt; indicator</li><li>Fob Serial Number</li><li>Job/Client Code and description</li><li>First Use Date and Time</li><li>Last Use Date and Time</li></ul><p>For more information on set up see <a href=\"{{PAGEBASE}}/administrative_settings.aspx\">FVV Fob Admin</a> documentation</p><h2>View Clock-in/out Details</h2>"
+  },
+  {
+   "type": "image",
+   "file": "myts_week.jpg",
+   "alt": "MyTS_Week",
+   "width": 713,
+   "height": 86,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select hours to view detailed information about shift<ul><li>Includes:<ul><li>Job PIN</li><li>Job Description</li><li>Activity Code</li><li>Clock-in time</li><li>Clock-out time</li><li>Total hours: Each attendance record is rounded to the nearest minute and then summarizes total hours and minutes</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_time.jpg",
+   "alt": "MyTS_Time",
+   "width": 278,
+   "height": 195,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Time to make changes</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_time1.jpg",
+   "alt": "MyTS_Time1",
+   "width": 89,
+   "height": 39,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"H\" to view request change history for selected clock-in/out</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_h.jpg",
+   "alt": "MyTS_H",
+   "width": 436,
+   "height": 87,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"View Request History\" to view Request History report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "myts_reqreport.jpg",
+   "alt": "MyTS_ReqReport",
+   "width": 713,
+   "height": 119,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"Add Attendance Record\" to add a new record</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mytc_req.jpg",
+   "alt": "MyTC_Req",
+   "width": 376,
+   "height": 428,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Submit an Attendance Request/ FVV Record</h2><h3>Administrative Settings Setting Icon Displays on Edit Record • Note Required: If checked, employees required to enter a note when submitting attendance requests o If \"Use preconfigured list for Notes\" is not checked, a text box with a red background displays ▪ Text box turns white once a note is entered o If \"Use preconfigured list for Notes\" is also checked the drop down menu note is required, but the additional user entered note text box is still optional ▪ For the additional user entered note text box note to be required \"Additional Note Required\" setting must also be checked o If  \"Use preconfigured list for Notes\" is also checked the drop down menu will  display \"Select Reason Code\" with a red background ▪ Background  turns white once a reason code is selected o If user selects submit without selecting a reason code or entering a note, \"A note is required\" displays and the user is unable to clock out. • Additional Note Required: If checked, employees are required to enter a note in the user entered note text box o Use with setting \"Use preconfigured list for Notes\" o If checked, additional note text box is red and turns white once note is entered o If user tries to submit without entering a note, \"The second note is required,\" and the user is unable to clock-out • Use preconfigured list for Notes: If checked, employees select a request reason from a drop down menu o Set up request reasons in MITC RS2 &gt;HR Manager\\Files\\Request Reasons o An additional box for user entered notes text box also displays underneath the drop down menu o If unchecked, only the user entered notes field text box displays • Activity Required: If Activity selection is prompted, it requires activity code to be selected before submitting the attendance request • No dropdown for Job PIN: If checked, users enter a Job PIN o If unchecked, users select a Job PIN from a drop down menu ▪ Note: If Employee\\Jobs Validation is set up in MITC RS2 &gt; Timekeeping\\ Time and Attendance\\ Files, only applicable Job PINs display or myMITC RS2 &gt; Manager Dashboard\\ Employees\\ Edit Employee Job Validation Employee Job Validations in MITC RS2 Employee Job Validations in myMITC • Capture GPS Location: when checked employee will be prompted to allow GPS location to be captured when submitting an attendance request o \"Capture Location\" must be set to checked in myMITC mobile &gt;  Manager Dashboard &gt;  Admin &gt;  Companies Admin &gt; Attendance Records for setting option to display • GPS Location Required: when checked employee must allow GPS location to be captured to be able to submit and attendance request o \"Capture Location\" must be set to checked in myMITC mobile &gt;  Manager Dashboard &gt;  Admin &gt;  Companies Admin &gt; Attendance Records for setting option to display o If using FVV to enter an attendance request the GPS Location is not required Add \\ Change an Attendance Record 1. Select hours on Timesheet 2. Select \"Add an Attendance Record\" to add a new record • Select clock-in/out time to request a change to record 3. Enter or change clock-in/out details • Note: If an attendance request is rejected or deleted, the same date and time combination cannot be submitted • Note: If an attendance request is submitted to edit a attendance record that already existed and is not approved before timecards are created then a notification will occur when the manager \\ admin goes to approve the request notifying them that the original call record was imported into a timecard. Example • Type: Select In or Out • Time: Enter Time o Select \"PM\" if appropriate • Job PIN: Select Job PIN • FVV: Enter FVV number (if needed) o Only applicable for jobs with an active Fob (see FVV Fob Admin for details) o Companies Admin &gt;  Attendance Records &gt;  \"Activity Tracking\" setting must be set to Yes to use FVV o If the FVV number is invalid the highlight will change from yellow (validating the number) to red o Time is not required \\ removed from the attendance request once the FVV number is entered o The FVV number must be for the selected job and the day and time the edit is for o The attendance request must be entered within 3 days from when the FVV number was current o Requests made with a FVV number override requirements for GPS capture and note required o Requests made with a FVV number do not require manager approval ▪ Record is made directly into an attendance record • Activity: Select Activity code • Note: Select note if drop down o Enter note if text box 4. Displays full clock-in/out record 5. If requesting clock-out, select \"S\" to enter Service Documentation  responses</h3><h3> </h3><h2>Approve Attendance Records</h2><ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "approveattendancerecordsbutton.png",
+   "alt": "approveattendancerecordsbutton",
+   "width": 196,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to for employees to approve their own attendance records (<a href=\"https://mitcsoftware.com/documentation/MISC/AttendanceCheck/employee-attendance-check.html\">Employee Attendance Check</a> documentation)</p><ul><li>Must have Employee attendance record approval checked in Attendance Records <a href=\"{{PAGEBASE}}/timesheet.aspx\">Companies Admin settings</a></li><li>Displays:<ul><li>Approve column with check box for each corresponding attendance record pair (an In and corresponding Out record)<ul><li>If the record pair has been marked approved and timecards have been created then the check box with check mark will become \"True\"</li></ul></li><li>The date of the attendance record pair</li><li>The Job PIN of the attendance record pair</li><li>The Activity Code of the attendance record pair</li><li>The In record highlighted in green</li><li>The Out record highlighted in red</li><li>Total time of the attendance pair</li><li>The total time of all the attendance pairs for the pay period</li><li>Consumer Approved: Date and time record was approved by client through Consumer approval<ul><li>Use with consumer view\\  Consumer Attendance Record Approval</li></ul></li></ul></li><li>To mark a pair (an In and a corresponding Out) attendance record approved the user checks the check box under the Approve column<ul><li>Only attendance record pairs can be marked approved, an In and Out record must both exist</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "attendanceapprovalscreen.jpg",
+   "alt": "Example of Employee Attendance Approval Screen",
+   "width": 601,
+   "height": 381,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Example of Employee Attendance Approval Screen<br></p><ul><li>Example of records marked approved and timecards have been created</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "approvedattendancewithtc.jpg",
+   "alt": "Example of Employee Attendance Approval after Timecards have been created",
+   "width": 495,
+   "height": 703,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Example of Employee Attendance Approval after Timecards have been created</p><h2>Show Rounded Records on myTimesheet</h2><ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "showrounded.jpg",
+   "alt": "showrounded",
+   "width": 252,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view what timecard records will be once attendance records are imported</p><ul><li>Splits overnight clock-in/outs at midnight regardless of Create Timecard method used to create timcards during Time and Attendance Import</li><li>Will display rounded call records for two Payroll rounding methods only regarding or disregarding seconds depending on the settings in the Payroll Prep Control File</li><li>#1 No rounding</li><li>#3 7 \\ 8 Formula</li><li>#25 7 \\ 8 Rounding only for PY Hours</li><li>Must have Show Rounded Attendance Records checked in Attendance Records <a href=\"{{PAGEBASE}}/timesheet.aspx\">Companies Admin settings</a></li><li>After selecting the</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "showrounded.jpg",
+   "alt": "showrounded",
+   "width": 252,
+   "height": 29,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>button a Rounded Attendance Records Report appears</p><ul><li>The Rounded Attendance Records Report can only be seen on the employees' timesheets</li><li>Includes:<ul><li>Job PIN</li><li>Job Description</li><li>Clock-In Activity Code</li><li>Clock-In Activity Description</li><li>Clock-In Date</li><li>Rounded Clock-In</li><li>Clock-Out Date</li><li>Rounded Clock-Out</li><li>Rounded Time<ul><li>Total between Rounded Clock-In and Rounded Clock-Out</li></ul></li><li>Weekly Total<ul><li>Sum of Rounded Times per week</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "roundedrecords.jpg",
+   "alt": "roundedrecords",
+   "width": 791,
+   "height": 427,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Estimated Your Gross Pay to Date (Overtime and Differentials Not Included)</h2><ul><li>Use</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "estimatedpaytimesheetbutton.png",
+   "alt": "estimatedpaytimesheetbutton",
+   "width": 276,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to view estimated pay of worked attendance hours during the pay period</p><ul><li>Only available to hourly employees</li><li>Must have Estimated Pay on myTimesheet checked in Estimated Pay <a href=\"{{PAGEBASE}}/timesheet.aspx\">Companies Admin settings</a><ul><li>Also use with myTimesheet Estimated Pay Text <a href=\"{{PAGEBASE}}/timesheet.aspx\">Companies Admin setting</a> to enter customizable description to display with myTimesheet estimated pay</li></ul></li><li>Calculates Estimated Pay by employee's Usual Rate x attendance hours worked during the pay period, then adaptive rounding is applied</li></ul><p><u>Estimated Pay Calculations Uses Adaptive Rounding:</u></p><ul><li>If estimated pay is between $10.01 and $99.99, then estimated pay rounds down to the nearest whole dollar<ul><li>Example: If pay totals to $83.88, then estimated pay round down to $83.00<ul><li>If estimated pay is between $100.00 and $1000.00, then estimated pay rounds down to the nearest multiple of 10<ul><li>Example: If pay totals to $122.75, then estimated pay round down to $120.00</li></ul></li><li>If estimated pay is greater than $1000.00, then estimated pay rounds down to the nearest multiple of 100<ul><li>Example: If pay totals to $2192.52, then estimated pay round down to $2100.00</li></ul></li></ul></li></ul></li><li>After selecting the</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "estimatedpaytimesheetbutton.png",
+   "alt": "estimatedpaytimesheetbutton",
+   "width": 276,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>button Estimated Pay displays with Estimated Pay Text entered in corresponding companies admin setting</p>"
+  },
+  {
+   "type": "image",
+   "file": "mytimesheetestimatedpay.png",
+   "alt": "mytimesheetestimatedpay",
+   "width": 191,
+   "height": 146,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>myCheckIn Report on myTimesheet</h2><ul><li>If an employee is clocked into a job that has job check-in schedule the next five check-in times show directly above the timesheet</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mytimesheetiwthcheckin.jpg",
+   "alt": "mytimesheetiwthcheckin",
+   "width": 739,
+   "height": 452,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>When the Check in times drop down is click the check-in schedule in <a href=\"{{PAGEBASE}}/mycheckin.aspx\">myCheckIn</a> is accessible above the employee's timesheet</li><li>When the drop down is opened it displays the check-in schedule with the timesheet below</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkinshceduleontiemsheet.jpg",
+   "alt": "checkinshceduleontiemsheet",
+   "width": 712,
+   "height": 770,
+   "caption": ""
+  }
+ ]
+}

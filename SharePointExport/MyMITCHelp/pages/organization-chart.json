@@ -1,0 +1,79 @@
+{
+ "slug": "organization-chart",
+ "title": "Organization Chart",
+ "source": "organization-chart.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view hierarchy of users' access on myMITC</li><li>Uses Manager ID in Staff Admin to determine hierarchy</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartsa.jpg",
+   "alt": "OrgChartSA",
+   "width": 552,
+   "height": 204,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employees assigned Manager in MITC RS2 &gt;Employees are direct employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartempman.jpg",
+   "alt": "OrgChartEmpMan",
+   "width": 356,
+   "height": 130,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Verify employee's primary manager in Staff Admin\\Manager<ul><li>P = Primary Manager</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartsap.jpg",
+   "alt": "OrgChartSAP",
+   "width": 497,
+   "height": 81,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select a manager</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartman.jpg",
+   "alt": "OrgChartMan",
+   "width": 375,
+   "height": 69,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists employees under their primary manager</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartall.jpg",
+   "alt": "OrgChartAll",
+   "width": 861,
+   "height": 533,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Yellow = myMITC managers<ul><li>Select manager to view his / her direct employees</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "orgchartsr.jpg",
+   "alt": "OrgChartSR",
+   "width": 387,
+   "height": 571,
+   "caption": ""
+  }
+ ]
+}

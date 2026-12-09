@@ -1,0 +1,19 @@
+{
+ "slug": "manage-documentation-plans",
+ "title": "Manage Documentation Plans",
+ "source": "manage-documentation-plans.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_f3e57226.png",
+   "alt": "manage doc plans menu",
+   "width": 749,
+   "height": 115,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/edit-documentation-plan.aspx\">Edit Documentation Plan </a></li><li><a href=\"{{PAGEBASE}}/documentation-plans-report.aspx\">Documentation Plans Report</a></li></ul>"
+  }
+ ]
+}

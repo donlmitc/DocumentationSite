@@ -1,0 +1,55 @@
+{
+ "slug": "application_companies_admin_settings",
+ "title": "Application",
+ "source": "application_companies_admin_settings.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "compadminapplication_zoom100.png",
+   "alt": "myMITC/ Admin/ Companies Admin/ Application",
+   "width": 468,
+   "height": 341,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>myMITC/ Admin/ Companies Admin/ Application</p><ul><li><strong>Background Color: </strong>Select \"Background Color\" to change myMITC background color</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "backgroundcolor.png",
+   "alt": "backgroundcolor",
+   "width": 373,
+   "height": 365,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Enter HTML color code for desired color<ul><li>Color examples</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "colorcodeex.jpg",
+   "alt": "ColorCodeEx",
+   "width": 540,
+   "height": 266,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>oSelect</p>"
+  },
+  {
+   "type": "image",
+   "file": "saveword2.jpg",
+   "alt": "saveword2",
+   "width": 70,
+   "height": 27,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to save background color</p><ul><li><strong>Disable Phone List: I</strong>f checked, disables Phone List of all myMITC users</li><li><strong>Pay History: </strong>If checked, enables access to pay stubs on myMITC</li><li><strong>Use Version 2 Pay Stub Format:</strong> If checked, enables alternate version 2 of pay stubs on myMITC</li><li><strong>Show timecards on pay stub: </strong>If checked, timecards included on myPayStub</li><li><strong>\"Phone\" Source Field: </strong>Enter MITC RS2 &gt;Employees field name to use to populate \"Phone\" field</li><li><strong>\"Room\" Source Field: </strong>Enter MITC RS2 &gt;Employees field name to use to populate \"Room\" field</li><li><strong>\"Location\" Source Field: </strong>Enter MITC RS2 &gt;Employees field name to use to populate \"Location\" field</li><li><strong>Employees can see Employee Award Points: </strong>If checked, employees can view their Award Points</li><li><strong>Managers can see Employee Award Points: </strong>If checked, managers can view Employee Award Points for their assigned employees</li><li><strong>Disable Employee Alerts:</strong> See <a href=\"{{PAGEBASE}}/employee_alerts.aspx\">Employee Alerts</a> for more Information</li><li><strong>Allow Employees to Check-In: </strong>If checked, users can check in using web clock<ul><li>Must have <a href=\"https://mitcsoftware.com/documentation/myCheckIn/\">Check Calls</a> installed</li></ul></li><li><strong>Display Org Chart: </strong>If checked, the<a href=\"{{PAGEBASE}}/organization-chart.aspx\"> Organization Chart</a> is accessible under Admin</li></ul>"
+  }
+ ]
+}

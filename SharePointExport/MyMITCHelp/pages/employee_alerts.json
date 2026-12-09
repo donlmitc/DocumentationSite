@@ -1,0 +1,219 @@
+{
+ "slug": "employee_alerts",
+ "title": "Employee Alerts",
+ "source": "employee_alerts.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "empalertskills.jpg",
+   "alt": "EmpAlertSkills",
+   "width": 397,
+   "height": 165,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Alerts display on MyMITC once in a 24 hour period when employees select a main menu option</li><li>Alerts display as a pop-up window</li><li>New Skills and Licenses Report link on pop-up window; see <a href=\"{{PAGEBASE}}/employees.aspx\">Skills and Licenses</a></li><li>Employee Alerts:<ul><li>Birthday</li><li>Hire Date</li><li>Immigration Doc</li><li>Review date</li><li>Skill / License</li><li>Training History Expire date</li></ul></li><li>Alerts managers if employees have upcoming expiration dates<ul><li>Alerts:<ul><li>Immigration Doc</li><li>Review date</li><li>Skill/License</li></ul></li><li>Includes name of employees or number of employees with upcoming expiration dates if number of employees too large</li></ul></li><li>Use <strong>[CloseX]</strong>to close window</li><li>Use MITC RS2 &gt; Time and Attendance &gt; Files &gt; ControlFile &gt; Emp Alerts to set up employee alerts</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "controlpanel_empalerts.jpg",
+   "alt": "ControlPanel_EmpAlerts",
+   "width": 491,
+   "height": 323,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Alert turned on if number of days entered<ul><li>Check box turns alert on for Call Monitoring</li></ul></li><li>Use Control Panel\\Companies Admin\\Application\\Disable Employee Alerts to turn alerts off for myMITC only<ul><li>If checked alerts turned off</li><li>If unchecked alerts turned on</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "disableempalerts.jpg",
+   "alt": "DisableEmpAlerts",
+   "width": 466,
+   "height": 347,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Holiday Greeting</h2><ul><li>Displays once on each date entered in Time &amp; Attendance Control File\\Emp Alerts</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empholidaygreeting.jpg",
+   "alt": "EmpHolidayGreeting",
+   "width": 419,
+   "height": 95,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Birthday Alert</h2><ul><li>Alert displays once on employee's birthday</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "happybirthday.jpg",
+   "alt": "HappyBirthday",
+   "width": 226,
+   "height": 92,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Uses \"Birth Date\" in employee file</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_47b40f95.jpg",
+   "alt": "Birth Date",
+   "width": 481,
+   "height": 311,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Hire Date</h2><ul><li>Alert displays once on employee's hire date anniversary</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empalerthiredate.jpg",
+   "alt": "EmpAlertHireDate",
+   "width": 347,
+   "height": 163,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Calculates number of years since hire day (Current Year - Hire Date Year)</li><li>Uses \"Hire Date\" in employee file</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hiredate.jpg",
+   "alt": "HireDate",
+   "width": 481,
+   "height": 311,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Immigration Doc</h2><ul><li>Displays once per day starting on the number of days entered in MITC RS2 &gt; Time and Attendance &gt; Files &gt; ControlFile &gt; Emp Alerts until expiration date</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "immigrationalert.jpg",
+   "alt": "ImmigrationAlert",
+   "width": 397,
+   "height": 165,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Uses \"Doc Expires\" in employee file</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeealerts_employeesimm.jpg",
+   "alt": "EmployeeAlerts_EmployeesImm",
+   "width": 494,
+   "height": 321,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Review Date</h2><ul><li>Displays once per day starting the number of days entered in MITC RS2 &gt; Time and Attendance &gt; Files &gt; ControlFile &gt; Emp Alerts until rectified<ul><li>Example:<ul><li>Time and Attendance Control File setting: Review Date 10 days until rectified</li><li>Employee Review Date = 11\\10\\15</li><li>Alert will appear starting 11\\01\\15 until changed</li></ul></li></ul></li><li>Employee Alert</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empalertreview.jpg",
+   "alt": "EmpAlertReview",
+   "width": 459,
+   "height": 107,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Manager receives alert for all his / her employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "managerreview.jpg",
+   "alt": "ManagerReview",
+   "width": 459,
+   "height": 164,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Uses \"Review Date\" in employee file</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeealerts_employeesrev.jpg",
+   "alt": "EmployeeAlerts_EmployeesRev",
+   "width": 494,
+   "height": 321,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Skill/License</h2><h2>•Displays once per day starting on the number of days entered in MITC RS2 &gt; Timekeeping &gt; Time and Attendance &gt; Files &gt; ControlFile &gt; Emp Alerts until expiration date</h2><ul><li>Example:<ul><li>Time and Attendance Control File setting: Skill/License 10 days until rectified<ul><li>1Employee Review Date = 11\\10\\15</li><li>Alert will appear starting 11\\01\\15 until changed</li></ul></li></ul></li><li>Employee Alert</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empalertskills.jpg",
+   "alt": "EmpAlertSkills",
+   "width": 397,
+   "height": 165,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Manager receives alert for all his / her employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "managerskills.jpg",
+   "alt": "ManagerSkills",
+   "width": 459,
+   "height": 164,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Uses \"Skill/License Date\" in employee file</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeealerts_employeesskill.jpg",
+   "alt": "EmployeeAlerts_EmployeesSkill",
+   "width": 494,
+   "height": 321,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Training History Expire Date</h2><ul><li>Displays once per day starting on the number of days entered in MITC RS2 &gt; Time and Attendance &gt; Files &gt; ControlFile &gt; Emp Alerts until expiration date<ul><li>Example:<ul><li>Time and Attendance Control File setting: Training History 10 days until rectified</li><li>Employee Review Date = 11\\10 \\15</li><li>Alert will appear starting 11 &gt; 01 &gt; 15 until changed</li></ul></li></ul></li><li>Employee Alert:</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empalerttraining.jpg",
+   "alt": "EmpAlertTraining",
+   "width": 414,
+   "height": 116,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Uses Training History \"Date Expires\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empalerttrainingexpdate.jpg",
+   "alt": "EmpAlertTrainingExpDate",
+   "width": 624,
+   "height": 135,
+   "caption": ""
+  }
+ ]
+}

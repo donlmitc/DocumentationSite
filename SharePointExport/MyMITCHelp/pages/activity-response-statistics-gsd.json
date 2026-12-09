@@ -1,0 +1,103 @@
+{
+ "slug": "activity-response-statistics-gsd",
+ "title": "Activity Response Statistics Report",
+ "source": "activity-response-statistics-gsd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Used to count up the number of times each activity response was selected over a date range and presents the results as a percentage</li><li>Uses  attendance records and the activity documentation responses<ul><li>Used standard permissions (Activity Manager/Admin)</li><li>Report shows each documentation plan &gt;  authorization that overlaps with the date range entered</li></ul></li><li>Includes:<ul><li>Plan</li><li>Plan start date</li><li>Plan end date</li><li>Activity</li><li>Activity Code</li><li>Activity Start Date</li><li>Activity End Date</li><li>Total Responses</li><li>Note</li><li>Statistics<ul><li>Quantity with no list displays as “Quantity: NN”</li><li>Quantity with list will display the List Admin description</li><li>Hours and Minutes will display “NN Hours”</li><li>Yes and No will display “Yes”, “No”, or “N /A” (if unanswered)</li><li>Monthly Note will just display how many times the record occurred</li></ul></li></ul></li></ul><h2>Set Up</h2><ul><li>List Admin Exclude Value setting is used to exclude those responses from totals and statistics percentages</li></ul><p>Located: Manager Dashboard &gt; Admin &gt; List Admin</p>"
+  },
+  {
+   "type": "image",
+   "file": "activityresponsestatisticsreportexclude1.png",
+   "alt": "Activityresponsestatisticsreportexclude1",
+   "width": 756,
+   "height": 204,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Activity “Note” for each activity set up in RS2 &gt; Time and Attendance &gt; Activity Code.</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activityrs21_zoom68.png",
+   "alt": "ActivityRS21",
+   "width": 479,
+   "height": 406,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h2>Running the report</h2><p>1. Enter date range and select filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "activityresponsestatsdates2.png",
+   "alt": "Activityresponsestatsdates2",
+   "width": 732,
+   "height": 198,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select A Employee: </strong>Check Employee to view records for select Employee only<ul><li>Include Employee<ul><li>Single click to include Employee</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activityresponsestatemployee1.png",
+   "alt": "Activityresponsestatemployee1",
+   "width": 152,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays no reports if none selected</li><li><strong>Select Sales Type: </strong>Check Sales Types to view records for select Sales Types<ul><li>Include or exclude Sales Types<ul><li>Single click to include Sales Types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activitysalestype1.png",
+   "alt": "Activitysalestype1",
+   "width": 114,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Sales Types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "activityresponsesalestype2.png",
+   "alt": "Activityresponsesalestype2",
+   "width": 113,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Sales Types of selected Employee if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays Report</p>"
+  },
+  {
+   "type": "image",
+   "file": "activityresponsereportgsd1.png",
+   "alt": "Activityresponsereportgsd1",
+   "width": 714,
+   "height": 520,
+   "caption": ""
+  }
+ ]
+}

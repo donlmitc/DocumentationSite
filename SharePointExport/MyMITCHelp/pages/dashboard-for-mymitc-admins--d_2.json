@@ -1,0 +1,31 @@
+{
+ "slug": "dashboard-for-mymitc-admins--d_2",
+ "title": "Dashboard for myMITC Admins (GSD Documentaiton Users)",
+ "source": "dashboard-for-mymitc-admins-(d_2.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_44a3aa04.png",
+   "alt": "Group Dashboard",
+   "width": 776,
+   "height": 300,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>myMITC Documentation Admins will have access to the Dashboard</li><li><strong>Dashboard Tiles: </strong>Dashboard data will display in Text tile Form<ul><li>Will have 3 pieces of information: Title, Data Point, and Data Info</li><li>Data Point will display the percentage of the title</li><li>Data Info will display the info of the data</li></ul></li></ul><p><strong> (Example) </strong>51 EVV Timecards not yet exported out of 77 from 2/5/2025 to3/7/2025</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_0a9d419f.png",
+   "alt": "Text tiles 2",
+   "width": 449,
+   "height": 111,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Dashboard</h3><h2>Records with Incomplete Group Documentation • Displays the percentage of attendance records with Incomplete Group Documentation o Only used Timecards o Only looks at jobs with activity documentation required checked For set up see Dashboard Admin EVV Records Submitted Successfully • Displays the percentage of timecard records submitted to EVV without pending errors or changes For set up see Dashboard Admin EVV Records Not Yet submitted • Displays the percentage of timecard records that have not already been exported to EVV o Only uses timecards that have not already been exported (Exported1 = F) For set up see Dashboard Admin EVV Rejected Records Requiring Resolution • Displays a list of reason codes and the percentage of total timecards returned with EVV errors o Only uses timecards o If timecards are corrected, then percentages will reflect changes as timecards are corrected and resubmitted For set up see Dashboard Admin</h2><p>For additional details see <a href=\"{{PAGEBASE}}/managers.aspx\">Manager Dashboard </a></p>"
+  }
+ ]
+}

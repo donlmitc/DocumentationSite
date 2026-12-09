@@ -1,0 +1,55 @@
+{
+ "slug": "web-news-admin",
+ "title": "Web News Admin",
+ "source": "web-news-admin.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to set up myMITC news message</li><li>Message displays on home screen before and after initial log-in</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "news.jpg",
+   "alt": "News",
+   "width": 256,
+   "height": 128,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use \"Add New\" to add a new message</li><li>Use \"Delete\" to delete a message</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webnews.jpg",
+   "alt": "WebNews",
+   "width": 497,
+   "height": 459,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Title:</strong> Enter title of post</li><li><strong>Text: </strong>Enter message</li><li><strong>Post Date:</strong> Enter date to post news</li><li><strong>Position: </strong>Indicates position of window on the page</li><li><strong>Run Time:</strong> Enter number of days news message will stay active</li></ul><h4>Adding Pictures from MyMITC RS2 &gt;2\\images</h4><ul><li>Not Cloud Hosted: save the image file as a jpeg  C:\\inetpub\\wwwroot\\MyMITC RS2 &gt;2\\images</li><li>Cloud Hosted: save the image files as a jpeg in C:\\inetpub\\Company Name\\MyMITC RS2 &gt;2\\images</li></ul><p>oName of image file cannot have commas, ampersands, apostrophes, or quotation marks</p><ul><li>In the text field of Web News Admin enter in \"&lt;br&gt;&lt;br&gt;&lt;img src=\"images/Image File Name.jpg\" width=\"450\" height=\"450\"&gt;\"</li></ul><p>oThe width and height values control the size of the image and should be entered considering size of the image and image quality</p><h4>Adding Pictures from a URL</h4><ul><li>In the text field of Web News Admin enter in \"&lt;br&gt;&lt;br&gt;&lt;img src=\"Image Link\" width=\"450\" height=\"450\"&gt;\"</li></ul><p>o The width and height values control the size of the image and should be entered considering size of the image and image quality</p><p>o Example  \"&lt;br&gt;&lt;br&gt;&lt;img src=\"https://Example.com/TestPage/Image.png\" width=\"450\" height=\"450\"&gt;\"</p><h4>Adding a Hyperlink</h4><ul><li>In the text field of Web News Admin enter \"Click &lt;a href=\"The Internet Link\"&gt; The hyperlink &lt;/a&gt; to go to Name of the Website\"</li></ul><p>o Example \"Click &lt;a href=\"https://mitcsoftware.com\"&gt; here &lt;/a&gt;to go to MITC's Homepage\"</p><h4> </h4><h4>Additional Formatting Options with <a href=\"https://www.w3schools.com/html/html_formatting.asp\">HTML</a>: </h4><h4>•centering text and images</h4><h4>•bolding text</h4><h4>•italic text</h4><h4>•Font size</h4><h4>•Line breaks</h4><h4>•etc</h4><h4> </h4><h4>Example of Web News with Image and Hyperlink</h4>"
+  },
+  {
+   "type": "image",
+   "file": "exampleofwebnews1.jpg",
+   "alt": "myMITC/Manager Dashboard/ Admin/ Web News Admin",
+   "width": 490,
+   "height": 472,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>myMITC/Manager Dashboard/ Admin/ Web News Admin</p><ul><li>&lt;br&gt; are line breaks</li><li>&lt;center&gt; \"text\" &lt; &gt; center&gt;  centers texts and images</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exampleofwebnews.jpg",
+   "alt": "exampleofwebnews",
+   "width": 239,
+   "height": 261,
+   "caption": ""
+  }
+ ]
+}

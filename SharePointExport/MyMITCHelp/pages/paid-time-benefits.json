@@ -1,0 +1,31 @@
+{
+ "slug": "paid-time-benefits",
+ "title": "Paid Time Benefits",
+ "source": "paid-time-benefits.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to quickly view PTO for all assigned employees in a graph format</li><li>Displays 2 months at a time</li><li>Includes:<ul><li>Date (across top)</li><li>Employee name</li><li>Pay type requested</li><li>Number of hours</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptbgraph.jpg",
+   "alt": "PTBGraph",
+   "width": 943,
+   "height": 401,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Blue outline indicates current day</li><li>Purple highlighted box indicates unapproved request<ul><li>Select to navigate to <a href=\"{{PAGEBASE}}/managers.aspx\">PTO request approval</a> screen</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptorequestappr.jpg",
+   "alt": "PTORequestAppr",
+   "width": 466,
+   "height": 287,
+   "caption": ""
+  }
+ ]
+}

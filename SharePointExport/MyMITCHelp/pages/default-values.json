@@ -1,0 +1,11 @@
+{
+ "slug": "default-values",
+ "title": "Default Values",
+ "source": "default-values.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Using Default Values</h3><h4>Set Up • Must be set up to use Individual Service Documentation to use Activity Default Values feature • Allow Activity Default Values: Must be checked, to display \"Add Defaults\" button when entering documentation prompts o Uses Activities corresponding Default Value from MITCRS2/ Timekeeping/ Time and Attendance/ Activities When (screenshot) is selected copies corresponding Activity's Default Value into documentation prompt responses. MITCRS2 Activities' Default Values must correspond to the Activity Documentation Type. At least one Activity response must be answered by the user before the (screenshot) may be used to copy Default values to the remaining documentation prompts. Examples Activity Documentation Type Numeric Activity Documentation Type Numeric with Desc. for Numeric Input Activity Documentation Type Hours and Minutes Activity Documentation Type Notes Only</h4>"
+  }
+ ]
+}

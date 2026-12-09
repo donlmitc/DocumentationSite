@@ -1,0 +1,43 @@
+{
+ "slug": "administrative_settings",
+ "title": "Administrative Settings",
+ "source": "administrative_settings.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "adminmenu2.jpg",
+   "alt": "AdminMenu2",
+   "width": 496,
+   "height": 778,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>myMITC Settings and Procedures</p><ul><li><a href=\"{{PAGEBASE}}/organization-chart.aspx\">Organization Chart</a></li><li><a href=\"{{PAGEBASE}}/jobs3.aspx\">Jobs</a></li><li><a href=\"{{PAGEBASE}}/edit-job-activity-validation2.aspx\">Edit Job Activity Validation</a></li><li><a href=\"{{PAGEBASE}}/jobs-map2.aspx\">Jobs Map</a></li><li><a href=\"{{PAGEBASE}}/physical-locations2.aspx\">Physical Locations</a></li><li><a href=\"{{PAGEBASE}}/view-requests.aspx\">View Requests</a></li><li><a href=\"{{PAGEBASE}}/staff-admin.aspx\">Staff Admin</a></li><li><a href=\"{{PAGEBASE}}/update-employees.aspx\">Update Employees</a></li><li><a href=\"{{PAGEBASE}}/calendar-admin.aspx\">Calendar Admin</a></li><li><a href=\"{{PAGEBASE}}/web-news-admin.aspx\">Web News Admin</a></li><li><a href=\"{{PAGEBASE}}/messaging-admin.aspx\">Messaging Admin</a></li><li><a href=\"{{PAGEBASE}}/web-alert-admin.aspx\">Web Alert Admin</a></li><li><a href=\"{{PAGEBASE}}/permission-group-admin.aspx\">Permission Group Admin</a></li><li><a href=\"{{PAGEBASE}}/list-admin.aspx\">List Admin</a></li><li><a href=\"{{PAGEBASE}}/expense-admin.aspx\">Expense Admin</a></li><li><a href=\"{{PAGEBASE}}/remove-duplicate-attendance-re.aspx\">Remove Duplicate Attendance Records</a></li><li><a href=\"{{PAGEBASE}}/upload_calendar_timecards.aspx\">Upload Calendar Timecards</a></li><li><a href=\"{{PAGEBASE}}/generate-salary-timecards.aspx\">Generate Salary Timecards</a></li><li><a href=\"{{PAGEBASE}}/integrations.aspx\">Integrations</a></li><li><a href=\"{{PAGEBASE}}/companies-admin.aspx\">Companies Admin</a></li><li><a href=\"{{PAGEBASE}}/application-settings.aspx\">Application Settings</a></li><li><a href=\"{{PAGEBASE}}/fvv-fob-admin.aspx\">FVV Fob Admin</a></li><li><a href=\"{{PAGEBASE}}/access-levels.aspx\">Access Levels</a></li></ul><h3> </h3><p><strong>*** For Staff Admin History Report and Usage Report see <a href=\"{{PAGEBASE}}/security.aspx\">Security</a> ***</strong></p><h2>myMITC Data</h2>"
+  },
+  {
+   "type": "image",
+   "file": "adminsettingsdata.jpg",
+   "alt": "AdminSettingsData",
+   "width": 223,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Active Sessions: </strong>Number of active myMITC sessions</p><p><strong>Active MyMITC Users: </strong>Number of active myMITC users</p><ul><li>Use \"Show Users\" to view list of active users</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "adminactiveusers.jpg",
+   "alt": "AdminActiveUsers",
+   "width": 811,
+   "height": 246,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Show SQL: </strong>Troubleshooting tool for MITC Software Consultants</p><p><strong>MyMITC Started: </strong>Date myMITC last restarted</p><p><strong>Restart MyMITC:</strong> Use to restart myMITC</p><p><strong>Remote IP Address:</strong> Usually listed as the loop back address (::1)</p><p><strong>Web Service Update:</strong> Lists summary of last time web or employee updater ran</p><ul><li>Includes:<ul><li>Date and time updater last ran</li><li>Number of records added</li><li>Number of records deleted</li><li>Number of fields updated</li></ul></li></ul>"
+  }
+ ]
+}

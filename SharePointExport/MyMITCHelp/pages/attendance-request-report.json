@@ -1,0 +1,95 @@
+{
+ "slug": "attendance-request-report",
+ "title": "Attendance Request Report",
+ "source": "attendance-request-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Lists all attendance requests submitted on myMITC</li><li>Sorts by Request Date</li><li>Option to export report to excel</li><li>Includes:<ul><li>Request Type<ul><li>Delete</li><li>Edit</li><li>Add</li></ul></li><li>Requested By</li><li>Date Requested</li><li>Requested Status</li><li>Request Date</li><li>Request Time</li><li>Request Job Pin</li><li>Request Activity Code</li><li>Clock-in/out</li><li>Employee Note (Preconfigured &gt; Drop down list of notes or employee typed notes)</li><li>Additional Employee Note  (Employee typed notes if also using Preconfigured &gt; Drop down list of notes)</li><li>Supervisor Note (Preconfigured &gt; Drop down list of notes or manager typed notes)</li><li>Supervisor Additional Note (Manager types notes if also using Preconfigured &gt; Drop down list of notes)</li><li>Total requests within date range and selected filters</li></ul></li></ul><h3>Running the Report</h3><p>1. Enter date range and select filters</p><ul><li>Use quotations around entered information for exact matches<ul><li>Ex: Under the Select Employees, Search \"2000\" would match to an employee with Employee Code 2000</li></ul></li><li>Use &lt; &gt; to move date forward or backward by full pay cycle</li></ul><p>2. Select Employees, Jobs, Activities, to filter, and/or Select Status to filter records</p>"
+  },
+  {
+   "type": "image",
+   "file": "attendancerequestreportfilter_zoom75.png",
+   "alt": "attendancerequestreportfilter",
+   "width": 902,
+   "height": 208,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 76,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 74,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li></ul><p>3. Displays report</p><h3><strong>[attendancerequestreport]</strong></h3>"
+  }
+ ]
+}

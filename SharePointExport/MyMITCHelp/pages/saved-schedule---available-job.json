@@ -1,0 +1,67 @@
+{
+ "slug": "saved-schedule---available-job",
+ "title": "Saved Schedule - Available Jobs/Client by Employee",
+ "source": "saved-schedule---available-job.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "savedschedulejobclient.jpg",
+   "alt": "savedschedulejobclient",
+   "width": 653,
+   "height": 330,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to create Edit Saved Schedules</li><li>Must complete <a href=\"{{PAGEBASE}}/set_up.aspx\">Set Up</a> steps and <a href=\"{{PAGEBASE}}/edit-client-availability-sched.aspx\">Edit Client Availability Schedule</a> before using</li><li>Sorts by proximity using employees' addresses and client's Physical Location</li></ul><h2>Includes:</h2><h3>Report Selections o Saved Schedule selection o Day selection o Employe selection o Go selection to run the report Employee Information and Current Edit Saved Schedules o Employee name and code o Employee's City of residence o Employee Title (that qualifies the employee to work with the client) o Employee's Weekly Standard Hours o Scheduled Hrs (Employee's saved schedule hours in selected Edit Saved Schedules) o Variance = Weekly Standard Hours - Scheduled Hours o Hourly timeline green bar to indicate when the employee can be scheduled according to the client's availability &gt; schedule o Hourly timeline red bar to indicate when the employee has already been scheduled ▪ Tool tip includes: schedule start time and end time and Job Location o Hourly timeline pink bar to indicate when the employee cannot be scheduled due to a Employee Restriction ▪ Tool tip includes: Employee Restriction start time and end time Client &amp; Employee Scheduling Information and Scheduling Sections o Client's name and code o Client's address o Distance from employee's home (distance from client's home to selected employee's address) o Distance from scheduled jobs (distance from client's home to other clients' home(s) that are scheduled with selected employee in Edit Saved Schedules) o Add Schedule: Service Type selection, and sections to enter Start and End Times of schedule for client and employee o Save selection for each client to save schedule o Authorized Service Type code and description o Minimum Duration (of Service Type) o Weekly Authorized Hours (from Client's Authorization) o Weekly Scheduled Hours (Edit Saved Schedules hours for client) o Hours Variance (Weekly Authorized Hours - Weekly Scheduled Hours) o Scheduling warning if attempt to schedule below the Minimum Duration ▪ Schedule can still be saved</h3><h2>Creating Edit Saved Schedules from Saved Schedule - Available Jobs/Client by Employee</h2><p>1.Select Edit Saved Schedule Group, Day of the week, and Employee from dropdown selections<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "savedbyempreportselections.jpg",
+   "alt": "savedbyempreportselections",
+   "width": 748,
+   "height": 95,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 176,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select Service Type and Enter Schedule Time Start and End times and select <strong>[save2]</strong>  to create shift in Edit Saved Schedule group</li></ol><p>a.End time will automatically default to meet the Minimum Duration of Service Type<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "enterschedule2.jpg",
+   "alt": "enterschedule2",
+   "width": 734,
+   "height": 169,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4.The new schedule created will now appear red indicating the employee is already  scheduled between 11:15AM - 1:15PM In Edit Saved Schedule Week 1<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedule4.jpg",
+   "alt": "savedschedule4",
+   "width": 738,
+   "height": 167,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Editing or removing the new shift must be done directly in the <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/edit_saved_schedules.htm\">Edit Saved Schedule</a> group</li></ol>"
+  }
+ ]
+}

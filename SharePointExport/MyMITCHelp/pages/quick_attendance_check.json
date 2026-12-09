@@ -1,0 +1,147 @@
+{
+ "slug": "quick_attendance_check",
+ "title": "Quick Attendance Check",
+ "source": "quick_attendance_check.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hmfile_hash_3de5453e.png",
+   "alt": "Quick Attendance Check 1`",
+   "width": 424,
+   "height": 321,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Provides managers with a quick summary of attendance records and schedules</li><li>Located on Manager Dashboard &gt;  Manager Menu at the top</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "manmenuqc2_zoom70.png",
+   "alt": "manmenuqc2",
+   "width": 541,
+   "height": 170,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Merges schedules with attendance including:</p><ul><li>Attendance with no schedule (unauthorized attendance)<ul><li>Schedule with no attendance (potential no show or late arrival)</li></ul></li><li>View number of:<ul><li>Employees scheduled for current day</li><li>No Show employees</li><li>Employees currently clocked in</li><li>Early arrivals</li><li>Late arrivals</li><li>Early departures</li><li>Late departure</li><li>Employees w\\  PTO today</li></ul></li><li>Includes manager notifications</li></ul><h2>Administrative Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "qac_settings.jpg",
+   "alt": "QAC_Settings",
+   "width": 365,
+   "height": 197,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Late Arrival: </strong>Enter number of minutes until clock-in considered late</li><li><strong>Early Arrival &gt; Departure &amp; Late Departure: </strong>Enter number of minutes before clock-in/out considered early or clock-out considered late</li><li><strong>No Show: </strong>Enter amount of time before a scheduled employee is considered a no show</li></ul><h2>Quick Attendance Check Symbols</h2>"
+  },
+  {
+   "type": "image",
+   "file": "qac_symbols.jpg",
+   "alt": "QAC_Symbols",
+   "width": 492,
+   "height": 114,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h3><strong>[QAC_Sched]</strong>Scheduled Employees</h3><h3><strong>[Quick Attendance Scheduled Employees]</strong></h3><ul><li>Lists employees with scheduled shifts on current day</li></ul><h3> </h3><h3><strong>[QAC_NS]</strong>No Shows</h3><h3><strong>[QAC_NS1]</strong></h3><ul><li>Lists employees who did not show up (clock-in) for scheduled shift</li></ul><h3><strong>[QAC_Working]</strong>Working</h3><h3><strong>[Quick Ateendance Check Workingpng]</strong></h3><ul><li>Lists employees who are currently clocked-in<ul><li>Uses Companies Admin \\ Attendance Records \\ Max hours between In and Out setting for look back window</li></ul></li></ul><h3> </h3><h3><strong>[QAC_EarlyArrival]</strong>Early Arrival</h3><h3><strong>[Quick Atendance Check Early Arrival]</strong></h3><ul><li>Lists employees who clocked in early</li></ul><h3><strong>[QAC_EarlyDept]</strong>Late Arrival</h3><h3><strong>[Quick Attendance Check Late Arrival]</strong></h3><ul><li>Lists employees who clocked in late</li></ul><h3><strong>[QAC_EarlyDept1]</strong>Early Departure</h3><h3><strong>[Quick Attendance Check Early Departure]</strong></h3><ul><li>Lists employees who clocked out early</li></ul><h3><strong>[QAC_LateDept]</strong>Late Departure</h3><h3><strong>[Quick Attendance Check Late Departure]</strong></h3><ul><li>Lists employees who clocked out late</li></ul><h3> </h3><h3><strong>[QAC_Expand]</strong>View Quick Attendance Check by Job</h3>"
+  },
+  {
+   "type": "image",
+   "file": "qacbyjob.jpg",
+   "alt": "QACByJob",
+   "width": 438,
+   "height": 239,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays applicable icons under each job</li><li>Select icon to view list of employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "qac_job1.jpg",
+   "alt": "QAC_Job1",
+   "width": 438,
+   "height": 271,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Employees w\\ PTO today</h2>"
+  },
+  {
+   "type": "image",
+   "file": "quickattendancecheck1.png",
+   "alt": "QuickAttendancecheck1",
+   "width": 354,
+   "height": 34,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>•Select Employees w\\ PTO today to see list of Employees with PTO today</h2>"
+  },
+  {
+   "type": "image",
+   "file": "quickattendancecheck3.png",
+   "alt": "QuickAttendanceCheck3",
+   "width": 886,
+   "height": 182,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select Export to Excel to Export Employees w\\ PTO today to Excel</li></ul><h2>Manager Notifications</h2><ul><li>Includes manager notifications</li><li>Use to <a href=\"{{PAGEBASE}}/managers.aspx\">approve \\ reject requests</a></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "qacnotifications.jpg",
+   "alt": "qacnotifications",
+   "width": 283,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "directreports.jpg",
+   "alt": "DirectReports",
+   "width": 59,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Requests from direct employees</p>"
+  },
+  {
+   "type": "image",
+   "file": "indirectreports.jpg",
+   "alt": "IndirectReports",
+   "width": 59,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Requests from indirect employees</p>"
+  },
+  {
+   "type": "image",
+   "file": "bothreports.jpg",
+   "alt": "BothReports",
+   "width": 102,
+   "height": 46,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>= Requests from both direct and indirect employes</p><p><strong>Note:</strong> Employees with PTO Today redirects to PTO Request Report</p>"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "mo-isd-requirement",
+ "title": "MO ISD Requirement",
+ "source": "mo-isd-requirement.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use with <a href=\"{{PAGEBASE}}/individual_service.aspx\">Individual Service Documentation (ISD)</a></li><li>Use to require employees to leave a service documentation note before clocking out</li></ul><h2>Related MITC Set Up</h2><h3>Billing Preparation</h3><ul><li>In Sales Types, Check \"Clock Out Memo Required\"</li><li>Assign minimum memo length</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_memo_salestype_zoom75.png",
+   "alt": "ISD_Memo_SalesType",
+   "width": 602,
+   "height": 414,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Time and Attendance</h3><ul><li>Assign sales type to each activity code</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_memo_activitycode_zoom85.png",
+   "alt": "ISD_Memo_ActivityCode",
+   "width": 601,
+   "height": 507,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Related myMITC Mobile Companies Admin Setting</h2>"
+  },
+  {
+   "type": "image",
+   "file": "isd_memo_companiesadmin_capturenote_zoom68.png",
+   "alt": "ISD_Memo_CompaniesAdmin_CaptureNote",
+   "width": 539,
+   "height": 520,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Capture Notes: </strong>Must be checked for memo field to display</li></ul><h2>Example</h2><ul><li>Displays \"Note Required\" until Service Documentation Note is completed</li><li>Clock-out button is grayed out</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_memo_noterequired.png",
+   "alt": "ISD_Memo_NoteRequired",
+   "width": 454,
+   "height": 232,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Note field displays under Service Documentation prompts<ul><li>Field is red until the character minimum is met</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_memo_sdprompts.png",
+   "alt": "ISD_Memo_SDPrompts",
+   "width": 452,
+   "height": 864,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Note turns green once character minimum is met</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_memo_completednote.png",
+   "alt": "ISD_Memo_CompletedNote",
+   "width": 430,
+   "height": 220,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee can clock out<ul><li>Clock-out button is now red</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_memo_clockout.png",
+   "alt": "ISD_Memo_ClockOut",
+   "width": 452,
+   "height": 202,
+   "caption": ""
+  }
+ ]
+}

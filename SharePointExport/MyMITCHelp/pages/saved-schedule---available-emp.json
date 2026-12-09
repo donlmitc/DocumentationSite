@@ -1,0 +1,79 @@
+{
+ "slug": "saved-schedule---available-emp",
+ "title": "Saved Schedule - Available Employees by Job/Client",
+ "source": "saved-schedule---available-emp.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "savedschedulejob.jpg",
+   "alt": "savedschedulejob",
+   "width": 601,
+   "height": 485,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to create Edit Saved Schedules</li><li>Must complete <a href=\"{{PAGEBASE}}/set_up.aspx\">Set Up</a> steps and <a href=\"{{PAGEBASE}}/edit-client-availability-sched.aspx\">Edit Client Availability Schedule</a> before using</li><li>Sorts by: proximity using client's Physical Location and employees' addresses</li></ul><h2>Includes:</h2><h3>Report Selections o Saved Schedule selection o Day Selection o Client Selection o Service Type Selection o Minimum Duration Hours (for the Service Type) o Go selection to run report Client Information and Current Edit Saved Schedules o Client Name (Location Description) o Address (Client Address) o Weekly Authorized Hours (From Authorization) o Scheduled Hours (Hours scheduled for service type in Edit Saved Schedules) o Variance (Schedule variance: Weekly Authorized Hours - Scheduled Hours) o Availability Criteria o Hourly timeline green bar to indicate when the client can be scheduled (According to the client's Edit Availability Schedule) o Hourly timeline red bar to indicate when the client has already been scheduled in Edit Saved Schedules ▪ Tool tip includes: schedule start time and end time, Employee scheduled code and name, service type code and description Employee Information o Employees that Qualify to be scheduled with the Client (Uses Title Sales Types and Employee Titles in Set Up) ▪ Employee's code and name ▪ Employee Titles (that qualifies the employee to work with the client) ▪ Employee's City of residence o Employee's distance from Client (Uses client's Physical Location and employee's address for calculation) Employee Scheduling Information and Scheduling Sections o Weekly Standard Hours (for each employee qualified to work with the client) o Scheduled Hours (Employee's saved schedule hours in selected Edit Saved Schedules) o Employee Variance (Weekly Standard Hours - Scheduled Hours) o Schedule Time to enter Start and End Times of schedule for employee and client o Save selection for each employee to save schedule o Hourly timeline green bar to indicate when the employee can be scheduled according to the client's availability &gt; schedule o Hourly timeline red bar to indicate when the employee has already been scheduled ▪ Tool tip includes: schedule start time and end time, Job Location, Distance from job location, estimated travel time o Hourly pink bar to indicate when the employee cannot be scheduled due to a Employee Restriction ▪ Tool tip includes: Employee Restriction start time and end time o Scheduling warning if attempt to schedule below the Minimum Duration ▪ Schedule can still be saved</h3><h2>Creating Edit Saved Schedules from Saved Schedule - Available Employees by Job/Client</h2><p>1. Select Edit Saved Schedule Group, Day of the week, Client, and Service Type from drop down selections<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "saveschedule1selections.jpg",
+   "alt": "saveschedule1selections",
+   "width": 816,
+   "height": 74,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 176,
+   "height": 31,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3.Determine which employee to schedule using</p>"
+  },
+  {
+   "type": "image",
+   "file": "availcriteriaicon.jpg",
+   "alt": "Availcriteriaicon",
+   "width": 134,
+   "height": 24,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Enter Schedule Time Start and End times and select <strong>[save2]</strong>  to create shift in Edit Saved Schedule group</li></ol><p>a.End time will automatically default to meet the Minimum Duration of Service Type<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "enterschedule.jpg",
+   "alt": "enterschedule",
+   "width": 810,
+   "height": 134,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5.The new schedule created will now appear red indicating the employee is already  scheduled between 10:00AM - 3:00PM In Edit Saved Schedule Week 1<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "savedschedule5.jpg",
+   "alt": "savedschedule5",
+   "width": 805,
+   "height": 185,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Editing or removing the new shift must be done directly in the <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/edit_saved_schedules.htm\">Edit Saved Schedule</a> group</li></ol>"
+  }
+ ]
+}

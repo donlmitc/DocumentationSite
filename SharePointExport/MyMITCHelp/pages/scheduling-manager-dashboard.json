@@ -1,0 +1,43 @@
+{
+ "slug": "scheduling-manager-dashboard",
+ "title": "Scheduling Manager Dashboard",
+ "source": "scheduling-manager-dashboard.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "schedmandashboard.jpg",
+   "alt": "Scheduling Manager Dashboard for users with only Staff Admin Scheduling settings, no Staff Admin Manager settings",
+   "width": 683,
+   "height": 229,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Scheduling Manager Dashboard for users with only Staff Admin Scheduling settings, no Staff Admin Manager settings</p><p>Manager Dashboard Notifications</p>"
+  },
+  {
+   "type": "image",
+   "file": "schednot.jpg",
+   "alt": "schednot",
+   "width": 274,
+   "height": 224,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee Restrictions Requests</li><li>Unconfirmed Shifts</li><li>Open Shifts, when selected takes the user to <a href=\"{{PAGEBASE}}/fill-open-shifts.aspx\">Fill Open Shifts</a></li><li>Shift Requests, when clicked takes the user to<a href=\"{{PAGEBASE}}/fill-open-shifts.aspx\"> Fill Open Shifts</a></li></ul><p>Manager Dashboard Menu Items</p><p>Staff and Client Schedules</p><ul><li>Access will vary depending if the user is a scheduling admin or scheduling manager and scheduling companies admin settings</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "staffandclientschedulesmenu.jpg",
+   "alt": "StaffAndClientSchedulesMenu",
+   "width": 510,
+   "height": 517,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/job-schedules.aspx\">Job Schedules</a></li><li><a href=\"{{PAGEBASE}}/call-offs.aspx\">Call Offs</a></li><li><a href=\"{{PAGEBASE}}/fill-open-shifts.aspx\">Fill Open Shifts </a></li><li><a href=\"{{PAGEBASE}}/visual-schedules.aspx\">Visual Schedules </a></li><li><a href=\"{{PAGEBASE}}/job-calendars.aspx\">Job Calendars </a></li><li><a href=\"{{PAGEBASE}}/sched_reports.aspx\">Weekly Schedules Report</a></li><li><a href=\"{{PAGEBASE}}/sched_reports.aspx\">Schedules vs. Attendance Report</a></li><li><a href=\"{{PAGEBASE}}/sched_reports.aspx\">Budget Summary Report</a></li><li><a href=\"{{PAGEBASE}}/sched_reports.aspx\">Budget Summary Report (Timecards)</a></li><li><a href=\"{{PAGEBASE}}/sched_reports.aspx\">Employee\\ Jobs Map</a></li><li><a href=\"{{PAGEBASE}}/sched_reports.aspx\">Shift Request Report</a></li><li><a href=\"https://mitcsoftware.com/documentation/MISC/GapReporting/\">Gap Reporting</a></li><li><a href=\"{{PAGEBASE}}/edit-saved-schedules.aspx\">Edit Saved Schedules </a></li><li><a href=\"{{PAGEBASE}}/saved-schedules-open-shifts2.aspx\">Saved Schedules Open Shifts</a></li><li><a href=\"{{PAGEBASE}}/roll-schedules-forward.aspx\">Roll Schedules Forward</a></li><li><a href=\"{{PAGEBASE}}/set-current-scheduling-period.aspx\">Set Current Scheduling Period</a></li><li><a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/HCBSScheduling/saved_schedule_-_available_emp.htm\">Saved Schedule - Available Employees by Job/Client</a></li><li><a href=\"https://mitcsoftware.com/documentation/MyMITCMobileDocumentation/HCBSScheduling/saved_schedules_available_jobs.htm\">Saved Schedule - Available Jobs/Clients by Employee </a></li><li><a href=\"{{PAGEBASE}}/task-type-report.aspx\">Edit Master Tasks</a></li><li><a href=\"{{PAGEBASE}}/task-type-report.aspx\">Schedule Task Report</a></li><li><a href=\"{{PAGEBASE}}/task-type-report.aspx\">Tasks Report</a></li><li><a href=\"{{PAGEBASE}}/task-type-report.aspx\">Tasks Calendar</a></li></ul><h4> </h4><h4>Employees</h4><h4><strong>[schedemployees]</strong></h4><ul><li><a href=\"{{PAGEBASE}}/employees.aspx\">Jobs Trained</a></li><li><a href=\"{{PAGEBASE}}/employees.aspx\">Jobs Banned</a></li></ul><h4>Admin</h4><h4><strong>[schedadmin]</strong></h4><ul><li><a href=\"{{PAGEBASE}}/organization-chart.aspx\">Organization Chart</a></li><li><a href=\"{{PAGEBASE}}/admin.aspx\">Jobs </a></li><li><a href=\"{{PAGEBASE}}/edit-job-activity-validation.aspx\">Edit Job Activity Validation</a></li><li><a href=\"{{PAGEBASE}}/physical-locations.aspx\">Physical Locations</a></li></ul>"
+  }
+ ]
+}

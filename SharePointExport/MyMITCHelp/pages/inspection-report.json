@@ -1,0 +1,83 @@
+{
+ "slug": "inspection-report",
+ "title": "Inspection Report",
+ "source": "inspection-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to determine averages of Individual Service Documentation (ISD) numerical responses</li><li>Includes the following to display the information</li><li>Bar graphs</li><li>Tables</li></ul><h3>Administrative Settings</h3><h3><strong>[adminsettingsinspection]</strong></h3><ul><li>Report Link: Optional method to rename the title of the report</li></ul><h3>Running the Report</h3><ol><li>Select date range and location(s)</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "inspectfilters.jpg",
+   "alt": "inspectfilters",
+   "width": 418,
+   "height": 224,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select Locations: </strong>Check individual jobs to view records for select jobs only<ul><li>Include or exclude locations<ul><li>Single click to include locations</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_check1_zoom63.png",
+   "alt": "ISD_Check1",
+   "width": 147,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude locations</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "isd_check2_zoom62.png",
+   "alt": "ISD_Check2",
+   "width": 143,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all locations if none selected<ul><li>If no location(s) chosen, the report will run for all locations</li><li>When certain locations are chosen, the report will only display the averages for the selected criteria</li></ul></li></ul><p>3.Click \"Go\"<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Displays report</li></ol><ul><li>There are three sections to the report</li><li>Rating by Location</li><li>Rating by Activity<ul><li>Activity Average and Count</li></ul></li></ul><p>Rating by Location</p>"
+  },
+  {
+   "type": "image",
+   "file": "ratingbylocation2.jpg",
+   "alt": "ratingbylocation2",
+   "width": 584,
+   "height": 327,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Average numerical response rate by location</li><li>Hovering your mouse over the bars on the bar graph will display the numerical average of the job</li><li>Includes:</li><li>Job</li><li>Average rate of each job</li></ul><p>Rating by Activity<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "ratingbyactivity.jpg",
+   "alt": "ratingbyactivity",
+   "width": 584,
+   "height": 321,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Average numerical response for each activity for all locations</li><li>Hovering your mouse over the bars on the bar graph will display the numerical average of the activity</li><li>Includes</li><li>Activity</li><li>Average rate of each activity</li></ul><h4>Activity Average and Count</h4><h4><strong>[activityaverageandcount]</strong></h4><ul><li>Average numerical response of each activity for all locations</li><li>Same as rating by activity</li><li>The number headers are the numerical responses that can be chosen and the numbers below are the count of those numerical responses</li></ul>"
+  }
+ ]
+}

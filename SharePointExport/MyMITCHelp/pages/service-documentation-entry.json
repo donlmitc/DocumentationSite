@@ -1,0 +1,19 @@
+{
+ "slug": "service-documentation-entry",
+ "title": "Service Documentation Entry",
+ "source": "service-documentation-entry.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gsdservdocentry.png",
+   "alt": "gsdservdocentry",
+   "width": 720,
+   "height": 196,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/service-entry-by-client-group.aspx\">Service Entry by Client Group</a></li><li><a href=\"{{PAGEBASE}}/service-entry-by-client.aspx\">Service Entry by Client </a></li><li><a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">Edit Authorized Services</a></li><li><a href=\"{{PAGEBASE}}/service-groups.aspx\"> Service Groups</a></li><li><a href=\"{{PAGEBASE}}/client-groups.aspx\">Client Groups</a></li></ul>"
+  }
+ ]
+}

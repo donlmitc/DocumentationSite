@@ -1,0 +1,95 @@
+{
+ "slug": "mycheckin",
+ "title": "myCheckIn",
+ "source": "mycheckin.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>Companies Admin Settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "checkinapplicationsetting.jpg",
+   "alt": "checkinapplicationsetting",
+   "width": 467,
+   "height": 341,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Allow Employees to Check-In:</strong> If checked, then employees able to check in on the web under myCheckIn</li><li>If unchecked, employees unable to Check-In on myMITC</li><li>Employees can Check-In to any job that they are allowed to clock-into, i.e. works with Employee / Jobs Validation</li></ul><h2>Related Employee PIN settings</h2>"
+  },
+  {
+   "type": "image",
+   "file": "employeepinsettings.jpg",
+   "alt": "employeepinsettings",
+   "width": 567,
+   "height": 357,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>The Access Level of the employee's employee PIN must be set to Supervisor, Check-In, or Manager</li><li>If the employee's PIN is set to Clock-in/out they will not see myCheckIn on their menu bar</li><li>Change the Access Level of Employee PINs in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Employee PINs &gt;  Main Options (tab)</li></ul><h2>How to Read the Job Check-In Schedule on myCheckIn</h2><ul><li>When a job is selected from the job drop down the next five check-in times for that week display below the \"CHECK_IN\" button if there is a job check-in schedule</li><li>When a job is selected from the job drop down the job check-in schedule displays underneath the next five Check in times if there is a job check-in schedule</li><li>Job Check-In schedules are created in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Job Check-In</li><li>The <strong>[greencheckmark]</strong> indicates that a check-in(s) should be completed at that time</li><li>The blue column indicates the current day</li><li>The green row indicates the current window of time the employee is checking in for</li><li>The row turns green at the start of the check-in window time</li><li>The window of time is set in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  No Show Alerts (tab) &gt;  Check - In Alerts Check Alert Window</li></ul><p>- This is recommended to be set at 10 minutes</p><ul><li>If there is a no show alert holiday set up in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  No Show Alerts (tab) &gt;  No Show Alert Holidays,  the holiday check in schedule will show on that day instead of the normal check in schedule</li><li>This report shows on the employee's <a href=\"{{PAGEBASE}}/timesheet.aspx\">timesheet</a> for the job they are currently clocked into if it has a job check-in schedule</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycheckinjobreport.jpg",
+   "alt": "mycheckinjobreport",
+   "width": 969,
+   "height": 690,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>How an Employee Checks-In Using myCheckIn</h2><p>1.Go to myCheckIn on the menu bar<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "mycheckinmenubar.jpg",
+   "alt": "mycheckinmenubar",
+   "width": 206,
+   "height": 45,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Choose the Job PIN to check into<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "mycheckin.jpg",
+   "alt": "mycheckin",
+   "width": 497,
+   "height": 277,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If there is a Job Check-In table for the job the schedule will display below the \"CHECK IN\" button <br></li></ul><p>3.Click CHECK IN <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "largecheckin.jpg",
+   "alt": "largecheckin",
+   "width": 457,
+   "height": 35,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>4.The myCheckIn Report for the employees check-ins will individually display with the message \" You have successfully Check-in! Thank you!\" with the Check-Ins for the day<br></p>"
+  },
+  {
+   "type": "image",
+   "file": "mycheckinreport.jpg",
+   "alt": "mycheckinreport",
+   "width": 454,
+   "height": 205,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>This report only will show one day of check-ins at a time.<ul><li>To view passed check-in records go to User Information &gt;  <a href=\"{{PAGEBASE}}/user_information.aspx\">Request History</a></li></ul></li></ul>"
+  }
+ ]
+}

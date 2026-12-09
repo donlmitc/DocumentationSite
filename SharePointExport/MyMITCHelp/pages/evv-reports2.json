@@ -1,0 +1,19 @@
+{
+ "slug": "evv-reports2",
+ "title": "EVV Reports",
+ "source": "evv-reports2.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gsdevvdocs.png",
+   "alt": "gsdevvdocs",
+   "width": 702,
+   "height": 77,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><a href=\"{{PAGEBASE}}/evv-rejection-report-gsd.aspx\">EVV Rejection Report</a></li></ul>"
+  }
+ ]
+}

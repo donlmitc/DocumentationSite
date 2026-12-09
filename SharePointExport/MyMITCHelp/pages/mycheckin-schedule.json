@@ -1,0 +1,39 @@
+{
+ "slug": "mycheckin-schedule",
+ "title": "myCheckIn Schedule",
+ "source": "mycheckin-schedule.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view Job Check-In schedules and holiday Check-In schedules in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Job Check-In</li><li>View one job's Check-In Schedule at a time</li><li>Sorts by: Job</li><li>Includes:</li><li>Job Code</li><li>Job Location</li><li>Day of the week</li><li>Check In Time</li><li>The amount of check-ins scheduled</li><li>The amount of check-ins completed</li></ul><p>- If a check-in is completed outside the window of time for a scheduled check-in it will not appear on the schedule</p><h3>How to Read the Job Check-In Schedule on myCheckIn Schedule</h3><ul><li>The blue column indicates the current day</li><li>All other days and times represent the past</li><li>The green row indicates the current window of time the employee is checking in for</li><li>The row turns green at the start of the check-in window time</li><li>The window of time is set in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  No Show Alerts (tab) &gt;  Check - In Alerts Check Alert Window</li></ul><p>- This is recommended to be set at 10 minutes</p><ul><li>If there is a no show alert holiday set up for the current week in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files &gt;  Control File &gt;  No Show Alerts (tab) &gt;  No Show Alert Holidays,  the holiday check in schedule will have it's own column at the right end of the schedule</li><li>The day of the week that is the holiday will be grayed out and display the amount of check-ins that would have been scheduled if the day was not a holiday</li><li>If there are multiple holidays in one week the pattern will continue</li><li>The <strong>[exclamation]</strong>  represents that there are check-ins that still need to be completed or too many check-ins have been completed</li><li>The <strong>[exclamation]</strong> no longer appears when 100% of check-ins have been completed for that check-in time</li><li>Instead it will show a 100% ratio of check-ins completed</li><li>Selecting on a ratio of when an employee(s) checked in it will show a list of employees who checked in for the scheduled time (Example)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "checkinselect1.png",
+   "alt": "checkinselect1",
+   "width": 509,
+   "height": 173,
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "file": "checkinselect2.png",
+   "alt": "checkinselect2",
+   "width": 296,
+   "height": 91,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Note: If using the XLS Fingerprint Reader to check-in the check-ins display within 30 minutes on the report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "mycheckinschedule.jpg",
+   "alt": "mycheckinschedule",
+   "width": 430,
+   "height": 599,
+   "caption": ""
+  }
+ ]
+}

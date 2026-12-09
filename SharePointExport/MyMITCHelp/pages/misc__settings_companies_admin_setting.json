@@ -1,0 +1,19 @@
+{
+ "slug": "misc__settings_companies_admin_setting",
+ "title": "Misc. Settings",
+ "source": "misc__settings_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_ms.jpg",
+   "alt": "CA_MS",
+   "width": 473,
+   "height": 208,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Allow Change Address: </strong>If checked, allows employees to submit address, phone numbers, and email address request change through myProfile &gt;  Edit Address</li><li><strong>Employee photo file path: </strong>Enter path to folder location where employee photos are stored and additionally requires <a href=\"{{PAGEBASE}}/application_settings.aspx\">docpaths</a> Application setting<ul><li><strong>Note: </strong>Name of image file cannot have special characters including commas, ampersands, apostrophes, and quotation marks</li><li>For non cloud hosted customers: Drive of MITC RS2:\\MITC RS2\\!DOCS\\Photos\\Employees</li><li>For cloud hosted customers: C:\\MITC RS2 &gt;COMPANY_NAME\\MITC RS2\\!DOCS\\Photos\\Employees<ul><li>If you are unsure of your cloud hosted photo path please submit a service request</li><li>Use only characters, spaces or underscores in the file name<strong> (Commas are not Permitted</strong>)</li></ul></li></ul></li><li><strong>Auto add to web: </strong>If checked, employees from MITC are auto added to myMITC with \"MyMitc Access\" checked</li><li><strong>Open employees in new window on Daily Report: </strong>If checked, opens employee information on the Daily Report in a new tab</li><li><strong>Update Physical Locations from Jobs:</strong> Enter cron expression for the times (timer) for the myMITC Web Updater to create \\ update Physical Locations from jobs in MITC RS2<ul><li>Examples available in setting and/or use <a href=\"https://www.freeformatter.com/cron-expression-generator-quartz.html\">Free Cron Expression Generator</a></li><li>Cron expression should not be set up to run more often than every 15 minutes</li><li>Cron expression should run at separate times than the Update Physical Locations from Employees cron expression</li></ul></li><li><strong>Update Physical Locations from Employees: </strong>Enter cron expression for the times (timer) for the myMITC Web Updater to create\\update Physical Locations from employees in MITC RS2<ul><li>Examples available in setting and/or use <a href=\"https://www.freeformatter.com/cron-expression-generator-quartz.html\">Free Cron Expression Generator</a></li><li>Cron expression should not be set up to run more often than every 15 minutes</li><li>Cron expression should run at separate times than the Update Physical Locations from Jobs cron expression</li></ul></li></ul>"
+  }
+ ]
+}

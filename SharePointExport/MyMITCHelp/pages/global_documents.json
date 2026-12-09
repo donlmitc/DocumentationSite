@@ -1,0 +1,55 @@
+{
+ "slug": "global_documents",
+ "title": "Global Documents",
+ "source": "global_documents.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gd_cell.jpg",
+   "alt": "GD_Cell",
+   "width": 451,
+   "height": 243,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Set Up</h2><h3>Docs Folder</h3><ul><li>Create folder named \"Docs\" on the server where myMITC is installed</li><li>Location: C: \\ inetpub \\ wwwroot \\ mymitc \\ 2 \\ Docs</li></ul><h3><strong>[DocsFolder]</strong></h3><ul><li>Save documents to be displayed in Docs folder</li></ul><h3>myMITC</h3><ul><li>Create new application setting \"lnk_empdd\"</li><li>Value =  \\ mymitc \\ 2 \\ docs_page.asp|View Policies</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "global_appset.jpg",
+   "alt": "Global_AppSet",
+   "width": 379,
+   "height": 154,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Viewing Documents</h2>"
+  },
+  {
+   "type": "image",
+   "file": "gd_usermenu.jpg",
+   "alt": "GD_UserMenu",
+   "width": 188,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"View Policies\" in user menu</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "globaldocs.jpg",
+   "alt": "GlobalDocs",
+   "width": 436,
+   "height": 277,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select document to download file</li><li>Displays:<ul><li>File name</li><li>File size</li><li>Last modified</li></ul></li></ul>"
+  }
+ ]
+}

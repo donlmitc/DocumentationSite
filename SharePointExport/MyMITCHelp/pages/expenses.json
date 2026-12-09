@@ -1,0 +1,331 @@
+{
+ "slug": "expenses",
+ "title": "Expenses",
+ "source": "expenses.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "expensesmymitc.jpg",
+   "alt": "mymitc mobile/ Manager Dashboard/ Expenses",
+   "width": 492,
+   "height": 127,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>mymitc mobile/ Manager Dashboard/ Expenses</p><ul><li>Must have <a href=\"{{PAGEBASE}}/mileage_and_expenses.aspx\">myMileage and Expenses</a> set up</li></ul><h3>Related Companies Admin Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "companiesadminmileageandexpenses.jpg",
+   "alt": "mymitc mobile/ Manager Dashboard/ Admin/ Companies Admin/ Mileage\\Expenses",
+   "width": 472,
+   "height": 135,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>mymitc mobile/ Manager Dashboard/ Admin/ Companies Admin/ Mileage\\Expenses</p><ul><li><strong>Mileage:</strong> If checked, turns on Expense Report - Mileage</li><li><strong>Expenses:</strong> If checked, displays Expenses on Manager Dashboard and all options under Expenses besides Expense Report - Mileage</li><li><strong>Can enter job on expense request:</strong> If checked, users may select a job for expense requests</li><li><strong>Can enter Sales Type on expense request: </strong>If checked, user may select Sales Type for expense request for<a href=\"{{PAGEBASE}}/employee_view_calendar.aspx\"> Billing Expense Requests</a><ul><li>If checked, Sales Type filter and information displays on <a href=\"{{PAGEBASE}}/expenses.aspx\">Expense Report</a></li></ul></li></ul><h2>Pending Requests</h2>"
+  },
+  {
+   "type": "image",
+   "file": "md_er.jpg",
+   "alt": "MD_ER",
+   "width": 286,
+   "height": 376,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Takes user to Expense Requests</li><li>Same as <a href=\"{{PAGEBASE}}/managers.aspx\">Expense Requests</a> on Manager Dashboard &gt;  Notifications</li></ul><h2>Expense Report - Mileage</h2><ul><li>Shows Expense requests mileage timecards</li><li>Expense requests must be uploaded into timecards before using this report</li><li>See <a href=\"{{PAGEBASE}}/upload_expense_timecards.aspx\">Upload Expense Timecards</a> on how to upload approved expense requests into expense timecards</li><li>Includes:</li><li>Category (when sorting by Expense Type)</li><li>Employee</li><li>Date</li><li>Department</li><li>Job</li><li>Start (location)<ul><li>Address from corresponding Physical Location</li></ul></li><li>Mileage (at Start)</li><li>Stop (location)<ul><li>Address from corresponding Physical Location</li></ul></li><li>Mileage (at Stop)</li><li>Total Miles (between Start and Stop locations)</li><li>Amount in dollars (displays after Mileage Request have uploaded during the Upload Calendar Timecards procedure)</li></ul><h3>Running the Report</h3><p>1.Enter in reporting date range and select filters <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "expensemilrf.png",
+   "alt": "expensemilrf",
+   "width": 1000,
+   "height": 193,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to advance date range forward and backwards by pay cycle dates</li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Departments</strong><ul><li>Include or exclude departments<ul><li>Single click to include departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li><strong>Select Sort</strong><br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expensemilreportsort.jpg",
+   "alt": "expensemilreportsort",
+   "width": 205,
+   "height": 137,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 231,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Report displays</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "expensemileage2.jpg",
+   "alt": "expensemileage2",
+   "width": 954,
+   "height": 306,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Note: </strong>Option to export to excel by clicking on the</p>"
+  },
+  {
+   "type": "image",
+   "file": "exportoexcel.jpg",
+   "alt": "exportoexcel",
+   "width": 119,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>button</p><h2>Expense Report</h2><ul><li>Shows Expense requests timecards (including mileage)</li><li>Displays pending, approved, and uploaded timecards. Amounts recalculate at the time of the Upload Calendar Timecards procedure.</li><li>See <a href=\"{{PAGEBASE}}/upload_expense_timecards.aspx\">Upload Expense Timecards</a> on how to upload approved expense requests into expense timecards</li><li>Includes:</li><li>Employee</li><li>Date</li><li>Department</li><li>Job</li><li>Category</li><li>Vendor</li><li>Amount in dollars</li><li>Sales Type<ul><li><em>Must have Companies Admin Mileage \\ Expenses Setting:</em><br>\n<em> \"Can enter Sales Type on expense request\" enabled to display filter selection</em></li></ul></li></ul><h3>Running the Report</h3><ol><li>Enter in reporting date range and select filters</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "expensemilrf.png",
+   "alt": "expensemilrf",
+   "width": 1000,
+   "height": 193,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to advance date range forward and backwards by pay cycle dates</li><li><strong>Exclude Pending: </strong>Expenses still pending approval with not be shown on the report if option is checked</li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Departments</strong><ul><li>Include or exclude departments<ul><li>Single click to include departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedept.jpg",
+   "alt": "IncludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedept.jpg",
+   "alt": "ExcludeDept",
+   "width": 119,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all departments if none selected</li><li><strong>Select Sales Type</strong><ul><li>Include or exclude sales types<ul><li>Single click to include sales types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "inclusalestype.png",
+   "alt": "inclusalestype",
+   "width": 148,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude sales types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exclusalestype.png",
+   "alt": "exclusalestype",
+   "width": 143,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all sales types if none selected</li></ul><p><em>Note: Must have Companies Admin Mileage \\ Expenses Setting:</em><br>\n<em> \"Can enter Sales Type on expense request\" enabled to display filter selection</em></p><ul><li><strong>Select Sort</strong><ul><li>Employee</li><li>Job</li><li>Department</li><li>Expense Type</li><li>Date ascending</li><li>Date descending</li></ul></li></ul><p>2. Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "larego.jpg",
+   "alt": "larego",
+   "width": 231,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Report displays</p>"
+  },
+  {
+   "type": "image",
+   "file": "expensereport4.png",
+   "alt": "\"Can enter Sales Type on expense request\" enabled in Companies Admin",
+   "width": 770,
+   "height": 253,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>\"Can enter Sales Type on expense request\" enabled in Companies Admin</p><h2>Expense Request Report</h2><ul><li>Use to  review and track Expense requests</li><li>Includes:</li><li>Total request count</li><li>Total per employee (total will not display if sorting by \"All\" employees)<ul><li>Disapproved requests are not counted towards Amount Total</li><li>Expenses in parenthesis () are negative amounts</li></ul></li><li>Miles</li><li>Commute mileage for <a href=\"{{PAGEBASE}}/user_information.aspx\">Normal Commute</a></li><li>Amount dollars requested</li><li>Request date</li><li>Requested by</li><li>Date requested</li><li>Requested status</li><li>Employee note</li><li>Manager note (Copies from the employee note upon approval unless manager edits the note beforehand)</li></ul><h3>Running the Report</h3><ol><li>Select dates and employee</li></ol><ul><li>Select \"All\" to view all employees<ol><li>Select \"Go\" to display report</li><li>Report displays</li></ol></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "expenserequestreport.jpg",
+   "alt": "expenserequestreport",
+   "width": 1000,
+   "height": 586,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Expense Admin</h2>"
+  },
+  {
+   "type": "image",
+   "file": "expenseadminmenu.jpg",
+   "alt": "ExpenseAdminMenu",
+   "width": 376,
+   "height": 174,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Takes user to <a href=\"{{PAGEBASE}}/set_up.aspx\">Expense Admin</a> screen</li><li>Only visible by Admin users</li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "check-in-report",
+ "title": "Check In Report",
+ "source": "check-in-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view when providers checked into jobs and missed check in alerts user (consumer) has permission to view</li><li>Includes:<ul><li>Date</li><li>Time</li><li>Name of provider</li><li>Captured Source</li></ul></li></ul><h4>Running the Report</h4><ol><li>Select date range and Job</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "cv_checkinfilter.jpg",
+   "alt": "CV_CheckInFilter",
+   "width": 379,
+   "height": 88,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Displays report</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "cv_cir.jpg",
+   "alt": "CV_CIR",
+   "width": 378,
+   "height": 230,
+   "caption": ""
+  }
+ ]
+}

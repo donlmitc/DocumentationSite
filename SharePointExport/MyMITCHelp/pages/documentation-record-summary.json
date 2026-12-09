@@ -1,0 +1,91 @@
+{
+ "slug": "documentation-record-summary",
+ "title": "Documentation Record - Individual Summary Report",
+ "source": "documentation-record-summary.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Reports a summary of hours worked with a client</li><li>Data from attendance records</li><li>Includes:<ul><li>Agency Name</li><li>Dates</li><li>Client</li><li>Location</li><li>Medicaid #</li><li>TABS Program Code</li><li>TABS ID #</li><li>HCBS Waiver Enrolled status</li><li>Date</li><li>Start time</li><li>End time</li><li>Source</li><li>Employee PIN</li><li>Employee</li><li>Employee title</li><li>Primary Activity (If using <a href=\"{{PAGEBASE}}/documentation-record-summary.aspx\">Edit Documentation Plans</a>)</li><li>Service delivery time (hours)</li><li>Billing units</li></ul></li></ul><h3>Administrative Settings</h3><h3><strong>[docredindsumadmin1]</strong></h3><ul><li><strong>Report Link: </strong>Optional method to rename the link of the report on the Service Documentation Menu</li><li>The <strong>[save]</strong> must be clicked to save the Report Link</li><li><strong>New:</strong> Use to save a separate instance of this report</li><li><strong>Field Text: </strong>Use to change report labels</li><li><strong>RT: </strong>Optional method to rename the title of the report</li><li><strong>LBLAGNA - LBLWAEN:</strong> Option to change the labels on the reports</li><li><strong>DATE: </strong>Work date, option to change the label</li><li><strong>IN:</strong> Start time, option to change the label</li><li><strong>IN CID:</strong> Start time source, option to change the label</li><li><strong>OUT: </strong>Out time, option the change the label</li><li><strong>OUT CID:</strong> Out time source, option to change the label</li><li><strong>EMPID:</strong> Employee's PIN, option to change the label</li><li><strong>EMPLOYEE:</strong> Employee's last name, first name, option to change the label<ul><li>If enabled, Employee filter displays</li></ul></li><li><strong>TITLE: </strong>Employee's title, option to change the label</li><li><strong>PRMACT:</strong> Corresponding documentation plan's primary activity, option to change the label<ul><li>Use with <a href=\"{{PAGEBASE}}/documentation-record-summary.aspx\">Edit Documentation Plan</a> and Enable Activity Selection turned on</li></ul></li><li><strong>BILLHOURS:</strong> Billing hours, option to change the label</li><li><strong>BILLUNITS:</strong> Bill units, option to change the label</li><li><strong>SAVE</strong>: Click button to save any changes to admin settings</li><li><strong>RESET: </strong>Click to restore to default settings</li><li><strong>CANCEL:</strong> Click to close settings menu without saving changes</li></ul><h3>Running the Report</h3><p>1. Select date range and filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "indsummaryrf.jpg",
+   "alt": "indsummaryrf",
+   "width": 695,
+   "height": 262,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Divisions</strong><ul><li>Include or exclude divisions<ul><li>Single click to include divisions</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includedivision.jpg",
+   "alt": "includedivision",
+   "width": 112,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude divisions</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludedivision.jpg",
+   "alt": "excludedivision",
+   "width": 112,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all divisions if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 73,
+   "height": 12,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 69,
+   "height": 11,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "isd_summary.jpg",
+   "alt": "ISD_Summary",
+   "width": 1000,
+   "height": 427,
+   "caption": ""
+  }
+ ]
+}

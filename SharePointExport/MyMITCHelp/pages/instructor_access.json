@@ -1,0 +1,327 @@
+{
+ "slug": "instructor_access",
+ "title": "Instructor Access",
+ "source": "instructor_access.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "trainadmininstr.jpg",
+   "alt": "TrainAdminInstr",
+   "width": 324,
+   "height": 254,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Instructors:<ul><li>Access Training through Training Admin</li><li>Don’t see expired \\ expiring Training option</li><li>See all classes that have their name listed as the instructor</li><li>Can edit and copy classes, and approve registration for classes where they are assigned as the instructor</li><li>View employee roster for the classes where they are assigned as the instructor</li></ul></li></ul><h2>Training</h2>"
+  },
+  {
+   "type": "image",
+   "file": "traininginst.jpg",
+   "alt": "TrainingInst",
+   "width": 314,
+   "height": 190,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select course date to view more information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_63028b69.png",
+   "alt": "Instructor Access app1",
+   "width": 576,
+   "height": 428,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3> </h3><h4>Enrolled</h4><ul><li>Select \"Enrolled\" to see list of enrolled employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingenrollmentlist.jpg",
+   "alt": "TrainingEnrollmentList",
+   "width": 225,
+   "height": 212,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employees who have enrolled and are approved for the class are in green<ul><li>Employees who have enrolled, but have been rejected from taking the class are in red with a <strong>[rejectedsymbol]</strong></li><li>Employees with pending enrollment approval to take the class in yellow with a <strong>[pendingsymbol2]</strong></li><li>Once training is complete, includes employee's status<ul><li>Example: \"Passed\" or \"Rejected\"</li></ul></li></ul></li><li>Select Employee to edit employee's status<ul><li>Before class scheduled to occur</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_70b0c21f.png",
+   "alt": "Instructor Access App2png",
+   "width": 289,
+   "height": 424,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Update status to \"Rejected\"<ul><li>Update paid status<ul><li>Enter comment (optional)</li></ul></li><li>After class scheduled to occur</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_updatestatusafter.jpg",
+   "alt": "TCE_UpdateStatusAfter",
+   "width": 236,
+   "height": 287,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Update completion status<ul><li>Enter comment (optional)</li></ul></li></ul><h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4> </h4><h4>Employees Awaiting Approval</h4><ul><li>Lists employees with pending Training Class Enrollment requests</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingempappr.jpg",
+   "alt": "TrainingEmpAppr",
+   "width": 294,
+   "height": 96,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Approve\" or \"Reject\" to update employee's status</li></ul><h4>Edit Class</h4><ul><li>Select \"Edit Class\" to edit training class details<ul><li>Classes older than current date cannot be edited</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingclassmoreinfo.jpg",
+   "alt": "TrainingClassMoreInfo",
+   "width": 315,
+   "height": 694,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Back\" to return to previous screen</li></ul><h4>Copy Class</h4><ul><li>Select \"Copy Class\" to copy training class to create a new class<ul><li>Copies information, but not attendees</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "addnewtraining.jpg",
+   "alt": "AddNewTraining",
+   "width": 313,
+   "height": 694,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Today's Classes</h2><ul><li>Use to view today's training classes</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_todaysclass.jpg",
+   "alt": "TCE_TodaysClass",
+   "width": 438,
+   "height": 145,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select class to view more information and employee requests awaiting approval</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_694f4bd7.png",
+   "alt": "Instructor Access App 4",
+   "width": 541,
+   "height": 401,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select number under Registered or Approved to view list of employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_emplistdiversity.jpg",
+   "alt": "TCE_EmpListDiversity",
+   "width": 170,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Registered: </strong>Lists all employees registered, including unapproved requests for the class<ul><li><strong>Approved: </strong>Lists only employees with approved registration requests for selected class</li><li>Select employee to update status</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_cb0dbe06.png",
+   "alt": "Instructor Access App3",
+   "width": 287,
+   "height": 420,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Upcoming Classes</h2><ul><li>Use to view upcoming training classes</li><li>Displays trainings scheduled within 30 days</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_upcomingtr.jpg",
+   "alt": "TCE_UpcomingTr",
+   "width": 465,
+   "height": 198,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>View number of employees registered vs. number of employees approved</li><li>Select class to view more details</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_ca805023.png",
+   "alt": "Instructor Access 5",
+   "width": 576,
+   "height": 428,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select number under Registered or Approved to view list of employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_emplistdiversity.jpg",
+   "alt": "TCE_EmpListDiversity",
+   "width": 170,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Registered: </strong>Lists all employees registered including unapproved requests for the class<ul><li><strong>Approved: </strong>Lists only employees with approved registration requests for selected class</li><li>Select employee to update status</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_6ec45a80.png",
+   "alt": "Instructor Access 6",
+   "width": 296,
+   "height": 434,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Registrant's Awaiting Approval</h2>"
+  },
+  {
+   "type": "image",
+   "file": "training_awaitingapproval.jpg",
+   "alt": "Training_AwaitingApproval",
+   "width": 350,
+   "height": 122,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Lists classes with registrants awaiting approval</li><li>Select class to view class profile</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_6d9998cc.png",
+   "alt": "Instructor Access app 9",
+   "width": 586,
+   "height": 435,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select number under awaiting approval to view list of employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "tce_emplistdiversity.jpg",
+   "alt": "TCE_EmpListDiversity",
+   "width": 170,
+   "height": 209,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select employee to update status</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_006cde1e.png",
+   "alt": "Instructor 8",
+   "width": 293,
+   "height": 429,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h4>Employee Roster</h4><h4>•Lists roster of employees enrolled for Training Class (Approved enrollment status only)</h4><h4>oPrint Employee Roster with browser printing option</h4><h4>oSorts employees based on User Information &gt;  myProfile &gt;  Employee Sort</h4><h4>oUse to track:</h4><h4>▪Signatures, notes, or other information (in blank column)</h4><h4>▪Date Completed</h4><h4>▪Time Completed</h4><ul><li>Pass \\ Fail Indication<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeeroster.jpg",
+   "alt": "EmployeeRoster",
+   "width": 569,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Training Calendar</h2>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_fdbf2c1a.png",
+   "alt": "Instructor Access 1",
+   "width": 894,
+   "height": 570,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays the courses in which the user is listed as the instructor</li><li>Red = past course</li><li>Yellow = today's course</li><li>Green = upcoming course</li><li><strong>[Minus]</strong>= canceled course</li><li>Select course for more information</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_404f8196.png",
+   "alt": "Instructor Access app 10",
+   "width": 381,
+   "height": 414,
+   "caption": ""
+  }
+ ]
+}

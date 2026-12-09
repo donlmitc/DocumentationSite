@@ -1,0 +1,19 @@
+{
+ "slug": "task_scheduler_companies_admin_setting",
+ "title": "Task Scheduler",
+ "source": "task_scheduler_companies_admin_setting.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "ca_task.jpg",
+   "alt": "CA_Task",
+   "width": 534,
+   "height": 117,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Task Scheduler: </strong>If enabled, Task Scheduler is turned on</li><li><strong>Employees Can Link Attendance Records With Tasks: </strong>If enabled, employees can clock-in/out of specific tasks<ul><li>Use if task assigned to a different job</li></ul></li><li><strong>Allow Creating Custom Fields for Tasks: </strong>If enabled, managers can create custom fields when creating a master task</li><li><strong>Allow Creating Task Outside of Schedules: </strong>If enabled, tasks not tied to a schedule can be created<ul><li>Managers can add tasks directly through employee's timesheet</li></ul></li></ul>"
+  }
+ ]
+}

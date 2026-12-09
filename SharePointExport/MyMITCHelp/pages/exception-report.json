@@ -1,0 +1,139 @@
+{
+ "slug": "exception-report",
+ "title": "Exception Report",
+ "source": "exception-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view records with missing activity service documentation responses</li><li>Sorts by Staff</li><li>Includes:<ul><li>Employee</li><li>Date</li><li>Job PIN</li><li>Clock Out Time</li><li>Missing Activity Service Documentation</li></ul></li><li>Select <strong>[SDIcon]</strong>  to view and edit Service Documentation responses</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "sdresponse.jpg",
+   "alt": "SDResponse",
+   "width": 303,
+   "height": 713,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Running the Report</h3><p>1. Enter date range and select filters</p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_dc7e64f5.png",
+   "alt": "Exception report filter 1",
+   "width": 834,
+   "height": 239,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select data range</li><li><strong>Select Staff: </strong>Check individual staff members to view records for select Staff only<ul><li>Include or exclude staff<ul><li>Single click to include staff</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 121,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude staff</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Staff Departments: </strong>Check individual Staff Departments to view records for select Staff Departments only<ul><li>Include or exclude Staff Departments<ul><li>Single click to include Staff Departments</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exceptionreportinclude_zoom64.png",
+   "alt": "ExceptionReportinclude",
+   "width": 86,
+   "height": 18,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Staff Departments</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exceptionsexclude_zoom65.png",
+   "alt": "Exceptionsexclude",
+   "width": 83,
+   "height": 15,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Staff Departments if none selected</li><li><strong>Select Locations: </strong>Check individual Locations \\ Clients  to view records for select Locations  Clients only<ul><li>Include or exclude Locations \\ Clients<ul><li>Single click to include Locations \\ Clients</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_24c4573d.png",
+   "alt": "ER Locations 1",
+   "width": 122,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude Locations \\ Clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "erfilter2_zoom64.png",
+   "alt": "ERfilter2",
+   "width": 122,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all Locations \\ Clients if none selected</li></ul><p>2. Select \"Go\"</p>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>3. Displays report</p>"
+  },
+  {
+   "type": "image",
+   "file": "exceptionreport.jpg",
+   "alt": "ExceptionReport",
+   "width": 602,
+   "height": 167,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>NOTE: </strong>Excludes activities with passed end date in Job Client Activities in MITC</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_9247db11.jpg",
+   "alt": "JobClientAct_End Date",
+   "width": 482,
+   "height": 293,
+   "caption": ""
+  }
+ ]
+}

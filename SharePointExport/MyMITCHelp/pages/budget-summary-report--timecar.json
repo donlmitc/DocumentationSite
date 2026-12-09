@@ -1,0 +1,79 @@
+{
+ "slug": "budget-summary-report--timecar",
+ "title": "Budget Summary Report (Timecards)",
+ "source": "budget-summary-report-(timecar.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Compares schedule to budgets and actual hours worked</li><li>Data from timecards database</li><li>Sort by:<ul><li>Job</li><li>Actual Time</li><li>Actual Variance</li></ul></li><li>Includes:<ul><li>Job code</li><li>Job location</li><li>Budget</li><li>Actual (Actual hours)</li><li>Variance (Budget - Actual hours)</li></ul></li></ul><h3>Running the Report</h3>"
+  },
+  {
+   "type": "image",
+   "file": "bst_filter.jpg",
+   "alt": "BST_Filter",
+   "width": 677,
+   "height": 361,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use &lt; &gt; to select date range</li><li><strong>Select Jobs: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 81,
+   "height": 13,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 76,
+   "height": 12,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Pay Types: </strong>Check individual pay types to view schedules for select pay types only<ul><li>Include or exclude pay types<ul><li>Single click to include pay types</li><li>Double click to exclude pay types</li></ul></li><li>Displays all pay types if none selected</li></ul></li><li>Select sort order</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "bsrtc_filter.jpg",
+   "alt": "BSRTC_Filter",
+   "width": 238,
+   "height": 104,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Go\" to display report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "go.jpg",
+   "alt": "Go",
+   "width": 234,
+   "height": 41,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays report</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "bsrtc_report.jpg",
+   "alt": "BSRTC_Report",
+   "width": 444,
+   "height": 153,
+   "caption": ""
+  }
+ ]
+}

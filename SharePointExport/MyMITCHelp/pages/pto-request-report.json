@@ -1,0 +1,155 @@
+{
+ "slug": "pto-request-report",
+ "title": "PTO Request Report",
+ "source": "pto-request-report.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to  review and track PTO requests</li><li>Includes:<ul><li>Total request count</li><li>Pay Type</li><li>Job will only display if entered in the PTO request</li><li>Time in will only display if entered in the PTO request</li><li>Time out will only display if entered in the PTO request</li><li>Hours</li><li>Request date</li><li>Requested by</li><li>Date requested</li><li>Requested status</li><li>Employee note</li><li>Manager note</li></ul></li><li>Note: for Job, Time in, and Time out the ability to choose these options must be turned on in the related <a href=\"{{PAGEBASE}}/companies_admin.aspx\">Companies Admin</a> settings to display on the report</li></ul><h3>Running the Report</h3><ul><li>Select dates, Sort, and filter by Employees, Jobs, Pay Type, and/or Select Status<br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptorequestfilter.jpg",
+   "alt": "ptorequestfilter",
+   "width": 1000,
+   "height": 232,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Sort</strong></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptoselectsort.jpg",
+   "alt": "PTOselectsort",
+   "width": 227,
+   "height": 94,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Request Date - sort requests the dates of the requests<ul><li>Approve Date - sort requests by the date and time the requests were approved<ul><li>Pending Requests sort first</li></ul></li></ul></li><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Pay Types </strong><ul><li>Include or exclude pay types<ul><li>Single click to include pay types</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectpaytype1.jpg",
+   "alt": "selectpaytype1",
+   "width": 101,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude pay types</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludepaytype.jpg",
+   "alt": "excludepaytype",
+   "width": 102,
+   "height": 22,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all pay types if none selected</li><li><strong>Select Statuses</strong><ul><li>Include or exclude statuses<ul><li>Single click to include statuses</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectstatus.jpg",
+   "alt": "selectstatus",
+   "width": 78,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude statuses</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludestatuses.jpg",
+   "alt": "excludestatuses",
+   "width": 73,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all statuses if none selected<ul><li><strong>Approved: </strong>PTO requests that have been approved, but NOT created into timecards<ul><li><strong>Deleted: </strong>PTO requests that were deleted after they have been approved</li></ul></li></ul></li></ul><p>- The user listed under requested status approved the original request, not necessarily the user who approved the request for deletion</p><ul><li><strong>Approved - Timecard Created:</strong> are PTO requests that have been approved and have been created into a timecard through <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/upload_calendar_timecards.htm\">Upload Calendar Timecards</a> procedure<ul><li><strong>Pending:</strong> PTO requests that are still waiting for approval<ul><li><strong>Disapproved:</strong> PTO request that have been disapproved</li><li><strong>Split:</strong> PTO requests that have been</li></ul></li></ul></li><li>Select \"Go\" to display report</li></ul><p><strong>[GoSmall]</strong></p><ul><li>Report displays</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "ptorequestreport2_zoom45.png",
+   "alt": "PTOrequestreport2",
+   "width": 1000,
+   "height": 202,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "exportoexcel2.jpg",
+   "alt": "exportoexcel2",
+   "width": 138,
+   "height": 27,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to export report results to Excel .xls file</p>"
+  }
+ ]
+}

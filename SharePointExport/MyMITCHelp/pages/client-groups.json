@@ -1,0 +1,151 @@
+{
+ "slug": "client-groups",
+ "title": "Client Groups",
+ "source": "client-groups.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "gsd_cg.jpg",
+   "alt": "GSD_CG",
+   "width": 320,
+   "height": 221,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to build groups of clients to be used in Group Service Documentation (ISD) entry pages: Service Groups, Service Entry by Client Group, and Service Entry by Client<ul><li>Activity Documentation Managers may only set up Clients Groups for clients they are granted in Staff Admin<ul><li>It is recommended  Activity Documentation Managers to create their own Client Groups</li></ul></li><li>Activity Documentation Admins may set up client groups for all clients (as an admin) and create Public Groups<ul><li><u>Public Groups</u>: Client Groups that all activity documentation users may use viewing all clients within the group, including clients not assigned in Staff Admin; Public Groups <em>override</em> Staff Admin permissions</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "employeegroups.jpg",
+   "alt": "EmployeeGroups",
+   "width": 272,
+   "height": 97,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[clientgroupadd]</strong>to add a new group or select a group to make edits</li></ul><p>1. Enter group name and select <strong>[smallgo2]</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "cg_new.jpg",
+   "alt": "CG_New",
+   "width": 316,
+   "height": 101,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>2. Create group</p><ul><li>Activity Documentation Admins may make a Client Group a Public Group by select \"Make Public\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsd_cg.jpg",
+   "alt": "GSD_CG",
+   "width": 320,
+   "height": 221,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Clients: </strong>Select clients and select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cgadd.jpg",
+   "alt": "cgadd",
+   "width": 57,
+   "height": 60,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>To search for specific clients, use the search by typing client's name or code and selecting <strong>[smallgo2]</strong></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gc_selectclients.jpg",
+   "alt": "GC_SelectClients",
+   "width": 350,
+   "height": 201,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Client added to \"Selected List\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cg_clientlist.jpg",
+   "alt": "CG_ClientList",
+   "width": 352,
+   "height": 114,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Delete]</strong>to remove employee from list</li><li><strong>Select Location: </strong>Select Job to add clients assigned that have the Job assigned as their Home Job in MITC RS2 and select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cgadd.jpg",
+   "alt": "cgadd",
+   "width": 57,
+   "height": 60,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>To search for specific Jobs, use the search by typing client's name or code and selecting <strong>[smallgo2]</strong></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cg_selectlocation.jpg",
+   "alt": "CG_SelectLocation",
+   "width": 341,
+   "height": 207,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employees added to \"Selected List\" color coded by Job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cg_joblist.jpg",
+   "alt": "CG_JobList",
+   "width": 345,
+   "height": 358,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[Delete]</strong>next to job to remove job and employees from list<ul><li><strong>Note: </strong>Job must be removed in order to remove employees associated with selected job<ul><li>Use <strong>[SearchIcon]</strong> to assign Default Service to Client for that particular Client Group or use type to search</li><li><strong>Note:</strong> This default overrides Group Default and service assigned to the client's employee file in Service Groups, Service Entry by Client, and Service Entry by Client Group</li></ul></li></ul></li><li><strong>Selected List: </strong>Displays list of selected clients</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "cg_joblist.jpg",
+   "alt": "CG_JobList",
+   "width": 345,
+   "height": 358,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Save1]</strong>to save clients to the client group<ul><li>Use <strong>[DownArrow]</strong>to view client information</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empgroup_clientinfo.jpg",
+   "alt": "EmpGroup_ClientInfo",
+   "width": 336,
+   "height": 177,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Title: Assigned to client in employee file in MITC RS2<ul><li>Department: Assigned to client in employee file in MITC RS2<ul><li>Service: Assigned  Sales Type in client's in employee file in MITC RS2</li><li>Room: From Staff Admin</li></ul></li></ul></li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "activity-average-reseponse-location-isd",
+ "title": "Activity Average Response and Trend Report by Location",
+ "source": "activity-average-reseponse-location-isd.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to view averages of Yes/No and Numerical responses to activities for Individual Service Documentation (ISD) by location</li><li>Does not include hourly responses to activity codes</li><li><strong>Select Report options:</strong></li><li><strong>Sort options:</strong></li><li>Job</li><li>Activity</li><li><strong>When Sorting by Job Includes:</strong></li><li>Average Activity Numeric Rating by Job</li><li>Average Activity Yes Percentage by Job</li><li>Activity Average Response Detail by Job</li><li><strong>When Sorting by Activity Includes: </strong></li><li>Average Activity Numeric Rating by Activity</li><li>Average Activity Yes Percentage by Activity</li><li>Activity Average Response Detail by Activity</li><li><strong>Trend Report options will display individually for Average Numeric Response and Average Yes Response:</strong></li></ul><p><u>No Trend Report</u></p><p>- Trend report will not display</p><p>- Date range will not automatically adjust</p><p><u>Weekly Trend Report</u></p><p>- Displays the average response over the period of time selected</p><p>- Start Date will automatically adjust to the closest day of week start selected in the Time and Attendance Control File</p><p>- End Date will automatically adjust to the closest day of week end selected in the Time and Attendance Control File</p><p>- Date range will automatically adjust to include full weeks of time in the range of time selected</p><p>- Report will only display if there are at least 3 data points to use, example: if only 2 weeks have data during the 6 week period entered the report will not display</p><p>- Report omits date ranges that do not include activity Yes/No and/or numerical responses</p><p><u>Monthly Trend Report </u></p><p>-  Displays the average response over the period of time selected</p><p>- Start Date will automatically adjust to first day of the month</p><p>- End Date will automatically adjust to last day of the month</p><p>- Date range will automatically adjust to include all full months of time in the range of time selected</p><p>- Report will only display if there are at least 3 data points to use, example: if only 2 months have data during the 6 month period entered the report will not display</p><p>- Report omits date ranges that do not include activity Yes/No and/or numerical responses</p><p>Running the Report Sorted by Job</p><h4>Sort Options</h4><h4><strong>[sortoptionsjob1]</strong></h4><h4> </h4><h4>Average Numeric Rating by Job (Bar Graph)</h4><h4><strong>[averagebyjob]</strong></h4><ul><li>Hovering over each of the bar graphs will display the job's name, job number, and average numerical response</li></ul><h4>Average Service Yes Response Percentage by Job (Bar Graph)<br>\n<strong>[yespercentagejob1]</strong></h4><ul><li>Hovering over each of the bar graphs will display the job's name, job number, and average yes response percentage</li></ul><h4> </h4><h4> </h4><h4>Service Average Response Detail by Job (Table)</h4><h4><strong>[servavgre]</strong></h4><h4> </h4><h3> </h3><h3> Running the Report Sorted by Activity</h3><h4>Sort Options</h4><h4><strong>[sortact]</strong></h4><h4> </h4><h4>Average Service Numeric Rating by Activity (Bar Graph)</h4>"
+  },
+  {
+   "type": "image",
+   "file": "avgseract.jpg",
+   "alt": "avgseract",
+   "width": 582,
+   "height": 316,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Hovering over each of the bar graphs will display the activity's name, activity number, and average numerical response</li></ul><h4>Average Service Yes Response Percentage by Activity (Bar Graph)<br>\n<strong>[avgyes]</strong></h4><ul><li>Hovering over each of the bar graphs will display the activity's name, activity number, and average yes response percentage</li></ul><h4>Service Average Response Detail by Activity (Table)<br>\n<strong>[avgacttable]</strong><br>\n<strong>[avgacttable2]</strong></h4>"
+  }
+ ]
+}

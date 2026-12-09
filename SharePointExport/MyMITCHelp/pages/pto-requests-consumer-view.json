@@ -1,0 +1,23 @@
+{
+ "slug": "pto-requests-consumer-view",
+ "title": "PTO Requests",
+ "source": "pto-requests-consumer-view.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to approve or reject PTO requests</li><li>User can only view requests for Jobs assigned in Staff Admin &gt;  Consumer View</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "consumerviewpto.jpg",
+   "alt": "consumerviewpto",
+   "width": 230,
+   "height": 514,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Sorts by employee and date</li><li>All pending PTO requests display</li><li>Select <strong>[employeecheckcv]</strong> next to employee code and name to select all pending requests for that user</li><li>Select <strong>[datecheckcv]</strong> next to the date of the request to individually select the request</li><li>Optionally enter Note to be attached to approval &gt; rejection record</li><li>PTO requests approved &gt; rejected through Consumer Manager View are tracked through the <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/timecards.htm\">PTO request report</a> on <a href=\"https://mitcsoftware.com/documentation/MyMITCMobile/managers.htm\">Manager Dashboard</a></li></ul>"
+  }
+ ]
+}

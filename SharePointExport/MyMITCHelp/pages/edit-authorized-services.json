@@ -1,0 +1,227 @@
+{
+ "slug": "edit-authorized-services",
+ "title": "Edit Authorized Services",
+ "source": "edit-authorized-services.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<ul><li>Use to create &gt; edit documentation plans for Group Service Documentation (ISD)</li><li>Accessible to Activity Documentation Admins and Activity Documentation Managers with Edit Documentation Plan checked in Staff Admin &gt;  Activity Documentation<ul><li>If user is an Activity Documentation Admin user has access to all Authorized Plans</li><li>If user is an Activity Documentation Manager with Edit Documentation Plan user has access to Authorized Plans assigned through Primary Manager ID or Activity Documentation Manager Jobs permissions<ul><li>See <a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">Related Staff Admin Permissions</a> for details</li></ul></li></ul></li><li>Uses Group Billing Activities from MITC RS2 &gt; Timekeeping &gt; Group Billing (<a href=\"https://mitcsoftware.com/documentation/GroupBilling/other_files.htm\">documentation</a>)<ul><li>Selected Activities will not prompt for individual note entry if Disable Activity Note is enabled in MITC RS2 &gt; Timekeeping &gt; Time &amp; Attendance &gt; Activity Codes</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_7f1e7dee.png",
+   "alt": "disable note activity",
+   "width": 631,
+   "height": 561,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Activity Responses will display as normal but will not prompt for additional note entry<ul><li><strong>Note:</strong> Compatible with <a href=\"{{PAGEBASE}}/web_clock.aspx\">Documentation Notes Required at Clock-out</a> admin settings</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_cae5e6fc.png",
+   "alt": "disabled note",
+   "width": 920,
+   "height": 148,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>All Authorized Services display including past, current, and future plans (Uses Authorization Start Date 1 - End Date 1)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editauthorizedservices.jpg",
+   "alt": "editauthorizedservices",
+   "width": 838,
+   "height": 546,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Viewing and Reordering Authorized Service Activities</h3><ol><li>Search for an Authorization by entering the client's name or code, Sales Type's description or code, or Program's description or code and select <strong>[smallbluego]</strong></li></ol><p>2.Scroll through Authorization to find the specific authorization <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "viewauthorizedservices2.png",
+   "alt": "viewauthorizedservices2",
+   "width": 715,
+   "height": 183,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select the Authorization to view it's Authorized Service Activities</li></ol><p>4. Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "gomedium.jpg",
+   "alt": "GoMedium",
+   "width": 69,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>The selected authorization corresponding Authorized Service Activities display</li></ol><p>i.The Activity displays the Activity Code and Description or the optional Activity Description entered through the additional editing options <strong>[bluepencil]</strong><br></p>"
+  },
+  {
+   "type": "image",
+   "file": "viewauthorizedservices3.png",
+   "alt": "viewauthorizedservices3",
+   "width": 838,
+   "height": 542,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>5.Select the <strong>[downarrow2]</strong> to view additional information per activity including Activity Code, Description, and Days Not to Prompt <br></p>"
+  },
+  {
+   "type": "image",
+   "file": "gsdactivitydetail.png",
+   "alt": "gsdactivitydetail",
+   "width": 803,
+   "height": 65,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select  <strong>[dparrows]</strong> to reorder Activities; the order of the activities represents the documentation prompt order for all Group Service Documentation (ISD) entry pages</li></ol><h3>Editing Authorized Service Activities</h3><ul><li>Review the following for <a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">updating</a>, editing activities, <a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">adding</a> activities, <a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">saving</a> changes, and <a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">deleting</a> activities from GSD Authorization service plans<ol><li>Select the Authorization</li></ol></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "viewauthorizedservices3.png",
+   "alt": "viewauthorizedservices3",
+   "width": 838,
+   "height": 542,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li><strong>Update</strong> any of the existing information per activity by selecting the <strong>[bluepencil]</strong></li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "gsdchangeactivity.png",
+   "alt": "gsdchangeactivity",
+   "width": 243,
+   "height": 379,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[bluesearch]</strong> to change the activity<ol><li>Enter an additional Activity Description to display in Edit Authorized Services, and entering Group Service Documentation (ISD)<ol><li>Up to 120 characters</li><li>Days not to Prompt: Select days not to prompt the specific activity<ol><li>Mon = Monday, Tue = Tuesday, Wed = Wednesday, Thu = Thursday, Fri = Friday, Sat = Saturday, Sun = Sunday</li></ol></li><li>Start Date: Enter Start Date for the activity to be prompted in MM &gt; DD &gt; YYYY format</li><li>End Date: Enter End Date for the activity to be prompted in MM &gt; DD &gt; YYYY format<ol><li>Activities without a Start Date and End Date are prompted throughout the entire authorization<ol><li>Start Date and End Date must be within the Authorization date range</li><li>Start Date must be before End Date &gt;  End Date must be after Start Date</li></ol></li></ol></li></ol></li></ol></li></ol><p><em>Note: If invalid data is attempted to be saved <a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">error message(s)</a> display </em></p><p>1.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "save5.png",
+   "alt": "save5",
+   "width": 63,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to save any changes <br></p><ol><li>Select <strong>[greenplus2]</strong> to <strong>add</strong> an Activity</li></ol>"
+  },
+  {
+   "type": "image",
+   "file": "gsdaddact.png",
+   "alt": "gsdaddact",
+   "width": 231,
+   "height": 371,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ol><li>Select <strong>[bluesearch]</strong> to select the activity<ol><li>Enter an additional Activity Description to display in Edit Authorized Services, and entering Group Service Documentation (ISD)<ol><li>Up to 120 characters</li><li>Days not to Prompt: Select days not to prompt the specific activity<ol><li>Mon = Monday, Tue = Tuesday, Wed = Wednesday, Thu = Thursday, Fri = Friday, Sat = Saturday, Sun = Sunday</li></ol></li><li>Start Date: Enter Start Date for the activity to be prompted in MM &gt; DD &gt; YYYY format</li><li>End Date: Enter End Date for the activity to be prompted in MM &gt; DD &gt; YYYY format<ol><li>Activities without a Start Date and End Date are prompted throughout the entire authorization<ol><li>Start Date and End Date must be within the Authorization date range</li><li>Start Date must be before End Date &gt;  End Date must be after Start Date</li></ol></li></ol></li></ol></li></ol></li></ol><p><em>Note: If invalid data is attempted to be saved <a href=\"{{PAGEBASE}}/edit-authorized-services.aspx\">error message(s)</a> display </em></p><p>3.Select</p>"
+  },
+  {
+   "type": "image",
+   "file": "save5.png",
+   "alt": "save5",
+   "width": 63,
+   "height": 23,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to <strong>save</strong> the new activity added to the Authorized Plan</p><p>5.Select<strong>[bluepencil]</strong> next to a specific activity then</p>"
+  },
+  {
+   "type": "image",
+   "file": "deleteword.jpg",
+   "alt": "deleteword",
+   "width": 70,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to <strong>delete</strong> an activity from the Authorized Service Plan</p><p>a.No additional warning is provided, once</p>"
+  },
+  {
+   "type": "image",
+   "file": "deleteword.jpg",
+   "alt": "deleteword",
+   "width": 70,
+   "height": 28,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>is selected the activity is immediately removed from the plan</p><h4>Error Messages for Invalid Entry</h4><ul><li>Error messages display if incorrect information entered<ul><li>If Activity is blank upon saving; example</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdblankactivity.png",
+   "alt": "gsdblankactivity",
+   "width": 238,
+   "height": 387,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Start and/or End Date entered is invalid; example</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdbaddates4.png",
+   "alt": "gsdbaddates4",
+   "width": 236,
+   "height": 404,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Start Date and/or End Date entered is not within the Authorization Start and End Date; example</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdbaddates2.png",
+   "alt": "gsdbaddates2",
+   "width": 233,
+   "height": 425,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Start Date entered is after End Date and/or End Date entered is before Start Date; example</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "gsdbaddates.png",
+   "alt": "gsdbaddates",
+   "width": 235,
+   "height": 409,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><em><strong>Note</strong></em><em>: Start and End Dates for Activities are not required </em></p>"
+  }
+ ]
+}

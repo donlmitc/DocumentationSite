@@ -1,0 +1,123 @@
+{
+ "slug": "hr_manager",
+ "title": "HR Manager",
+ "source": "hr_manager.htm",
+ "blocks": [
+  {
+   "type": "image",
+   "file": "hrmanager_home.jpg",
+   "alt": "HRManager_Home",
+   "width": 337,
+   "height": 463,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Training Codes</h2><ul><li>Use to create training codes</li><li>Located Human Resources\\HR Manager\\Files\\Training</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "trainingcodes.jpg",
+   "alt": "Located: MITC\\HR Manager\\Files\\Training",
+   "width": 458,
+   "height": 329,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Located: MITC\\HR Manager\\Files\\Training</p><ul><li>Enter 3 digit training code</li><li>Enter description</li><li>Only available in MITC desktop application</li><li>Enter days: training to be taken within NN days of hiring<ul><li>Must be entered to use with \"Update Trainings from Title\" in Employees &gt; HR Info</li></ul></li><li>Enter standard hours for training</li><li>Enter number of Days Valid<ul><li>If Days Valid does not equal zero, Date Expires automatically calculates in Training History using Date Taken as reference</li></ul></li><li>Enter Training Notes<ul><li>Training Notes will automatically populate to Training History when Training Code is assigned</li></ul></li><li>Use with <a href=\"https://mitcsoftware.com/documentation/HRManager/training_history.htm\">Training Class History</a></li><li>Use with <a href=\"https://mitcsoftware.com/documentation/HRManager/update_trainings_from_title.htm\">Update Trainings from Title</a> procedure</li></ul><h2>Training Class</h2><ul><li>Use to create new Training Class</li><li>Located Human Resources\\HR Manager\\Files\\Training Class</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hr_trainingclass.jpg",
+   "alt": "HR_TrainingClass",
+   "width": 514,
+   "height": 538,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Fields</h3><ul><li><strong>Training Class:</strong> Enter class name</li><li><strong>Training Code:</strong> Select training code</li><li><strong>Location:</strong> Enter class location</li><li><strong>Class Date (1-4):</strong> Enter class dates</li><li><strong>Start Time:</strong> Enter time class begins</li><li><strong>End Time:</strong> Enter time class ends</li><li><strong>Duration of Class:</strong> Enter length of class (in hours)</li><li><strong># of Days Valid:</strong> Enter number of days training is valid</li><li><strong>Min. Class size: </strong>Enter minimum number of registrants needed</li><li><strong>Max Class size: </strong>Enter maximum number of registrants allowed</li><li><strong>Publication Date: </strong>Enter date for training to be published to training calendar</li><li><strong>Close Registration:</strong> Enter number of days before class starts to end registration</li><li><strong>Payment Required:</strong>  If checked, marks payment required in record</li><li><strong>Status Closed:</strong> Registration closed if checked<ul><li>Employees can no longer register if checked</li></ul></li><li><strong>Class Canceled:</strong> Class marked canceled if checked</li><li><strong>Class Canceled Alert Gone Out:</strong> If checked, eNotify alert has been sent (Not available on myMITC)</li></ul><h2>Training Class Enrollment</h2><ul><li>Use to view \\ update training records</li></ul><h3>Edit By Employee</h3>"
+  },
+  {
+   "type": "image",
+   "file": "hr_editbyemployee.jpg",
+   "alt": "HR_EditByEmployee",
+   "width": 529,
+   "height": 370,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Class: Select class description</li><li>Date 1</li><li>Date 2</li><li>Date 3</li><li>Date 4</li><li>Start time</li><li>End time</li><li>Location</li><li>Status<ul><li>Passed</li><li>Failed</li><li>Incomplete</li><li>No Show</li></ul></li><li>Paid<ul><li>Yes</li><li>No</li><li>Voucher</li><li>Not Required</li></ul></li><li>Comment (Optional)</li><li>Employee Notified (eNotify alert sent if checked)</li></ul><h3>Edit by Class</h3>"
+  },
+  {
+   "type": "image",
+   "file": "hr_editbyclass.jpg",
+   "alt": "HR_EditByClass",
+   "width": 530,
+   "height": 342,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Employee # (Employee code)</li><li>Employee name</li><li>Status<ul><li>Passed</li><li>Failed</li><li>Incomplete</li><li>No Show</li></ul></li><li>Paid<ul><li>Yes</li><li>No</li><li>Voucher</li><li>Not Required</li></ul></li><li>Comment (Optional)</li><li>Employee Notify (eNotify alert sent if checked)</li></ul><h2>Training History</h2><h3>Control File Settings</h3>"
+  },
+  {
+   "type": "image",
+   "file": "hr_controlfile.jpg",
+   "alt": "HR_ControlFile",
+   "width": 539,
+   "height": 347,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Track Training History with Training Classes:</strong> Adds Training History related fields to Training Classes screen</li><li><strong>Update All Training records to Training History (any Status by Empty):</strong> Auto-updates Training History after \"Status\" updated in Training Class Enrollment</li></ul><h3>Training History Fields</h3>"
+  },
+  {
+   "type": "image",
+   "file": "hr_traininghistory.jpg",
+   "alt": "HR_TrainingHistory",
+   "width": 550,
+   "height": 354,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use to add \\ edit Training history record manually by individual record</li><li><strong>Employee:</strong> Select employee name</li><li><strong>Training Code:</strong> Select training code</li><li><strong>Date Taken:</strong> Enter training date</li><li><strong>Date Expires:</strong> Enter date training expires (Leave blank for no expiration)</li><li><strong>Comment:</strong> Status if Training History auto-populates</li><li><strong>Comment 2:</strong> Enter additional comments</li><li><strong>Hours:</strong> Length of training</li><li><strong>Score:</strong> Enter score</li></ul><h3>Training History Views</h3><ul><li><strong>Training History:</strong> Use to add \\ edit individual records</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hr_traininghistory.jpg",
+   "alt": "HR_TrainingHistory",
+   "width": 550,
+   "height": 354,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Employee Grid:</strong> Use to add \\ edit records by employee</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hr_employeegrid.jpg",
+   "alt": "HR_EmployeeGrid",
+   "width": 550,
+   "height": 354,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Training Code Grid:</strong> Use to add \\ edit records by training code</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "hr_trainingcodegrid.jpg",
+   "alt": "HR_TrainingCodeGrid",
+   "width": 575,
+   "height": 370,
+   "caption": ""
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "slug": "visual_schedules",
+ "title": "Visual Schedules",
+ "source": "visual_schedules.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>Visual View</h2>"
+  },
+  {
+   "type": "image",
+   "file": "jobschedvis.jpg",
+   "alt": "JobSchedVis",
+   "width": 932,
+   "height": 371,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h3>Introduction</h3><ul><li>Use to view schedules in a \"graph\" for</li><li>Includes:<ul><li>Job code</li><li>Job location</li><li>Employee code</li><li>Employee name</li><li>Colored bars represent scheduled shifts<ul><li>Displays colors assigned to schedule</li><li>Default colors if none assigned<ul><li>Purple = Shift has past</li><li>Green = Upcoming shift</li><li>Purple and green = Current shift</li><li>Red = Open shift</li></ul></li><li><strong>Note: </strong>Does not display sales type colors</li></ul></li><li>Red line indicates current day and time</li><li><a href=\"{{PAGEBASE}}/job_schedules.aspx\">Availability Criteria</a></li></ul></li><li>Available actions<ul><li>Append</li><li>Edit shifts</li><li>Advanced replace</li></ul></li></ul><h3> </h3><h3>Filter and Sort Schedules</h3>"
+  },
+  {
+   "type": "image",
+   "file": "visualviewfilter.jpg",
+   "alt": "VisualViewFilter",
+   "width": 754,
+   "height": 248,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Select Dates: </strong>Select schedule date range<ul><li>Use &lt; &gt; to move date range forward and backwards a week</li></ul></li><li><strong>Select Sort:</strong> Select sort order<ul><li>Job/Employee</li><li>Employee/Job</li><li>Employee</li></ul></li><li><strong>View Open Schedules:</strong> If checked, only open shifts display</li><li><strong>Spreadsheet View: </strong>If checked, view schedules in table format</li><li><strong>Visual View: </strong>If checked, view schedules in graph format</li><li>Select \"Go\" to display schedules</li><li><strong>Select Employees: </strong>Check individual employees to view schedules for selected employees only<ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 170,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 166,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs: </strong>Check individual jobs to view schedules for select jobs only<ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 146,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 146,
+   "height": 21,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li></ul><h3>Append</h3><ul><li>Use to add a shift</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "appendshift1.jpg",
+   "alt": "AppendShift1",
+   "width": 356,
+   "height": 498,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>Job: </strong>Select Job<ul><li><strong>Date: </strong>Select date</li><li><strong>Shift:</strong> Enter shift #</li><li><strong>Start:</strong> Enter start time</li><li><strong>End:</strong> Enter end time</li><li><strong>Employee: </strong>Select employee or leave empty for open shift<ul><li><em><strong>Note:</strong></em> If an employee is scheduled for a job that is not included in <a href=\"{{PAGEBASE}}/web_clock_restrictions.aspx\">Employee Job Validations</a> the job it is still added to the employee's job selection for Web Clock, VOIP, and attendance requests</li></ul></li><li>Use quotations around entered information for exact matches</li><li>Ex: Under the Select Employees, Search \"2000\" would match to an employee with Employee Code 2000</li><li><strong>Set as Open Shift: </strong>Removes selected employee from shift<ul><li>Shift will display as an open shift</li></ul></li><li><strong>Pay Type:</strong> Select pay type</li><li><strong>Pay Rate: </strong>Select pay rate</li><li><strong>Sales Type: </strong>Select sales type</li><li><strong>Department:</strong> Select Department</li><li><strong>Status: </strong>Comment field</li><li><strong>Expenses:</strong> Enter expenses if appropriate</li><li><strong>Amount: </strong>Enter flat amount if appropriate</li><li><strong>Comment:</strong> Enter comment</li><li><strong>Color: </strong>Select color to display</li></ul></li></ul><h3>Edit Shift</h3>"
+  },
+  {
+   "type": "image",
+   "file": "js_vvedit.jpg",
+   "alt": "JS_VVEdit",
+   "width": 855,
+   "height": 68,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select colored bar to edit shift</li><li>Make changes and select save</li></ul><h3>Advanced Replace</h3><ul><li>Select employee name to access \"Advanced Replace\" menu</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "js_vvedit.jpg",
+   "alt": "JS_VVEdit",
+   "width": 855,
+   "height": 68,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select \"Advanced Replace\"</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "advreplace.jpg",
+   "alt": "AdvReplace",
+   "width": 241,
+   "height": 123,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select replacement employee and criteria<ul><li>Go to <strong>[availemployees]</strong> (Available Employees), then<a href=\"https://mitcsoftware.com//documentation/MyMITCMobile/availability_criteria.htm\"> Availability Criteria</a> to open</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "schdadancedreplace2_zoom61.png",
+   "alt": "Schdadancedreplace2",
+   "width": 420,
+   "height": 301,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li><strong>With: </strong>Employee to be assigned to shifts</li><li><strong>Include Jobs: </strong>Jobs included in procedure</li><li><strong>Shifts: </strong>Shift number included in procedure</li><li><strong>Days: </strong>Select days to be included in procedure<ul><li>Example: If Monday is selected, only replaces employee on shifts scheduled on Mondays</li></ul></li><li><strong>Include Saved Schedules: </strong>If checked, updates saved schedules</li><li><strong>After Date: </strong>Start date for procedure<ul><li>Example: If date = 07/12/2016, employee replaced on all schedules after 07/12/2016</li></ul></li></ul><h3> </h3><p><em><strong>Note:</strong></em> If an employee is scheduled for a job that is not included in <a href=\"{{PAGEBASE}}/web_clock_restrictions.aspx\">Employee Job Validations</a> the job it is still added to the employee's job selection for Web Clock, VOIP, and attendance requests</p>"
+  }
+ ]
+}

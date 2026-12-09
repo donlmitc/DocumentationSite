@@ -1,0 +1,667 @@
+{
+ "slug": "web_clock_restrictions",
+ "title": "Web Clock Validations & Restrictions",
+ "source": "web_clock_restrictions.htm",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h2>Introduction and Set Up</h2><ul><li><a href=\"{{PAGEBASE}}/web_clock_restrictions.aspx\">Employee Job Validations</a>: Use to restrict employees' job selection when clocking in/out with Web Clock and VOIP</li><li><a href=\"{{PAGEBASE}}/web_clock_restrictions.aspx\">Job Activity Validations</a>: Use to restrict employee's activity selection based on their corresponding job selection when clocking in/out with Web Clock and VOIP<ul><li>Documentation Plans (for Individual Service Documentation (ISD)) automatically restrict activity selection to primary activities for corresponding Jobs \\ Clients</li></ul></li><li><a href=\"{{PAGEBASE}}/web_clock_restrictions.aspx\">Activity Employee Job Pay Rates and Activity Employee Pay Rates</a>: use to restrict activities when corresponding Companies Admin &gt;  Attendance settings are applied</li><li>Restrictions include the following: <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/control-file.htm?zoom_highlightsub=General%20Options\">General Options</a>, <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/control-file.htm?zoom_highlightsub=Overtime%20Options\">Overtime Warnings and Restrictions</a>, <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/control-file.htm?zoom_highlightsub=Schedule%20Options\">Scheduling Restrictions</a>, <a href=\"https://mitcsoftware.com/documentation/TelephoneTimekeeping/monthly_budget_restrictions.htm\">Monthly Budget Restrictions</a>, and <a href=\"https://mitcsoftware.com/documentation/BillingPreparation/authorizations.htm\">Authorization Warnings Restrictions</a> (Individual Service Documentation (ISD))<ul><li>Works with <a href=\"{{PAGEBASE}}/jobs.aspx\">Block Out Dates</a></li><li>Works with all other <a href=\"{{PAGEBASE}}/web_clock.aspx\">web clock admin settings</a></li><li>Works with <a href=\"{{PAGEBASE}}/web_clock.aspx\">Job Transfer</a></li><li>Works with the three restrictions: Employee, Job, and Activity</li></ul></li><li>Restrictions work in Employee, Job, Activity order</li><li>You can have multiple warnings appear; If one restriction stops the clock-in process then none of the other restrictions will trigger until the first restriction is resolved</li><li>Restrictions cause the Clock-in button to turn gray indicating the clock-in button cannot be used</li><li>Warnings are outlined in yellow</li><li>Restrictions are outlined in red</li><li>Warnings appear directly beneath the field that triggered the warning; they do not replace the clock-in button</li></ul><h2>Edit Employee Job Validation</h2><ul><li>Use to create, edit, and delete Employee Job Validations through myMITC to restrict employees job selection when clocking in/out with Web Clock and VOIP<ul><li>See <a href=\"http://mitcsoftware.com/documentation/MyMITCMobileDocumentation/webclockactivityclockindefaultflowchart.pdf\">Web Clock Default Activity on Clock - In Flow Chart</a> for more information on how Employee Job Validations work with Documentation Plans and other validations</li><li><strong>Note</strong>: If an employee is scheduled for a job that not included in Employee Job Validations the job it is still added to the employee's job selection for Web Clock, VOIP, and attendance requests</li><li>Same as <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/files.htm\">\"Employee \\ Job Validations\"</a> in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editempjobval.jpg",
+   "alt": "editempjobval",
+   "width": 516,
+   "height": 346,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Sort by:<ul><li>Employee</li><li>Job</li></ul></li><li>Includes the following information for each Employee Job Validation:<ul><li>Employee Code</li><li>Employee name</li><li>Job Code</li><li>Job Location</li></ul></li></ul><h3>Companies Admin Setting</h3><h3><strong>[compadminempjobval]</strong></h3><ul><li>Allow admin and managers to edit Employee Job Validations must be set to \"Yes\"</li></ul><h3>Viewing Employee Job Validations</h3><ul><li><strong>Select Employees</strong><ul><li>Include or exclude employees<ul><li>Single click to include employees</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includeemp.jpg",
+   "alt": "IncludeEmp",
+   "width": 134,
+   "height": 20,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude employees</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeemp.jpg",
+   "alt": "ExcludeEmp",
+   "width": 146,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all employees if none selected</li><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected<br></li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "biggo_zoom75.png",
+   "alt": "biggo",
+   "width": 241,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display existing Employee Job Validations</p><h3>Creating new Employee Job Validations </h3><ul><li>Select <strong>[plusbutton]</strong> to create new Employee Job Validation(s) <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "newempjobvalrec.jpg",
+   "alt": "newempjobvalrec",
+   "width": 442,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records \\ lines will be created at the bottom of the list <br><ul><li><strong>[plusbutton]</strong> may be selected multiple times to create multiple validations</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "multipleempjobval.jpg",
+   "alt": "multipleempjobval",
+   "width": 438,
+   "height": 105,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[mag2]</strong> to open search menu to select either the Employee or Job</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectempempjob.jpg",
+   "alt": "Select Employee",
+   "width": 194,
+   "height": 221,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Employee</p>"
+  },
+  {
+   "type": "image",
+   "file": "selectjob2.jpg",
+   "alt": "Select Job",
+   "width": 194,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Job</p><p>or</p><ul><li>Use incremental search (type to search) to select either Employee or Job <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "typetosearchempjobval.jpg",
+   "alt": "typetosearchempjobval",
+   "width": 444,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Save1]</strong>to save records<ul><li>New unsaved records will be red</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empjobvalbeforesave.jpg",
+   "alt": "empjobvalbeforesave",
+   "width": 439,
+   "height": 40,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records will turn green once they are saved</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "empjobvalaftersave.jpg",
+   "alt": "empjobvalaftersave",
+   "width": 440,
+   "height": 36,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Edit Job Activity Validation</h2><ul><li>Use to create, edit, and delete Job Activity Validations through myMITC to restrict employees activity selection based on their job selection when clocking in/out with web clock<ul><li>See <a href=\"http://mitcsoftware.com/documentation/MyMITCMobileDocumentation/webclockactivityclockindefaultflowchart.pdf\">Web Clock Default Activity on Clock - In Flow Chart</a> for more information on how Job Activity Validations work with Documentation Plans and other validations<ul><li>Documentation Plans (for Individual Service Documentation (ISD)) automatically restrict activity selection to primary activities for corresponding Jobs \\ Clients</li></ul></li><li>Also available to myMITC Managers</li><li>Same as <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/files.htm\">\"Jobs\\ Activities Validation\"</a> in MITC RS2 &gt;  Timekeeping &gt;  Time and Attendance &gt;  Files</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "editjobactval.jpg",
+   "alt": "editjobactval",
+   "width": 595,
+   "height": 225,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Sort by:<ul><li>Job</li><li>Activity</li></ul></li><li>Includes the following information for each Job Activity Validation:<ul><li>Job Code</li><li>Job Location</li><li>Activity Code</li><li>Activity description</li></ul></li></ul><h3>Companies Admin Setting</h3><h3><strong>[compadminjobactval]</strong></h3><h3> </h3><ul><li>Allow admin and managers to edit Job Activity Validations must be set to \"Yes\"</li></ul><h3>Viewing Job Activity Validations</h3><ul><li><strong>Select Jobs</strong><ul><li>Include or exclude jobs<ul><li>Single click to include jobs</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "includejob.jpg",
+   "alt": "IncludeJob",
+   "width": 115,
+   "height": 19,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude jobs</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludejob.jpg",
+   "alt": "ExcludeJob",
+   "width": 109,
+   "height": 17,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all jobs if none selected</li><li><strong>Select Activities</strong><ul><li>Include or exclude activities<ul><li>Single click to include activities</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectact1.jpg",
+   "alt": "SelectAct1",
+   "width": 76,
+   "height": 16,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Double click to exclude activities</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "excludeact.jpg",
+   "alt": "ExcludeAct",
+   "width": 74,
+   "height": 14,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Displays all activities if none selected</li><li>Select</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "biggo_zoom75.png",
+   "alt": "biggo",
+   "width": 241,
+   "height": 32,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>to display existing Employee Job Validations</p><h3>Creating new Job Activity Validations </h3><ul><li>Select <strong>[plusbutton]</strong> to create new Job Activity Validation(s) <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "newempjobvalrec.jpg",
+   "alt": "newempjobvalrec",
+   "width": 442,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records \\  lines will be created at the bottom of the list <br><ul><li><strong>[plusbutton]</strong> may be selected multiple times to create multiple validations</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "multipleempjobval.jpg",
+   "alt": "multipleempjobval",
+   "width": 438,
+   "height": 105,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Use <strong>[mag2]</strong> to open search menu to select either the Job or Activity</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "selectjob2.jpg",
+   "alt": "Select Job",
+   "width": 194,
+   "height": 222,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Job</p>"
+  },
+  {
+   "type": "image",
+   "file": "actsearch.jpg",
+   "alt": "Select Activity",
+   "width": 189,
+   "height": 215,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Select Activity<br></p><p>or</p><ul><li>Use incremental search (type to search) to select either Job or Activity <br></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "typetosearchempjobval.jpg",
+   "alt": "typetosearchempjobval",
+   "width": 444,
+   "height": 43,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Select <strong>[Save1]</strong>to save records<ul><li>New unsaved records will be red</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobactvalnotsaved.jpg",
+   "alt": "jobactvalnotsaved",
+   "width": 439,
+   "height": 38,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>New records will turn green once they are saved</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "jobactvalsaved.jpg",
+   "alt": "jobactvalsaved",
+   "width": 434,
+   "height": 37,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Activity Employee Pay Rates &amp; Activity Employee Job Pay Rates Validation</h2><ul><li>Activity Employee Pay Rates &amp; Activity Employee Job Pay Rates are used to adjust pay rates in MITC RS2 &gt;  Timekeeping &gt;  <a href=\"https://mitcsoftware.com/documentation/AdvancedPayrollParameters/\">Advanced Payroll Parameters</a></li><li>These differentials may also be used to validate activities for Web Clock and VOIP<ul><li>See <a href=\"http://mitcsoftware.com/documentation/MyMITCMobileDocumentation/webclockactivityclockindefaultflowchart.pdf\">Web Clock Default Activity on Clock - In Flow Chart</a> for more information on how Activity Employee Pay Rates &amp; Activity Employee JOb Pay Rates Validation work with Documentation Plans and other validations</li></ul></li><li>All set up of the tables is done in MITC RS2 &gt;  Timekeeping &gt;  Advanced Payroll Parameters &gt;  <a href=\"https://mitcsoftware.com/documentation/AdvancedPayrollParameters/files.htm\">Files</a></li></ul><h3>Companies Admin Settings</h3><h3><strong>[ActEmpPRtablescomp]</strong></h3><h3> </h3><ul><li><strong>Use Activity Employee Tables for Clock in/out</strong>: If checked, users activity selection will be limited to activity differentials set up in the Activity Employee Pay Rates and Activity Employee Job Pay Rates tables (in Advanced Payroll Parameters) with other validations<ul><li>Works with Employee Job Validations and Job Activity Validations (If set up)</li><li>Works three separate ways dependent on Individual Service Documentation (ISD) set up</li></ul></li><li><strong>Default Web Clock Activity List to Pay Rate Activities</strong>: If checked, users activity selection will be limited to activity differentials set up in the Activity Employee Pay Rates and Activity Employee Job Pay Rates tables (in Advanced Payroll Parameters) only for clocking-in with web clock</li></ul><h3>Related RS2 Control File Setting</h3>"
+  },
+  {
+   "type": "image",
+   "file": "actemppr_appcontrolfile.jpg",
+   "alt": "Advanced Payroll Parameters\\Files\\Control File",
+   "width": 623,
+   "height": 487,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p>Advanced Payroll Parameters\\Files\\Control File</p><h3> </h3><ul><li><strong>Enable Start/Stop Dates in \"Activity Employee Job Pay Rates\":</strong> If checked, displays start/stop dates in \"Activity Employee Job Pay Rates\" table</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "actemppr.jpg",
+   "alt": "ActEmpPR",
+   "width": 348,
+   "height": 267,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>If set up, limits clocking in or submitting an attendance request to within the start/stop date range</li></ul><h2>Job Clock In Restrictions</h2><ul><li>Use to restrict Clock-in  &gt;  Outs for all or specific jobs by using restrictions tables set in MITC RS2 &gt; Time &amp; Attendance  &gt; Files &gt; Control File &gt; Timekeeping “Use Restricted Clock-In  &gt;  Out Table” setting with Files &gt; Job Clock-in/out Restrictions tables<ul><li>For setup and more information, please see <a href=\"https://mitcsoftware.com/documentation/TimeAndAttendance/job-clock-in_out-restrictions.htm\">Job Clock in/out Restrictions Documentation</a></li></ul></li></ul><p><strong>Example of employee clock - in/out restriction</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_b384889d.png",
+   "alt": "restriction clockin warning",
+   "width": 503,
+   "height": 414,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Overtime Restriction</h2><p><strong>Example of warning when an employee is warned they are approaching overtime </strong></p><ul><li>The amount of hours before the employee is warned is customizable in set up</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "overtimeapproach.png",
+   "alt": "overtimeapproach",
+   "width": 412,
+   "height": 402,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of when an employee is warned about working hours greater than overtime hours</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "overtimewarning1.jpg",
+   "alt": "overtimewarning1",
+   "width": 409,
+   "height": 413,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of when an employee is prevented from clocking in when working hours greater than overtime hours </strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "overtimereject1.jpg",
+   "alt": "overtimereject1",
+   "width": 432,
+   "height": 296,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Schedule Restriction</h2><p><strong>Example of when an employee attempts to clock-in without a schedule or before the range of time the system looks for a schedule</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "schedulerestrict2.jpg",
+   "alt": "schedulerestrict2",
+   "width": 408,
+   "height": 406,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of when an employee attempts to clock-in too early for his / her shift according to existing schedules </strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "schedulerestric-time.jpg",
+   "alt": "schedulerestric(time)",
+   "width": 408,
+   "height": 417,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of when an employee attempts to clock-in too late for his / her shift according to existing schedules</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "schedulerestric-time2.jpg",
+   "alt": "schedulerestric(time2)",
+   "width": 411,
+   "height": 415,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of when a employee and/or job is exempted from schedule restrictions </strong></p><ul><li>No message displays</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "noschedulerestric.jpg",
+   "alt": "noschedulerestric",
+   "width": 411,
+   "height": 381,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Weekly Budget (General Options)</h2><p><strong>Example of when an employee is prevented from clocking into a job that has exceeded it's weekly budgeted hours </strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "weeklybudgetexceeded.jpg",
+   "alt": "weeklybudgetexceeded",
+   "width": 407,
+   "height": 286,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of when an employee is prevented from clocking into a job that has exceeded the amount of allowed employees for the day</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "numberofemployeesexceeded2.jpg",
+   "alt": "numberofemployeesexceeded2",
+   "width": 408,
+   "height": 429,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Monthly Budget (General Options)</h2><p><strong>Example of when an employee is warned about clocking into a job when the monthly budget maximum hours has been exceeded</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "monthlybudgetexceeded.jpg",
+   "alt": "monthlybudgetexceeded",
+   "width": 412,
+   "height": 416,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of when an employee is prevented from clocking into a job when the monthly budget maximum hours has been exceeded </strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "monthlybudgetprevent.jpg",
+   "alt": "monthlybudgetprevent",
+   "width": 410,
+   "height": 417,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Authorizations</h2><p><strong>Example of Warning if No Authorization </strong></p><ul><li>Activity selected has an assigned Sales Type with a corresponding <em>expired</em> Authorization for Job/Client (If Authorization history is disabled only uses Start #1 - End #1 date range)  and the expired Authorization \"Prevent Clock-in If Authorized and Monthly Hours Exceeded\" settings are unchecked in MITC RS2<ul><li>If either setting is checked users will be restricted instead of warned</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "authpreventunchecked_zoom80.png",
+   "alt": "authpreventunchecked",
+   "width": 602,
+   "height": 292,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Does not warn if an authorization does not exist <em>at all </em>for the Job/Client<ul><li>Does not assume all Jobs require authorizations</li><li>Does not warn if the Activity selected does not have a Sales Type assigned, or if the Sales Type assigned does not have a corresponding authorization<ul><li>Does not assume all Sales Types \\ Services require authorizations</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "noauthwarning.png",
+   "alt": "noauthwarning",
+   "width": 410,
+   "height": 322,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Restriction if No Authorization </strong></p><ul><li>Activity selected has an assigned Sales Type with a corresponding <em>expired</em> Authorization for Job/Client (If Authorization history is disabled only uses Start #1 - End #1 date range)  and the expired Authorization \"Prevent Clock-in If Authorized and/or Monthly Hours Exceeded\" setting is checked in MITC RS2<ul><li>If either setting is checked users will be restricted</li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "authpreventchecked_zoom80.png",
+   "alt": "authpreventchecked",
+   "width": 602,
+   "height": 291,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Does not warn if an authorization does not exist <em>at all </em>for the Job/Client<ul><li>Does not assume all Jobs require authorizations</li><li>Does not warn if the Activity selected does not have a Sales Type assigned, or if the Sales Type assigned does not have a corresponding authorization<ul><li>Does not assume all Sales Types \\ Services require authorizations</li></ul></li></ul></li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "noauthrestriction.png",
+   "alt": "noauthrestriction",
+   "width": 449,
+   "height": 357,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Warning of Authorized Hours Remaining</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "authorizedhoursused.png",
+   "alt": "authorizedhoursused",
+   "width": 417,
+   "height": 328,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Warning of Monthly Hours Remaining  </strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "monthlyhoursused.png",
+   "alt": "monthlyhoursused",
+   "width": 403,
+   "height": 299,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Warning of Weekly Hours Remaining </strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "weeklyhoursremaining.png",
+   "alt": "weeklyhoursremaining",
+   "width": 403,
+   "height": 298,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Warning of Providing Service on wrong day of the week </strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "servicewrongdayofweekauth.png",
+   "alt": "servicewrongdayofweekauth",
+   "width": 410,
+   "height": 353,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Multiple Warnings: Utilized Authorized Hours Used and Monthly Hours Used</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "multipleauthwarnings.png",
+   "alt": "multipleauthwarnings",
+   "width": 456,
+   "height": 357,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Restriction Authorized Hours Exceeded</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "exceedauthhours.png",
+   "alt": "exceedauthhours",
+   "width": 407,
+   "height": 320,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Monthly Hours Exceeded Restriction</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "monthhoursex.png",
+   "alt": "monthhoursex",
+   "width": 404,
+   "height": 317,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>Example of Weekly Hours Exceeded Restriction</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "authweeklytarget.png",
+   "alt": "authweeklytarget",
+   "width": 405,
+   "height": 319,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Multiple Restrictions Displaying at the Same Time</h2><p><strong>Example of Overtime Warning and Monthly Budget Restrictions </strong></p><ul><li>These restrictions are based on warnings, so the employee will still be able to clock-in</li><li>If the overtime restriction was set to prevent the employee to clock-in the employee would not be able to clock-in and the monthly budget maximum warning would not display</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "restrictions.jpg",
+   "alt": "restrictions",
+   "width": 452,
+   "height": 406,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<h2>Prevent Clock In/Out if Missing Attendance Records Exist</h2><p><strong>Example of when an employee is prevented from clocking into a job if missing attendance exists</strong></p>"
+  },
+  {
+   "type": "image",
+   "file": "hmfile_hash_a4243dc5.png",
+   "alt": "Screenshot 2024-06-07 133201",
+   "width": 708,
+   "height": 85,
+   "caption": ""
+  },
+  {
+   "type": "text",
+   "html": "<ul><li>Example: If an employee logs in at 8:00 am and is blocked from clocking in because of missing attendance and it</li></ul><p>takes them 3 minutes to submit an Attendance Request, when the employees goes to clock in, the clock-in</p><p>time will be recorded as 8:00 am, not 8:03 am</p><ul><li><a href=\"{{PAGEBASE}}/application_settings.aspx\">wcgptimeout</a> Application Setting can be adjusted to use NN minutes between the time it takes employees to address their missing attendance records and the original web clock access time is used<ul><li>Setting to adjust time before being considered missing can be located in Manager Dashboard\\Companies Admin\\Attendance Records\\<a href=\"{{PAGEBASE}}/attendance_records_companies_admin_setting.aspx\">Max hours between In and Out</a><ul><li>If employee takes longer than NN minutes to fix their attendance records, an additional attendance request must be submitted</li></ul></li></ul></li></ul><p><strong>Note:</strong> Resets each pay period, even if missing attendance records exist</p><ul><li>Web Clock Setting must be enabled (Settings do <strong>NOT</strong> apply to biometric &gt; fingerprint readers, telephony, or Employee Timesheets)</li></ul>"
+  },
+  {
+   "type": "image",
+   "file": "webclckmissingattendance.png",
+   "alt": "webclckmissingattendance",
+   "width": 694,
+   "height": 416,
+   "caption": ""
+  }
+ ]
+}
