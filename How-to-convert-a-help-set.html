@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to convert a help set for SharePoint</title>
+<style>
+body{font-family:'Segoe UI',Arial,sans-serif;margin:0;color:#222;background:#fff;line-height:1.5}
+header{background:#1f4e79;color:#fff;padding:22px 32px}
+header h1{margin:0;font-size:26px}
+header p{margin:6px 0 0;color:#dbe6f3}
+.wrap{display:flex;align-items:flex-start}
+nav{width:260px;flex:none;position:sticky;top:0;padding:16px 12px;font-size:14px;border-right:1px solid #ddd;background:#fafafa;min-height:100vh;box-sizing:border-box}
+nav ol{padding-left:20px;margin:0}nav li{margin:4px 0}
+nav a{color:#1f4e79;text-decoration:none}nav a:hover{text-decoration:underline}
+main{max-width:900px;padding:8px 36px 60px;min-width:0}
+h2{font-size:21px;margin-top:34px;border-bottom:2px solid #e3ecf7;padding-bottom:4px}
+h3{font-size:16px;margin-top:22px}
+pre{background:#f4f6f8;border:1px solid #dde3ea;border-radius:4px;padding:10px 12px;overflow-x:auto;font-size:13px;line-height:1.4}
+code{font-family:Consolas,Menlo,monospace;font-size:13px;background:#f4f6f8;padding:1px 4px;border-radius:3px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;margin:10px 0;font-size:14px}
+th,td{border:1px solid #c8d0d8;padding:6px 10px;vertical-align:top;text-align:left}
+th{background:#eef3f8}
+.note{background:#fff8e1;border-left:4px solid #f0b400;padding:8px 14px;margin:14px 0}
+.tip{background:#e8f4ea;border-left:4px solid #3a9a4a;padding:8px 14px;margin:14px 0}
+.step{display:inline-block;background:#1f4e79;color:#fff;border-radius:50%;width:26px;height:26px;text-align:center;line-height:26px;font-size:14px;margin-right:8px}
+@media print{nav{display:none}header{background:none;color:#000}main{max-width:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>How to convert a help set for SharePoint</h1>
+  <p>Turn a Help &amp; Manual web export into HTML pages with a left-side menu, and publish them to the MITCTechDocs SharePoint site.</p>
+</header>
+<div class="wrap">
+<nav>
+  <ol>
+    <li><a href="#overview">What you get</a></li>
+    <li><a href="#setup">One-time setup</a></li>
+    <li><a href="#export">Step 1: Export from Help &amp; Manual</a></li>
+    <li><a href="#convert">Step 2: Convert</a></li>
+    <li><a href="#check">Step 3: Check the result</a></li>
+    <li><a href="#upload">Step 4: Upload to SharePoint</a></li>
+    <li><a href="#update">Updating a help set</a></li>
+    <li><a href="#menu">Changing the menu</a></li>
+    <li><a href="#trouble">Troubleshooting</a></li>
+    <li><a href="#reference">Reference</a></li>
+  </ol>
+</nav>
+<main>
+
+<h2 id="overview">What you get</h2>
+<p>The conversion takes a help set exported from Help &amp; Manual and produces plain HTML pages that SharePoint displays directly from a document library:</p>
+<ul>
+  <li>One page per topic, with the table of contents as a menu down the left side and the current page highlighted.</li>
+  <li>A contents page (<code>index.html</code>) that lists every topic.</li>
+  <li>All screenshots and icons, in an <code>images</code> folder. Icons inside sentences stay inline, as in the original help.</li>
+  <li>The same headings, lists, tables and links as the original. Expandable "Show/Hide" sections are always expanded.</li>
+</ul>
+<p>The pages contain no scripts. SharePoint's security policy blocks scripts in uploaded HTML files, so a separate tool copies the menu into every page before upload.</p>
+<p>The myMITC help (<code>SharePointExport/MyMITCHelp</code>) was produced this way.</p>
+
+<h2 id="setup">One-time setup</h2>
+<p>You need a Mac or PC with the following. Do this once per computer.</p>
+
+<h3>1. The conversion tools</h3>
+<p>The tools are in the project folder:</p>
+<pre><code>/Users/donlangham/dev/Dev/DocumentationSite/MyMITCForTheWeb/SharePointExport/tools/</code></pre>
+<p>On another computer, copy the whole <code>SharePointExport/tools</code> folder.</p>
+
+<h3>2. Python 3 and two packages</h3>
+<p>Python 3 is already installed on macOS. Create a private environment for the packages the converter needs:</p>
+<pre><code>python3 -m venv ~/.venvs/hm2sp
+~/.venvs/hm2sp/bin/pip install -r /Users/donlangham/dev/Dev/DocumentationSite/MyMITCForTheWeb/SharePointExport/tools/requirements.txt</code></pre>
+
+<h3>3. PowerShell 7 and PnP.PowerShell</h3>
+<p>The upload script runs in PowerShell 7 (<code>pwsh</code>). On a Mac, install it with <code>brew install powershell</code>. Then install the SharePoint module:</p>
+<pre><code>pwsh
+Install-Module PnP.PowerShell -Scope CurrentUser</code></pre>
+
+<h3>4. An app ID for signing in to SharePoint</h3>
+<p>PnP.PowerShell signs in through an app registration in Microsoft Entra ID. If one already exists, use its <strong>Application (client) ID</strong> as <code>-ClientId</code>. Otherwise, a Microsoft 365 administrator creates one once:</p>
+<pre><code>Register-PnPEntraIDAppForInteractiveLogin -ApplicationName "PnP PowerShell" -Tenant mitcsoft365.onmicrosoft.com -Interactive</code></pre>
+<p>You also need edit rights on the MITCTechDocs site.</p>
+
+<h2 id="export"><span class="step">1</span>Export from Help &amp; Manual</h2>
+<p>Publish the Help &amp; Manual project to <strong>HTML</strong>, using the same output template as the myMITC help. Save it to a new folder, for example:</p>
+<pre><code>/Users/donlangham/dev/Dev/DocumentationSite/MyMITCForTheWeb/SchedulerHelpExport</code></pre>
+<div class="note"><strong>Check before you go on:</strong> the folder must contain a file called <code>hmcontent.htm</code> next to the topic <code>.htm</code> files. That file holds the table of contents. If it isn't there, the help was published with a different template; see <a href="#trouble">Troubleshooting</a>.</div>
+
+<h2 id="convert"><span class="step">2</span>Convert</h2>
+<p>Open Terminal, go to the <code>SharePointExport</code> folder and run the converter:</p>
+<pre><code>cd /Users/donlangham/dev/Dev/DocumentationSite/MyMITCForTheWeb/SharePointExport
+~/.venvs/hm2sp/bin/python tools/convert_hm_to_sharepoint.py ../SchedulerHelpExport SchedulerHelp "Scheduler Help"</code></pre>
+<table>
+  <tr><th>Argument</th><th>Meaning</th></tr>
+  <tr><td><code>../SchedulerHelpExport</code></td><td>The export folder from step 1.</td></tr>
+  <tr><td><code>SchedulerHelp</code></td><td>The output folder to create inside <code>SharePointExport</code>. If it already exists, it is overwritten.</td></tr>
+  <tr><td><code>"Scheduler Help"</code></td><td>The title shown at the top of the menu and in browser tabs. Leave it out and the title is "myMITC Help".</td></tr>
+</table>
+<p>The converter prints a summary when it finishes, for example:</p>
+<pre><code>pages: 229 (222 in TOC, 7 linked but not in TOC)
+image blocks: 2455
+files copied to images/: 1926
+empty pages: 0 []
+warnings: 24</code></pre>
+<p>Topics that aren't in the table of contents but are linked from other topics are converted too. They are listed under "Other topics" in the menu.</p>
+
+<h2 id="check"><span class="step">3</span>Check the result</h2>
+<ol>
+  <li>Open <code>SchedulerHelp/preview/index.html</code> in a browser. Click through several topics and check the menu, pictures and links. The preview looks exactly like the uploaded version.</li>
+  <li>Open <code>SchedulerHelp/report.txt</code>. It lists:
+    <ul>
+      <li><strong>missing image</strong>: pictures the help refers to but that aren't in the export. They appear as bold <code>[name]</code> text. Fix them in Help &amp; Manual and export again, or ignore them.</li>
+      <li><strong>link to missing file / missing topic</strong>: links to files that weren't in the export. These links are removed.</li>
+      <li><strong>broken external link dropped</strong>: web addresses that are malformed in the source.</li>
+    </ul>
+  </li>
+</ol>
+
+<h2 id="upload"><span class="step">4</span>Upload to SharePoint</h2>
+<p>The converter copies the upload script into the output folder. Run it from there in PowerShell 7:</p>
+<pre><code>pwsh
+cd /Users/donlangham/dev/Dev/DocumentationSite/MyMITCForTheWeb/SharePointExport/SchedulerHelp
+./Upload-MyMITCHelpHtml.ps1 -SiteUrl https://mitcsoft365.sharepoint.com/sites/MITCTechDocs -ClientId &lt;app-id&gt; `
+    -LibraryTitle "Scheduler Help" -LibraryUrl SchedulerHelp -NavTitle "Scheduler Help"</code></pre>
+<p>A browser window opens for you to sign in. The script then:</p>
+<ol>
+  <li>creates the document library if it doesn't exist (<code>-LibraryTitle</code> is its display name, <code>-LibraryUrl</code> its web address);</li>
+  <li>uploads the pages and the <code>images</code> folder (this can take several minutes for a large help);</li>
+  <li>adds a link called <code>-NavTitle</code> to the site menu, pointing to the help's contents page. On a communication site the link goes in the top menu; on a team site it goes in the left-side menu.</li>
+</ol>
+<p>When it finishes, it prints the help's address and any failures. Failures are also written to <code>upload-html-log.txt</code>.</p>
+<div class="note"><strong>Use a different library and menu title for each help set.</strong> The script replaces an existing site menu link with the same <code>-NavTitle</code>. Running it with the defaults ("myMITC Help", <code>MyMITCHelp</code>) would put the new help into the myMITC library and replace its menu link.</div>
+<div class="tip">You can also upload by hand: drag the contents of the <code>site</code> folder (all the <code>.html</code> files and the <code>images</code> folder) into a SharePoint library. The pages link to each other by relative paths, so they work in any library or folder as long as <code>images</code> stays next to them.</div>
+
+<h2 id="update">Updating a help set</h2>
+<ol>
+  <li>Publish the updated export from Help &amp; Manual to the same export folder.</li>
+  <li>Run the same convert command as in step 2.</li>
+  <li>Check the preview.</li>
+  <li>Run the same upload command, adding <code>-Force</code> so changed pages replace the old ones:
+<pre><code>./Upload-MyMITCHelpHtml.ps1 -SiteUrl https://mitcsoft365.sharepoint.com/sites/MITCTechDocs -ClientId &lt;app-id&gt; `
+    -LibraryTitle "Scheduler Help" -LibraryUrl SchedulerHelp -NavTitle "Scheduler Help" -Force</code></pre></li>
+</ol>
+<p>Without <code>-Force</code>, files already in the library are skipped and only new files are uploaded. That is useful for resuming an upload that stopped partway.</p>
+<p>Topics deleted from the help are not deleted from SharePoint. Remove them from the library by hand.</p>
+
+<h2 id="menu">Changing the menu</h2>
+<p>The menu comes from the Help &amp; Manual table of contents. Make lasting changes there, then convert and upload again.</p>
+<p>For a quick fix without re-exporting:</p>
+<ol>
+  <li>Edit <code>SchedulerHelp/site/nav.html</code>. It contains only the menu, as nested lists of links.</li>
+  <li>Copy it into every page:
+<pre><code>python3 tools/apply_menu.py SchedulerHelp/site</code></pre></li>
+  <li>Upload with <code>-Force</code>.</li>
+</ol>
+<p>The next conversion overwrites hand edits to <code>nav.html</code>.</p>
+
+<h2 id="trouble">Troubleshooting</h2>
+<table>
+  <tr><th>Problem</th><th>Cause and fix</th></tr>
+  <tr><td>The converter stops with an error about <code>hmcontent.htm</code></td>
+      <td>The help was exported with a different Help &amp; Manual template, such as the newer responsive WebHelp skins. Export it again with the same template as the myMITC help. If that isn't possible, the converter needs a small change to read that template.</td></tr>
+  <tr><td>Clicking a page in SharePoint downloads it instead of opening it</td>
+      <td>That library or site doesn't allow HTML files to be displayed. Upload to the MITCTechDocs site, where it works, or ask a SharePoint administrator.</td></tr>
+  <tr><td>The browser console shows <code>violates the following Content Security Policy directive: "base-uri 'none'"</code></td>
+      <td>This message comes from SharePoint, not from the help pages. It can be ignored if the menu, pictures and links work.</td></tr>
+  <tr><td>The menu is missing, or a script is blocked</td>
+      <td>Don't add <code>&lt;script&gt;</code> tags or script files to the pages. SharePoint's security policy blocks them, which is why the menu is copied into every page. If you edited <code>nav.html</code>, run <code>apply_menu.py</code> again.</td></tr>
+  <tr><td>Pictures don't show</td>
+      <td>The <code>images</code> folder must be in the same library folder as the pages. Check that it uploaded and that its name is exactly <code>images</code>.</td></tr>
+  <tr><td><code>Connect-PnPOnline</code> fails or asks for an app</td>
+      <td>Check the <code>-ClientId</code> value and that the app registration has been approved by an administrator. See <a href="#setup">One-time setup</a>.</td></tr>
+  <tr><td><code>pwsh: command not found</code></td>
+      <td>Install PowerShell 7 (<code>brew install powershell</code>).</td></tr>
+  <tr><td><code>ModuleNotFoundError: No module named 'bs4'</code></td>
+      <td>Run the converter with <code>~/.venvs/hm2sp/bin/python</code>, not plain <code>python3</code>, or repeat the Python step in <a href="#setup">One-time setup</a>.</td></tr>
+</table>
+
+<h2 id="reference">Reference</h2>
+<h3>Files in <code>SharePointExport/tools</code></h3>
+<table>
+  <tr><th>File</th><th>Purpose</th></tr>
+  <tr><td><code>convert_hm_to_sharepoint.py</code></td><td>Converts an export. Writes the HTML site, the preview, a report and the data for SharePoint pages.</td></tr>
+  <tr><td><code>apply_menu.py</code></td><td>Copies <code>nav.html</code> into every page. Needs no extra packages.</td></tr>
+  <tr><td><code>Upload-MyMITCHelpHtml.ps1</code></td><td>Uploads the HTML site to a library and adds a site menu link.</td></tr>
+  <tr><td><code>Import-MyMITCHelp.ps1</code></td><td>Alternative to the HTML site: creates native SharePoint pages (.aspx). These look like standard SharePoint pages, and small icons appear as <code>[name]</code> text.</td></tr>
+  <tr><td><code>requirements.txt</code></td><td>The Python packages the converter needs.</td></tr>
+  <tr><td><code>README.md</code></td><td>A short version of this page.</td></tr>
+</table>
+
+<h3>What a converted folder contains</h3>
+<table>
+  <tr><th>Item</th><th>Contents</th></tr>
+  <tr><td><code>site/</code></td><td><strong>What gets uploaded:</strong> one <code>.html</code> page per topic, <code>index.html</code> (contents), <code>nav.html</code> (the menu source) and <code>images/</code>.</td></tr>
+  <tr><td><code>preview/</code></td><td>The same pages for checking on your computer.</td></tr>
+  <tr><td><code>report.txt</code></td><td>Conversion summary and warnings.</td></tr>
+  <tr><td><code>pages/</code>, <code>images/</code>, <code>toc.json</code></td><td>Data for the SharePoint-pages (.aspx) alternative.</td></tr>
+  <tr><td><code>Upload-MyMITCHelpHtml.ps1</code>, <code>Import-MyMITCHelp.ps1</code></td><td>Copies of the upload scripts, ready to run.</td></tr>
+</table>
+
+<h3>Upload script options</h3>
+<table>
+  <tr><th>Option</th><th>Meaning</th></tr>
+  <tr><td><code>-SiteUrl</code></td><td>The SharePoint site, e.g. <code>https://mitcsoft365.sharepoint.com/sites/MITCTechDocs</code>.</td></tr>
+  <tr><td><code>-ClientId</code></td><td>The Entra app ID used to sign in.</td></tr>
+  <tr><td><code>-LibraryTitle</code>, <code>-LibraryUrl</code></td><td>The library's display name and web address. Defaults: "myMITC Help", <code>MyMITCHelp</code>.</td></tr>
+  <tr><td><code>-NavTitle</code></td><td>The site menu link's text. Default: "myMITC Help".</td></tr>
+  <tr><td><code>-NavigationLocation</code></td><td>Where to add the menu link: <code>Auto</code> (default), <code>QuickLaunch</code> (left side, team sites) or <code>TopNavigationBar</code> (top).</td></tr>
+  <tr><td><code>-SkipNavigation</code></td><td>Upload without adding a menu link.</td></tr>
+  <tr><td><code>-Force</code></td><td>Replace files that are already in the library.</td></tr>
+</table>
+
+</main>
+</div>
+</body>
+</html>
